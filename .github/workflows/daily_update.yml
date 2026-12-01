@@ -2,8 +2,9 @@ name: Daily Food Price ETL & Forecast
 
 on:
   schedule:
-    # Runs daily at 13:00 WIB (06:00 UTC)
-    - cron: '0 6 * * *'
+    # Runs daily at 13:17 WIB (06:17 UTC) with a backup at 20:23 WIB (13:23 UTC)
+    - cron: '17 6 * * *'
+    - cron: '23 13 * * *'
   workflow_dispatch:
 
 permissions:
