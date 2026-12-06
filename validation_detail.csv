@@ -41,20 +41,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,30000.0,32000.0,Pasar Babakan,Bawang Merah
 2026-12-05,30000.0,31500.0,Pasar Babakan,Bawang Merah
 2026-12-06,30000.0,32000.0,Pasar Babakan,Bawang Merah
-2026-11-23,30000.0,30000.0,Pasar Babakan,Bawang Bombay
-2026-11-24,30000.0,30000.0,Pasar Babakan,Bawang Bombay
-2026-11-25,30000.0,30000.0,Pasar Babakan,Bawang Bombay
-2026-11-26,30000.0,30000.0,Pasar Babakan,Bawang Bombay
-2026-11-27,30000.0,30000.0,Pasar Babakan,Bawang Bombay
-2026-11-28,30000.0,30000.0,Pasar Babakan,Bawang Bombay
-2026-11-29,30000.0,30000.0,Pasar Babakan,Bawang Bombay
-2026-11-30,30000.0,30000.0,Pasar Babakan,Bawang Bombay
-2026-12-01,30000.0,30000.0,Pasar Babakan,Bawang Bombay
-2026-12-02,30000.0,30500.0,Pasar Babakan,Bawang Bombay
-2026-12-03,30000.0,30500.0,Pasar Babakan,Bawang Bombay
-2026-12-04,30000.0,30500.0,Pasar Babakan,Bawang Bombay
-2026-12-05,30000.0,30500.0,Pasar Babakan,Bawang Bombay
-2026-12-06,30000.0,30500.0,Pasar Babakan,Bawang Bombay
 2026-11-23,30000.0,30000.0,Pasar Babakan,Bawang Putih
 2026-11-24,30000.0,30000.0,Pasar Babakan,Bawang Putih
 2026-11-25,30000.0,30000.0,Pasar Babakan,Bawang Putih
@@ -69,20 +55,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,28000.0,30500.0,Pasar Babakan,Bawang Putih
 2026-12-05,28000.0,30500.0,Pasar Babakan,Bawang Putih
 2026-12-06,28000.0,30500.0,Pasar Babakan,Bawang Putih
-2026-11-23,14500.0,14500.0,Pasar Babakan,Beras Premium II
-2026-11-24,14500.0,14500.0,Pasar Babakan,Beras Premium II
-2026-11-25,14500.0,14500.0,Pasar Babakan,Beras Premium II
-2026-11-26,14500.0,14500.0,Pasar Babakan,Beras Premium II
-2026-11-27,14500.0,14500.0,Pasar Babakan,Beras Premium II
-2026-11-28,14500.0,14500.0,Pasar Babakan,Beras Premium II
-2026-11-29,14500.0,14500.0,Pasar Babakan,Beras Premium II
-2026-11-30,14500.0,14500.0,Pasar Babakan,Beras Premium II
-2026-12-01,14500.0,14500.0,Pasar Babakan,Beras Premium II
-2026-12-02,14500.0,14500.0,Pasar Babakan,Beras Premium II
-2026-12-03,14500.0,14500.0,Pasar Babakan,Beras Premium II
-2026-12-04,14500.0,14500.0,Pasar Babakan,Beras Premium II
-2026-12-05,14500.0,14500.0,Pasar Babakan,Beras Premium II
-2026-12-06,14500.0,14500.0,Pasar Babakan,Beras Premium II
+2026-11-23,30000.0,30000.0,Pasar Babakan,Bawang Bombay
+2026-11-24,30000.0,30000.0,Pasar Babakan,Bawang Bombay
+2026-11-25,30000.0,30000.0,Pasar Babakan,Bawang Bombay
+2026-11-26,30000.0,30000.0,Pasar Babakan,Bawang Bombay
+2026-11-27,30000.0,30000.0,Pasar Babakan,Bawang Bombay
+2026-11-28,30000.0,30000.0,Pasar Babakan,Bawang Bombay
+2026-11-29,30000.0,30000.0,Pasar Babakan,Bawang Bombay
+2026-11-30,30000.0,30000.0,Pasar Babakan,Bawang Bombay
+2026-12-01,30000.0,30000.0,Pasar Babakan,Bawang Bombay
+2026-12-02,30000.0,30500.0,Pasar Babakan,Bawang Bombay
+2026-12-03,30000.0,30500.0,Pasar Babakan,Bawang Bombay
+2026-12-04,30000.0,30500.0,Pasar Babakan,Bawang Bombay
+2026-12-05,30000.0,30500.0,Pasar Babakan,Bawang Bombay
+2026-12-06,30000.0,30500.0,Pasar Babakan,Bawang Bombay
 2026-11-23,15000.0,14500.0,Pasar Babakan,Beras Medium
 2026-11-24,15000.0,14500.0,Pasar Babakan,Beras Medium
 2026-11-25,15000.0,14500.0,Pasar Babakan,Beras Medium
@@ -111,20 +97,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,16500.0,15000.0,Pasar Babakan,Beras Premium I
 2026-12-05,16500.0,15500.0,Pasar Babakan,Beras Premium I
 2026-12-06,16500.0,15500.0,Pasar Babakan,Beras Premium I
-2026-11-23,20000.0,20500.0,Pasar Babakan,Buncis
-2026-11-24,20000.0,19500.0,Pasar Babakan,Buncis
-2026-11-25,20000.0,20000.0,Pasar Babakan,Buncis
-2026-11-26,20000.0,19500.0,Pasar Babakan,Buncis
-2026-11-27,20000.0,19500.0,Pasar Babakan,Buncis
-2026-11-28,20000.0,19500.0,Pasar Babakan,Buncis
-2026-11-29,20000.0,19000.0,Pasar Babakan,Buncis
-2026-11-30,20000.0,19000.0,Pasar Babakan,Buncis
-2026-12-01,20000.0,17500.0,Pasar Babakan,Buncis
-2026-12-02,20000.0,17500.0,Pasar Babakan,Buncis
-2026-12-03,20000.0,17500.0,Pasar Babakan,Buncis
-2026-12-04,20000.0,18000.0,Pasar Babakan,Buncis
-2026-12-05,20000.0,18000.0,Pasar Babakan,Buncis
-2026-12-06,20000.0,18000.0,Pasar Babakan,Buncis
+2026-11-23,14500.0,14500.0,Pasar Babakan,Beras Premium II
+2026-11-24,14500.0,14500.0,Pasar Babakan,Beras Premium II
+2026-11-25,14500.0,14500.0,Pasar Babakan,Beras Premium II
+2026-11-26,14500.0,14500.0,Pasar Babakan,Beras Premium II
+2026-11-27,14500.0,14500.0,Pasar Babakan,Beras Premium II
+2026-11-28,14500.0,14500.0,Pasar Babakan,Beras Premium II
+2026-11-29,14500.0,14500.0,Pasar Babakan,Beras Premium II
+2026-11-30,14500.0,14500.0,Pasar Babakan,Beras Premium II
+2026-12-01,14500.0,14500.0,Pasar Babakan,Beras Premium II
+2026-12-02,14500.0,14500.0,Pasar Babakan,Beras Premium II
+2026-12-03,14500.0,14500.0,Pasar Babakan,Beras Premium II
+2026-12-04,14500.0,14500.0,Pasar Babakan,Beras Premium II
+2026-12-05,14500.0,14500.0,Pasar Babakan,Beras Premium II
+2026-12-06,14500.0,14500.0,Pasar Babakan,Beras Premium II
 2026-11-23,15500.0,15500.0,Pasar Babakan,Beras Premium Super
 2026-11-24,15500.0,15500.0,Pasar Babakan,Beras Premium Super
 2026-11-25,15500.0,15500.0,Pasar Babakan,Beras Premium Super
@@ -139,6 +125,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,15500.0,15500.0,Pasar Babakan,Beras Premium Super
 2026-12-05,15500.0,15500.0,Pasar Babakan,Beras Premium Super
 2026-12-06,15500.0,15500.0,Pasar Babakan,Beras Premium Super
+2026-11-23,20000.0,20500.0,Pasar Babakan,Buncis
+2026-11-24,20000.0,19500.0,Pasar Babakan,Buncis
+2026-11-25,20000.0,20000.0,Pasar Babakan,Buncis
+2026-11-26,20000.0,19500.0,Pasar Babakan,Buncis
+2026-11-27,20000.0,19500.0,Pasar Babakan,Buncis
+2026-11-28,20000.0,19500.0,Pasar Babakan,Buncis
+2026-11-29,20000.0,19000.0,Pasar Babakan,Buncis
+2026-11-30,20000.0,19000.0,Pasar Babakan,Buncis
+2026-12-01,20000.0,17500.0,Pasar Babakan,Buncis
+2026-12-02,20000.0,17500.0,Pasar Babakan,Buncis
+2026-12-03,20000.0,17500.0,Pasar Babakan,Buncis
+2026-12-04,20000.0,18000.0,Pasar Babakan,Buncis
+2026-12-05,20000.0,18000.0,Pasar Babakan,Buncis
+2026-12-06,20000.0,18000.0,Pasar Babakan,Buncis
 2026-11-23,32000.0,31000.0,Pasar Babakan,Cabe Hijau
 2026-11-24,32000.0,30500.0,Pasar Babakan,Cabe Hijau
 2026-11-25,32000.0,29500.0,Pasar Babakan,Cabe Hijau
@@ -153,20 +153,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,28000.0,27000.0,Pasar Babakan,Cabe Hijau
 2026-12-05,28000.0,27500.0,Pasar Babakan,Cabe Hijau
 2026-12-06,28000.0,28000.0,Pasar Babakan,Cabe Hijau
-2026-11-23,60000.0,58000.0,Pasar Babakan,Cabe Merah Keriting
-2026-11-24,60000.0,58000.0,Pasar Babakan,Cabe Merah Keriting
-2026-11-25,60000.0,57500.0,Pasar Babakan,Cabe Merah Keriting
-2026-11-26,60000.0,57500.0,Pasar Babakan,Cabe Merah Keriting
-2026-11-27,60000.0,57500.0,Pasar Babakan,Cabe Merah Keriting
-2026-11-28,60000.0,57000.0,Pasar Babakan,Cabe Merah Keriting
-2026-11-29,60000.0,57000.0,Pasar Babakan,Cabe Merah Keriting
-2026-11-30,60000.0,58500.0,Pasar Babakan,Cabe Merah Keriting
-2026-12-01,60000.0,56000.0,Pasar Babakan,Cabe Merah Keriting
-2026-12-02,60000.0,56000.0,Pasar Babakan,Cabe Merah Keriting
-2026-12-03,60000.0,58000.0,Pasar Babakan,Cabe Merah Keriting
-2026-12-04,60000.0,58500.0,Pasar Babakan,Cabe Merah Keriting
-2026-12-05,60000.0,58500.0,Pasar Babakan,Cabe Merah Keriting
-2026-12-06,60000.0,54500.0,Pasar Babakan,Cabe Merah Keriting
 2026-11-23,35000.0,35000.0,Pasar Babakan,Cabe Merah Biasa
 2026-11-24,35000.0,35000.0,Pasar Babakan,Cabe Merah Biasa
 2026-11-25,35000.0,35000.0,Pasar Babakan,Cabe Merah Biasa
@@ -181,6 +167,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,35000.0,39000.0,Pasar Babakan,Cabe Merah Biasa
 2026-12-05,35000.0,44000.0,Pasar Babakan,Cabe Merah Biasa
 2026-12-06,35000.0,43000.0,Pasar Babakan,Cabe Merah Biasa
+2026-11-23,60000.0,58000.0,Pasar Babakan,Cabe Merah Keriting
+2026-11-24,60000.0,58000.0,Pasar Babakan,Cabe Merah Keriting
+2026-11-25,60000.0,57500.0,Pasar Babakan,Cabe Merah Keriting
+2026-11-26,60000.0,57500.0,Pasar Babakan,Cabe Merah Keriting
+2026-11-27,60000.0,57500.0,Pasar Babakan,Cabe Merah Keriting
+2026-11-28,60000.0,57000.0,Pasar Babakan,Cabe Merah Keriting
+2026-11-29,60000.0,57000.0,Pasar Babakan,Cabe Merah Keriting
+2026-11-30,60000.0,58500.0,Pasar Babakan,Cabe Merah Keriting
+2026-12-01,60000.0,56000.0,Pasar Babakan,Cabe Merah Keriting
+2026-12-02,60000.0,56000.0,Pasar Babakan,Cabe Merah Keriting
+2026-12-03,60000.0,58000.0,Pasar Babakan,Cabe Merah Keriting
+2026-12-04,60000.0,58500.0,Pasar Babakan,Cabe Merah Keriting
+2026-12-05,60000.0,58500.0,Pasar Babakan,Cabe Merah Keriting
+2026-12-06,60000.0,55500.0,Pasar Babakan,Cabe Merah Keriting
 2026-11-23,50000.0,49000.0,Pasar Babakan,Cabe Rawit Hijau
 2026-11-24,50000.0,49500.0,Pasar Babakan,Cabe Rawit Hijau
 2026-11-25,50000.0,50000.0,Pasar Babakan,Cabe Rawit Hijau
@@ -447,20 +447,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,4000.0,4000.0,Pasar Babakan,Jagung Pipilan Kering
 2026-12-05,4000.0,4000.0,Pasar Babakan,Jagung Pipilan Kering
 2026-12-06,4000.0,4000.0,Pasar Babakan,Jagung Pipilan Kering
-2026-11-23,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
-2026-11-24,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
-2026-11-25,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
-2026-11-26,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
-2026-11-27,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
-2026-11-28,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
-2026-11-29,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
-2026-11-30,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
-2026-12-01,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
-2026-12-02,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
-2026-12-03,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
-2026-12-04,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
-2026-12-05,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
-2026-12-06,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
 2026-11-23,40000.0,39500.0,Pasar Babakan,Ikan Bandeng
 2026-11-24,40000.0,38000.0,Pasar Babakan,Ikan Bandeng
 2026-11-25,40000.0,39000.0,Pasar Babakan,Ikan Bandeng
@@ -489,6 +475,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,50000.0,49000.0,Pasar Babakan,Ikan Kembung
 2026-12-05,50000.0,48500.0,Pasar Babakan,Ikan Kembung
 2026-12-06,50000.0,48500.0,Pasar Babakan,Ikan Kembung
+2026-11-23,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
+2026-11-24,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
+2026-11-25,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
+2026-11-26,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
+2026-11-27,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
+2026-11-28,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
+2026-11-29,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
+2026-11-30,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
+2026-12-01,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
+2026-12-02,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
+2026-12-03,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
+2026-12-04,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
+2026-12-05,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
+2026-12-06,3000.0,3000.0,Pasar Babakan,Indomie Kari Ayam
 2026-11-23,22000.0,22000.0,Pasar Babakan,Kacang Panjang
 2026-11-24,22000.0,22000.0,Pasar Babakan,Kacang Panjang
 2026-11-25,22000.0,22000.0,Pasar Babakan,Kacang Panjang
@@ -726,7 +726,7 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-03,10000.0,10500.0,Pasar Babakan,Sawi Hijau
 2026-12-04,10000.0,10500.0,Pasar Babakan,Sawi Hijau
 2026-12-05,10000.0,10000.0,Pasar Babakan,Sawi Hijau
-2026-12-06,10000.0,10000.0,Pasar Babakan,Sawi Hijau
+2026-12-06,10000.0,10500.0,Pasar Babakan,Sawi Hijau
 2026-11-23,4500.0,4500.0,Pasar Babakan,Susu Bubuk Putih Indomilk
 2026-11-24,4500.0,4500.0,Pasar Babakan,Susu Bubuk Putih Indomilk
 2026-11-25,4500.0,4500.0,Pasar Babakan,Susu Bubuk Putih Indomilk
@@ -783,6 +783,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,5000.0,5000.0,Pasar Babakan,Singkong
 2026-12-05,5000.0,5000.0,Pasar Babakan,Singkong
 2026-12-06,5000.0,5000.0,Pasar Babakan,Singkong
+2026-11-23,25000.0,25000.0,Pasar Babakan,Telur Ayam Broiler
+2026-11-24,25000.0,25000.0,Pasar Babakan,Telur Ayam Broiler
+2026-11-25,25000.0,25000.0,Pasar Babakan,Telur Ayam Broiler
+2026-11-26,25000.0,25000.0,Pasar Babakan,Telur Ayam Broiler
+2026-11-27,25000.0,25000.0,Pasar Babakan,Telur Ayam Broiler
+2026-11-28,25000.0,25500.0,Pasar Babakan,Telur Ayam Broiler
+2026-11-29,25000.0,25500.0,Pasar Babakan,Telur Ayam Broiler
+2026-11-30,25000.0,25500.0,Pasar Babakan,Telur Ayam Broiler
+2026-12-01,25000.0,26000.0,Pasar Babakan,Telur Ayam Broiler
+2026-12-02,25000.0,26000.0,Pasar Babakan,Telur Ayam Broiler
+2026-12-03,25000.0,26000.0,Pasar Babakan,Telur Ayam Broiler
+2026-12-04,25000.0,26000.0,Pasar Babakan,Telur Ayam Broiler
+2026-12-05,25000.0,26500.0,Pasar Babakan,Telur Ayam Broiler
+2026-12-06,25000.0,26500.0,Pasar Babakan,Telur Ayam Broiler
 2026-11-23,11000.0,11000.0,Pasar Babakan,Tepung Terigu Cakra Kembar
 2026-11-24,11000.0,11000.0,Pasar Babakan,Tepung Terigu Cakra Kembar
 2026-11-25,11000.0,11000.0,Pasar Babakan,Tepung Terigu Cakra Kembar
@@ -811,20 +825,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,12500.0,12500.0,Pasar Babakan,Susu Kental Manis Bendera Cokelat
 2026-12-05,12500.0,12500.0,Pasar Babakan,Susu Kental Manis Bendera Cokelat
 2026-12-06,12500.0,12500.0,Pasar Babakan,Susu Kental Manis Bendera Cokelat
-2026-11-23,25000.0,25000.0,Pasar Babakan,Telur Ayam Broiler
-2026-11-24,25000.0,25000.0,Pasar Babakan,Telur Ayam Broiler
-2026-11-25,25000.0,25000.0,Pasar Babakan,Telur Ayam Broiler
-2026-11-26,25000.0,25000.0,Pasar Babakan,Telur Ayam Broiler
-2026-11-27,25000.0,25000.0,Pasar Babakan,Telur Ayam Broiler
-2026-11-28,25000.0,25500.0,Pasar Babakan,Telur Ayam Broiler
-2026-11-29,25000.0,25500.0,Pasar Babakan,Telur Ayam Broiler
-2026-11-30,25000.0,25500.0,Pasar Babakan,Telur Ayam Broiler
-2026-12-01,25000.0,26000.0,Pasar Babakan,Telur Ayam Broiler
-2026-12-02,25000.0,26000.0,Pasar Babakan,Telur Ayam Broiler
-2026-12-03,25000.0,26000.0,Pasar Babakan,Telur Ayam Broiler
-2026-12-04,25000.0,26000.0,Pasar Babakan,Telur Ayam Broiler
-2026-12-05,25000.0,26500.0,Pasar Babakan,Telur Ayam Broiler
-2026-12-06,25000.0,26500.0,Pasar Babakan,Telur Ayam Broiler
 2026-11-23,12500.0,12500.0,Pasar Babakan,Susu Kental Manis Bendera Putih
 2026-11-24,12500.0,12500.0,Pasar Babakan,Susu Kental Manis Bendera Putih
 2026-11-25,12500.0,12500.0,Pasar Babakan,Susu Kental Manis Bendera Putih
@@ -881,6 +881,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,35000.0,35000.0,Pasar Babakan,Telur Bebek Asin
 2026-12-05,35000.0,35000.0,Pasar Babakan,Telur Bebek Asin
 2026-12-06,35000.0,35000.0,Pasar Babakan,Telur Bebek Asin
+2026-11-23,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
+2026-11-24,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
+2026-11-25,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
+2026-11-26,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
+2026-11-27,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
+2026-11-28,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
+2026-11-29,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
+2026-11-30,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
+2026-12-01,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
+2026-12-02,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
+2026-12-03,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
+2026-12-04,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
+2026-12-05,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
+2026-12-06,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
 2026-11-23,80000.0,80000.0,Pasar Babakan,Tepung Terigu Segitiga Biru
 2026-11-24,80000.0,80000.0,Pasar Babakan,Tepung Terigu Segitiga Biru
 2026-11-25,80000.0,80000.0,Pasar Babakan,Tepung Terigu Segitiga Biru
@@ -909,20 +923,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,75000.0,75000.0,Pasar Babakan,Teri Medan Basah
 2026-12-05,75000.0,75000.0,Pasar Babakan,Teri Medan Basah
 2026-12-06,75000.0,75000.0,Pasar Babakan,Teri Medan Basah
-2026-11-23,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
-2026-11-24,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
-2026-11-25,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
-2026-11-26,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
-2026-11-27,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
-2026-11-28,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
-2026-11-29,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
-2026-11-30,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
-2026-12-01,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
-2026-12-02,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
-2026-12-03,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
-2026-12-04,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
-2026-12-05,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
-2026-12-06,25000.0,25000.0,Pasar Babakan,Telur Bebek Mentah
 2026-11-23,13000.0,13000.0,Pasar Babakan,Tepung Terigu Kunci Biru
 2026-11-24,13000.0,13000.0,Pasar Babakan,Tepung Terigu Kunci Biru
 2026-11-25,13000.0,13000.0,Pasar Babakan,Tepung Terigu Kunci Biru
@@ -979,20 +979,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,22000.0,21000.0,Pasar Babakan,Tomat Buah
 2026-12-05,22000.0,21000.0,Pasar Babakan,Tomat Buah
 2026-12-06,22000.0,20500.0,Pasar Babakan,Tomat Buah
-2026-11-23,14000.0,12500.0,Pasar Babakan,Tomat Sayur
-2026-11-24,14000.0,12500.0,Pasar Babakan,Tomat Sayur
-2026-11-25,14000.0,12500.0,Pasar Babakan,Tomat Sayur
-2026-11-26,14000.0,12000.0,Pasar Babakan,Tomat Sayur
-2026-11-27,14000.0,12500.0,Pasar Babakan,Tomat Sayur
-2026-11-28,14000.0,12000.0,Pasar Babakan,Tomat Sayur
-2026-11-29,14000.0,11500.0,Pasar Babakan,Tomat Sayur
-2026-11-30,14000.0,12000.0,Pasar Babakan,Tomat Sayur
-2026-12-01,14000.0,12000.0,Pasar Babakan,Tomat Sayur
-2026-12-02,14000.0,12000.0,Pasar Babakan,Tomat Sayur
-2026-12-03,14000.0,12500.0,Pasar Babakan,Tomat Sayur
-2026-12-04,14000.0,14500.0,Pasar Babakan,Tomat Sayur
-2026-12-05,14000.0,14500.0,Pasar Babakan,Tomat Sayur
-2026-12-06,14000.0,13000.0,Pasar Babakan,Tomat Sayur
 2026-11-23,8000.0,8000.0,Pasar Babakan,Ubi Jalar
 2026-11-24,8000.0,8000.0,Pasar Babakan,Ubi Jalar
 2026-11-25,8000.0,8000.0,Pasar Babakan,Ubi Jalar
@@ -1007,6 +993,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,8000.0,8000.0,Pasar Babakan,Ubi Jalar
 2026-12-05,8000.0,8000.0,Pasar Babakan,Ubi Jalar
 2026-12-06,8000.0,8000.0,Pasar Babakan,Ubi Jalar
+2026-11-23,14000.0,12500.0,Pasar Babakan,Tomat Sayur
+2026-11-24,14000.0,12500.0,Pasar Babakan,Tomat Sayur
+2026-11-25,14000.0,12500.0,Pasar Babakan,Tomat Sayur
+2026-11-26,14000.0,12000.0,Pasar Babakan,Tomat Sayur
+2026-11-27,14000.0,12500.0,Pasar Babakan,Tomat Sayur
+2026-11-28,14000.0,12000.0,Pasar Babakan,Tomat Sayur
+2026-11-29,14000.0,11500.0,Pasar Babakan,Tomat Sayur
+2026-11-30,14000.0,12000.0,Pasar Babakan,Tomat Sayur
+2026-12-01,14000.0,12000.0,Pasar Babakan,Tomat Sayur
+2026-12-02,14000.0,12000.0,Pasar Babakan,Tomat Sayur
+2026-12-03,14000.0,12500.0,Pasar Babakan,Tomat Sayur
+2026-12-04,14000.0,14500.0,Pasar Babakan,Tomat Sayur
+2026-12-05,14000.0,14500.0,Pasar Babakan,Tomat Sayur
+2026-12-06,14000.0,13000.0,Pasar Babakan,Tomat Sayur
 2026-11-23,90000.0,84000.0,Pasar Babakan,Udang
 2026-11-24,90000.0,86000.0,Pasar Babakan,Udang
 2026-11-25,90000.0,87500.0,Pasar Babakan,Udang
@@ -1063,20 +1063,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,35000.0,34500.0,Pasar Ciledug,Bawang Merah
 2026-12-05,35000.0,34500.0,Pasar Ciledug,Bawang Merah
 2026-12-06,35000.0,35000.0,Pasar Ciledug,Bawang Merah
-2026-11-23,40000.0,39500.0,Pasar Ciledug,Bawang putih Katingan
-2026-11-24,40000.0,39500.0,Pasar Ciledug,Bawang putih Katingan
-2026-11-25,40000.0,39000.0,Pasar Ciledug,Bawang putih Katingan
-2026-11-26,40000.0,39000.0,Pasar Ciledug,Bawang putih Katingan
-2026-11-27,40000.0,39000.0,Pasar Ciledug,Bawang putih Katingan
-2026-11-28,40000.0,39000.0,Pasar Ciledug,Bawang putih Katingan
-2026-11-29,40000.0,39000.0,Pasar Ciledug,Bawang putih Katingan
-2026-11-30,40000.0,38500.0,Pasar Ciledug,Bawang putih Katingan
-2026-12-01,40000.0,38500.0,Pasar Ciledug,Bawang putih Katingan
-2026-12-02,40000.0,39000.0,Pasar Ciledug,Bawang putih Katingan
-2026-12-03,42000.0,38500.0,Pasar Ciledug,Bawang putih Katingan
-2026-12-04,42000.0,38500.0,Pasar Ciledug,Bawang putih Katingan
-2026-12-05,41000.0,38500.0,Pasar Ciledug,Bawang putih Katingan
-2026-12-06,40000.0,39000.0,Pasar Ciledug,Bawang putih Katingan
 2026-11-23,32000.0,32000.0,Pasar Ciledug,Bawang Putih
 2026-11-24,32000.0,32500.0,Pasar Ciledug,Bawang Putih
 2026-11-25,32000.0,32500.0,Pasar Ciledug,Bawang Putih
@@ -1091,6 +1077,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,32000.0,33000.0,Pasar Ciledug,Bawang Putih
 2026-12-05,32000.0,33500.0,Pasar Ciledug,Bawang Putih
 2026-12-06,32000.0,33000.0,Pasar Ciledug,Bawang Putih
+2026-11-23,40000.0,39500.0,Pasar Ciledug,Bawang putih Katingan
+2026-11-24,40000.0,39500.0,Pasar Ciledug,Bawang putih Katingan
+2026-11-25,40000.0,39000.0,Pasar Ciledug,Bawang putih Katingan
+2026-11-26,40000.0,39000.0,Pasar Ciledug,Bawang putih Katingan
+2026-11-27,40000.0,39000.0,Pasar Ciledug,Bawang putih Katingan
+2026-11-28,40000.0,39000.0,Pasar Ciledug,Bawang putih Katingan
+2026-11-29,40000.0,39000.0,Pasar Ciledug,Bawang putih Katingan
+2026-11-30,40000.0,38500.0,Pasar Ciledug,Bawang putih Katingan
+2026-12-01,40000.0,38500.0,Pasar Ciledug,Bawang putih Katingan
+2026-12-02,40000.0,39000.0,Pasar Ciledug,Bawang putih Katingan
+2026-12-03,42000.0,38500.0,Pasar Ciledug,Bawang putih Katingan
+2026-12-04,42000.0,38500.0,Pasar Ciledug,Bawang putih Katingan
+2026-12-05,41000.0,38500.0,Pasar Ciledug,Bawang putih Katingan
+2026-12-06,40000.0,39000.0,Pasar Ciledug,Bawang putih Katingan
 2026-11-23,20000.0,20000.0,Pasar Ciledug,Besi Beton 10 mm
 2026-11-24,20000.0,20000.0,Pasar Ciledug,Besi Beton 10 mm
 2026-11-25,20000.0,20000.0,Pasar Ciledug,Besi Beton 10 mm
@@ -1301,20 +1301,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,80000.0,79500.0,Pasar Ciledug,Cumi Asin
 2026-12-05,80000.0,79500.0,Pasar Ciledug,Cumi Asin
 2026-12-06,80000.0,79500.0,Pasar Ciledug,Cumi Asin
-2026-11-23,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
-2026-11-24,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
-2026-11-25,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
-2026-11-26,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
-2026-11-27,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
-2026-11-28,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
-2026-11-29,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
-2026-11-30,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
-2026-12-01,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
-2026-12-02,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
-2026-12-03,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
-2026-12-04,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
-2026-12-05,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
-2026-12-06,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
 2026-11-23,28000.0,28500.0,Pasar Ciledug,Daging Ayam Kampung
 2026-11-24,28000.0,28500.0,Pasar Ciledug,Daging Ayam Kampung
 2026-11-25,28000.0,28500.0,Pasar Ciledug,Daging Ayam Kampung
@@ -1329,6 +1315,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,28000.0,28500.0,Pasar Ciledug,Daging Ayam Kampung
 2026-12-05,28000.0,28500.0,Pasar Ciledug,Daging Ayam Kampung
 2026-12-06,28000.0,28500.0,Pasar Ciledug,Daging Ayam Kampung
+2026-11-23,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
+2026-11-24,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
+2026-11-25,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
+2026-11-26,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
+2026-11-27,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
+2026-11-28,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
+2026-11-29,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
+2026-11-30,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
+2026-12-01,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
+2026-12-02,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
+2026-12-03,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
+2026-12-04,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
+2026-12-05,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
+2026-12-06,7000.0,7000.0,Pasar Ciledug,Garam Beryodium Bata
 2026-11-23,170000.0,168500.0,Pasar Ciledug,Daging Kambing
 2026-11-24,170000.0,168500.0,Pasar Ciledug,Daging Kambing
 2026-11-25,170000.0,168500.0,Pasar Ciledug,Daging Kambing
@@ -1413,20 +1413,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,12500.0,13000.0,Pasar Ciledug,Gas Elpiji
 2026-12-05,12500.0,13000.0,Pasar Ciledug,Gas Elpiji
 2026-12-06,12500.0,13000.0,Pasar Ciledug,Gas Elpiji
-2026-11-23,16000.0,16000.0,Pasar Ciledug,Gula Impor
-2026-11-24,16000.0,16000.0,Pasar Ciledug,Gula Impor
-2026-11-25,16000.0,16000.0,Pasar Ciledug,Gula Impor
-2026-11-26,16000.0,16000.0,Pasar Ciledug,Gula Impor
-2026-11-27,16000.0,16000.0,Pasar Ciledug,Gula Impor
-2026-11-28,16000.0,16000.0,Pasar Ciledug,Gula Impor
-2026-11-29,16000.0,16000.0,Pasar Ciledug,Gula Impor
-2026-11-30,16000.0,16000.0,Pasar Ciledug,Gula Impor
-2026-12-01,16000.0,16000.0,Pasar Ciledug,Gula Impor
-2026-12-02,16000.0,16000.0,Pasar Ciledug,Gula Impor
-2026-12-03,16000.0,16000.0,Pasar Ciledug,Gula Impor
-2026-12-04,16000.0,16000.0,Pasar Ciledug,Gula Impor
-2026-12-05,16000.0,16000.0,Pasar Ciledug,Gula Impor
-2026-12-06,16000.0,16000.0,Pasar Ciledug,Gula Impor
 2026-11-23,19000.0,19000.0,Pasar Ciledug,Gula Batu
 2026-11-24,19000.0,19000.0,Pasar Ciledug,Gula Batu
 2026-11-25,19000.0,19000.0,Pasar Ciledug,Gula Batu
@@ -1441,20 +1427,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,19000.0,19000.0,Pasar Ciledug,Gula Batu
 2026-12-05,19000.0,19000.0,Pasar Ciledug,Gula Batu
 2026-12-06,19000.0,19000.0,Pasar Ciledug,Gula Batu
-2026-11-23,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
-2026-11-24,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
-2026-11-25,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
-2026-11-26,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
-2026-11-27,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
-2026-11-28,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
-2026-11-29,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
-2026-11-30,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
-2026-12-01,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
-2026-12-02,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
-2026-12-03,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
-2026-12-04,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
-2026-12-05,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
-2026-12-06,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
+2026-11-23,16000.0,16000.0,Pasar Ciledug,Gula Impor
+2026-11-24,16000.0,16000.0,Pasar Ciledug,Gula Impor
+2026-11-25,16000.0,16000.0,Pasar Ciledug,Gula Impor
+2026-11-26,16000.0,16000.0,Pasar Ciledug,Gula Impor
+2026-11-27,16000.0,16000.0,Pasar Ciledug,Gula Impor
+2026-11-28,16000.0,16000.0,Pasar Ciledug,Gula Impor
+2026-11-29,16000.0,16000.0,Pasar Ciledug,Gula Impor
+2026-11-30,16000.0,16000.0,Pasar Ciledug,Gula Impor
+2026-12-01,16000.0,16000.0,Pasar Ciledug,Gula Impor
+2026-12-02,16000.0,16000.0,Pasar Ciledug,Gula Impor
+2026-12-03,16000.0,16000.0,Pasar Ciledug,Gula Impor
+2026-12-04,16000.0,16000.0,Pasar Ciledug,Gula Impor
+2026-12-05,16000.0,16000.0,Pasar Ciledug,Gula Impor
+2026-12-06,16000.0,16000.0,Pasar Ciledug,Gula Impor
 2026-11-23,18000.0,18000.0,Pasar Ciledug,Gula Merah
 2026-11-24,18000.0,18000.0,Pasar Ciledug,Gula Merah
 2026-11-25,18000.0,18000.0,Pasar Ciledug,Gula Merah
@@ -1469,6 +1455,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,18000.0,18000.0,Pasar Ciledug,Gula Merah
 2026-12-05,18000.0,18000.0,Pasar Ciledug,Gula Merah
 2026-12-06,18000.0,18000.0,Pasar Ciledug,Gula Merah
+2026-11-23,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
+2026-11-24,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
+2026-11-25,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
+2026-11-26,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
+2026-11-27,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
+2026-11-28,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
+2026-11-29,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
+2026-11-30,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
+2026-12-01,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
+2026-12-02,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
+2026-12-03,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
+2026-12-04,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
+2026-12-05,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
+2026-12-06,18000.0,18000.0,Pasar Ciledug,Ikan Asin Kembung
 2026-11-23,19000.0,19000.0,Pasar Ciledug,Gula Pasir lokal
 2026-11-24,19000.0,19000.0,Pasar Ciledug,Gula Pasir lokal
 2026-11-25,19000.0,19000.0,Pasar Ciledug,Gula Pasir lokal
@@ -1553,20 +1553,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,110000.0,110500.0,Pasar Ciledug,Ikan Kembung Layang
 2026-12-05,110000.0,110500.0,Pasar Ciledug,Ikan Kembung Layang
 2026-12-06,110000.0,110500.0,Pasar Ciledug,Ikan Kembung Layang
-2026-11-23,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
-2026-11-24,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
-2026-11-25,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
-2026-11-26,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
-2026-11-27,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
-2026-11-28,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
-2026-11-29,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
-2026-11-30,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
-2026-12-01,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
-2026-12-02,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
-2026-12-03,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
-2026-12-04,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
-2026-12-05,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
-2026-12-06,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
 2026-11-23,50000.0,49000.0,Pasar Ciledug,Ikan Kembung
 2026-11-24,50000.0,49000.0,Pasar Ciledug,Ikan Kembung
 2026-11-25,50000.0,49000.0,Pasar Ciledug,Ikan Kembung
@@ -1581,6 +1567,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,50000.0,49500.0,Pasar Ciledug,Ikan Kembung
 2026-12-05,50000.0,49500.0,Pasar Ciledug,Ikan Kembung
 2026-12-06,50000.0,49500.0,Pasar Ciledug,Ikan Kembung
+2026-11-23,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
+2026-11-24,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
+2026-11-25,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
+2026-11-26,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
+2026-11-27,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
+2026-11-28,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
+2026-11-29,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
+2026-11-30,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
+2026-12-01,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
+2026-12-02,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
+2026-12-03,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
+2026-12-04,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
+2026-12-05,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
+2026-12-06,3000.0,3000.0,Pasar Ciledug,Indomie Kari Ayam
 2026-11-23,32000.0,32000.0,Pasar Ciledug,Ikan Mas
 2026-11-24,32000.0,32000.0,Pasar Ciledug,Ikan Mas
 2026-11-25,32000.0,32000.0,Pasar Ciledug,Ikan Mas
@@ -1651,6 +1651,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,10000.0,10000.0,Pasar Ciledug,Jagung Pipilan
 2026-12-05,10000.0,10000.0,Pasar Ciledug,Jagung Pipilan
 2026-12-06,10000.0,10000.0,Pasar Ciledug,Jagung Pipilan
+2026-11-23,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
+2026-11-24,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
+2026-11-25,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
+2026-11-26,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
+2026-11-27,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
+2026-11-28,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
+2026-11-29,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
+2026-11-30,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
+2026-12-01,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
+2026-12-02,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
+2026-12-03,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
+2026-12-04,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
+2026-12-05,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
+2026-12-06,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
 2026-11-23,28000.0,27500.0,Pasar Ciledug,Kacang Hijau
 2026-11-24,28000.0,27500.0,Pasar Ciledug,Kacang Hijau
 2026-11-25,28000.0,25000.0,Pasar Ciledug,Kacang Hijau
@@ -1679,34 +1693,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,23000.0,23000.0,Pasar Ciledug,Kacang Panjang
 2026-12-05,23000.0,23000.0,Pasar Ciledug,Kacang Panjang
 2026-12-06,23000.0,23000.0,Pasar Ciledug,Kacang Panjang
-2026-11-23,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
-2026-11-24,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
-2026-11-25,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
-2026-11-26,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
-2026-11-27,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
-2026-11-28,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
-2026-11-29,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
-2026-11-30,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
-2026-12-01,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
-2026-12-02,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
-2026-12-03,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
-2026-12-04,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
-2026-12-05,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
-2026-12-06,14000.0,14000.0,Pasar Ciledug,Kacang Kedelai Impor
-2026-11-23,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
-2026-11-24,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
-2026-11-25,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
-2026-11-26,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
-2026-11-27,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
-2026-11-28,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
-2026-11-29,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
-2026-11-30,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
-2026-12-01,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
-2026-12-02,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
-2026-12-03,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
-2026-12-04,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
-2026-12-05,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
-2026-12-06,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
 2026-11-23,29000.0,29000.0,Pasar Ciledug,Kacang Tanah kupas
 2026-11-24,29000.0,29000.0,Pasar Ciledug,Kacang Tanah kupas
 2026-11-25,29000.0,29000.0,Pasar Ciledug,Kacang Tanah kupas
@@ -1721,6 +1707,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,29000.0,29000.0,Pasar Ciledug,Kacang Tanah kupas
 2026-12-05,29000.0,29000.0,Pasar Ciledug,Kacang Tanah kupas
 2026-12-06,29000.0,29000.0,Pasar Ciledug,Kacang Tanah kupas
+2026-11-23,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
+2026-11-24,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
+2026-11-25,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
+2026-11-26,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
+2026-11-27,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
+2026-11-28,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
+2026-11-29,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
+2026-11-30,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
+2026-12-01,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
+2026-12-02,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
+2026-12-03,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
+2026-12-04,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
+2026-12-05,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
+2026-12-06,13000.0,13000.0,Pasar Ciledug,Kacang Kedelai Lokal
 2026-11-23,3500.0,3500.0,Pasar Ciledug,Ketela Pohon/Singkong
 2026-11-24,3500.0,3500.0,Pasar Ciledug,Ketela Pohon/Singkong
 2026-11-25,3500.0,3500.0,Pasar Ciledug,Ketela Pohon/Singkong
@@ -1889,20 +1889,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,19000.0,19000.0,Pasar Ciledug,Minyak Goreng Kemasan Sederhana
 2026-12-05,19000.0,19000.0,Pasar Ciledug,Minyak Goreng Kemasan Sederhana
 2026-12-06,19000.0,19000.0,Pasar Ciledug,Minyak Goreng Kemasan Sederhana
-2026-11-23,12000.0,12000.0,Pasar Ciledug,Sawi Hijau
-2026-11-24,12000.0,12000.0,Pasar Ciledug,Sawi Hijau
-2026-11-25,12000.0,12000.0,Pasar Ciledug,Sawi Hijau
-2026-11-26,12000.0,12000.0,Pasar Ciledug,Sawi Hijau
-2026-11-27,12000.0,12000.0,Pasar Ciledug,Sawi Hijau
-2026-11-28,12000.0,11500.0,Pasar Ciledug,Sawi Hijau
-2026-11-29,12000.0,11500.0,Pasar Ciledug,Sawi Hijau
-2026-11-30,12000.0,11500.0,Pasar Ciledug,Sawi Hijau
-2026-12-01,12000.0,11500.0,Pasar Ciledug,Sawi Hijau
-2026-12-02,12000.0,11500.0,Pasar Ciledug,Sawi Hijau
-2026-12-03,12000.0,11500.0,Pasar Ciledug,Sawi Hijau
-2026-12-04,12000.0,11500.0,Pasar Ciledug,Sawi Hijau
-2026-12-05,12000.0,11500.0,Pasar Ciledug,Sawi Hijau
-2026-12-06,12000.0,11500.0,Pasar Ciledug,Sawi Hijau
 2026-11-23,22000.0,22000.0,Pasar Ciledug,Minyak Goreng Tropical
 2026-11-24,22000.0,22000.0,Pasar Ciledug,Minyak Goreng Tropical
 2026-11-25,22000.0,22000.0,Pasar Ciledug,Minyak Goreng Tropical
@@ -1917,6 +1903,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,22000.0,21500.0,Pasar Ciledug,Minyak Goreng Tropical
 2026-12-05,22000.0,21500.0,Pasar Ciledug,Minyak Goreng Tropical
 2026-12-06,22000.0,21500.0,Pasar Ciledug,Minyak Goreng Tropical
+2026-11-23,12000.0,12000.0,Pasar Ciledug,Sawi Hijau
+2026-11-24,12000.0,12000.0,Pasar Ciledug,Sawi Hijau
+2026-11-25,12000.0,12000.0,Pasar Ciledug,Sawi Hijau
+2026-11-26,12000.0,12000.0,Pasar Ciledug,Sawi Hijau
+2026-11-27,12000.0,12000.0,Pasar Ciledug,Sawi Hijau
+2026-11-28,12000.0,11500.0,Pasar Ciledug,Sawi Hijau
+2026-11-29,12000.0,11500.0,Pasar Ciledug,Sawi Hijau
+2026-11-30,12000.0,11500.0,Pasar Ciledug,Sawi Hijau
+2026-12-01,12000.0,11500.0,Pasar Ciledug,Sawi Hijau
+2026-12-02,12000.0,11500.0,Pasar Ciledug,Sawi Hijau
+2026-12-03,12000.0,11500.0,Pasar Ciledug,Sawi Hijau
+2026-12-04,12000.0,11500.0,Pasar Ciledug,Sawi Hijau
+2026-12-05,12000.0,11500.0,Pasar Ciledug,Sawi Hijau
+2026-12-06,12000.0,11500.0,Pasar Ciledug,Sawi Hijau
 2026-11-23,14000.0,13500.0,Pasar Ciledug,Sawi Petsay
 2026-11-24,14000.0,13500.0,Pasar Ciledug,Sawi Petsay
 2026-11-25,14000.0,14000.0,Pasar Ciledug,Sawi Petsay
@@ -2029,20 +2029,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,11000.0,11000.0,Pasar Ciledug,Susu Kental Manis Indomilk
 2026-12-05,11000.0,11000.0,Pasar Ciledug,Susu Kental Manis Indomilk
 2026-12-06,11000.0,11000.0,Pasar Ciledug,Susu Kental Manis Indomilk
-2026-11-23,25000.0,25000.0,Pasar Ciledug,Telur Ayam Broiler
-2026-11-24,25000.0,25000.0,Pasar Ciledug,Telur Ayam Broiler
-2026-11-25,25000.0,25000.0,Pasar Ciledug,Telur Ayam Broiler
-2026-11-26,25000.0,25500.0,Pasar Ciledug,Telur Ayam Broiler
-2026-11-27,25000.0,25500.0,Pasar Ciledug,Telur Ayam Broiler
-2026-11-28,25000.0,25500.0,Pasar Ciledug,Telur Ayam Broiler
-2026-11-29,25000.0,25500.0,Pasar Ciledug,Telur Ayam Broiler
-2026-11-30,25000.0,25500.0,Pasar Ciledug,Telur Ayam Broiler
-2026-12-01,25000.0,25500.0,Pasar Ciledug,Telur Ayam Broiler
-2026-12-02,26000.0,25500.0,Pasar Ciledug,Telur Ayam Broiler
-2026-12-03,26000.0,25500.0,Pasar Ciledug,Telur Ayam Broiler
-2026-12-04,27000.0,25500.0,Pasar Ciledug,Telur Ayam Broiler
-2026-12-05,27000.0,26000.0,Pasar Ciledug,Telur Ayam Broiler
-2026-12-06,27000.0,26000.0,Pasar Ciledug,Telur Ayam Broiler
 2026-11-23,12500.0,12500.0,Pasar Ciledug,Susu Kental Manis Bendera Putih
 2026-11-24,12500.0,12500.0,Pasar Ciledug,Susu Kental Manis Bendera Putih
 2026-11-25,12500.0,12500.0,Pasar Ciledug,Susu Kental Manis Bendera Putih
@@ -2057,6 +2043,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,12500.0,12500.0,Pasar Ciledug,Susu Kental Manis Bendera Putih
 2026-12-05,12500.0,12500.0,Pasar Ciledug,Susu Kental Manis Bendera Putih
 2026-12-06,12500.0,12500.0,Pasar Ciledug,Susu Kental Manis Bendera Putih
+2026-11-23,25000.0,25000.0,Pasar Ciledug,Telur Ayam Broiler
+2026-11-24,25000.0,25000.0,Pasar Ciledug,Telur Ayam Broiler
+2026-11-25,25000.0,25000.0,Pasar Ciledug,Telur Ayam Broiler
+2026-11-26,25000.0,25500.0,Pasar Ciledug,Telur Ayam Broiler
+2026-11-27,25000.0,25500.0,Pasar Ciledug,Telur Ayam Broiler
+2026-11-28,25000.0,25500.0,Pasar Ciledug,Telur Ayam Broiler
+2026-11-29,25000.0,25500.0,Pasar Ciledug,Telur Ayam Broiler
+2026-11-30,25000.0,25500.0,Pasar Ciledug,Telur Ayam Broiler
+2026-12-01,25000.0,25500.0,Pasar Ciledug,Telur Ayam Broiler
+2026-12-02,26000.0,25500.0,Pasar Ciledug,Telur Ayam Broiler
+2026-12-03,26000.0,25500.0,Pasar Ciledug,Telur Ayam Broiler
+2026-12-04,27000.0,25500.0,Pasar Ciledug,Telur Ayam Broiler
+2026-12-05,27000.0,26000.0,Pasar Ciledug,Telur Ayam Broiler
+2026-12-06,27000.0,26000.0,Pasar Ciledug,Telur Ayam Broiler
 2026-11-23,25000.0,25000.0,Pasar Ciledug,Telur Ayam Kampung
 2026-11-24,25000.0,25000.0,Pasar Ciledug,Telur Ayam Kampung
 2026-11-25,25000.0,25000.0,Pasar Ciledug,Telur Ayam Kampung
@@ -2141,20 +2141,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,12000.0,12000.0,Pasar Ciledug,Tepung Terigu Segi Tiga Biru
 2026-12-05,12000.0,12000.0,Pasar Ciledug,Tepung Terigu Segi Tiga Biru
 2026-12-06,12000.0,12000.0,Pasar Ciledug,Tepung Terigu Segi Tiga Biru
-2026-11-23,80000.0,79500.0,Pasar Ciledug,Teri Medan Kering
-2026-11-24,80000.0,79500.0,Pasar Ciledug,Teri Medan Kering
-2026-11-25,80000.0,79500.0,Pasar Ciledug,Teri Medan Kering
-2026-11-26,80000.0,79500.0,Pasar Ciledug,Teri Medan Kering
-2026-11-27,80000.0,80000.0,Pasar Ciledug,Teri Medan Kering
-2026-11-28,80000.0,79500.0,Pasar Ciledug,Teri Medan Kering
-2026-11-29,80000.0,79500.0,Pasar Ciledug,Teri Medan Kering
-2026-11-30,80000.0,80000.0,Pasar Ciledug,Teri Medan Kering
-2026-12-01,80000.0,80000.0,Pasar Ciledug,Teri Medan Kering
-2026-12-02,80000.0,79500.0,Pasar Ciledug,Teri Medan Kering
-2026-12-03,80000.0,78000.0,Pasar Ciledug,Teri Medan Kering
-2026-12-04,80000.0,77000.0,Pasar Ciledug,Teri Medan Kering
-2026-12-05,80000.0,78500.0,Pasar Ciledug,Teri Medan Kering
-2026-12-06,80000.0,74000.0,Pasar Ciledug,Teri Medan Kering
 2026-11-23,50000.0,50500.0,Pasar Ciledug,Teri Medan Basah
 2026-11-24,50000.0,50500.0,Pasar Ciledug,Teri Medan Basah
 2026-11-25,50000.0,50500.0,Pasar Ciledug,Teri Medan Basah
@@ -2169,6 +2155,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,50000.0,50500.0,Pasar Ciledug,Teri Medan Basah
 2026-12-05,50000.0,50500.0,Pasar Ciledug,Teri Medan Basah
 2026-12-06,50000.0,50500.0,Pasar Ciledug,Teri Medan Basah
+2026-11-23,80000.0,79500.0,Pasar Ciledug,Teri Medan Kering
+2026-11-24,80000.0,79500.0,Pasar Ciledug,Teri Medan Kering
+2026-11-25,80000.0,79500.0,Pasar Ciledug,Teri Medan Kering
+2026-11-26,80000.0,79500.0,Pasar Ciledug,Teri Medan Kering
+2026-11-27,80000.0,80000.0,Pasar Ciledug,Teri Medan Kering
+2026-11-28,80000.0,79500.0,Pasar Ciledug,Teri Medan Kering
+2026-11-29,80000.0,79500.0,Pasar Ciledug,Teri Medan Kering
+2026-11-30,80000.0,80000.0,Pasar Ciledug,Teri Medan Kering
+2026-12-01,80000.0,80000.0,Pasar Ciledug,Teri Medan Kering
+2026-12-02,80000.0,79500.0,Pasar Ciledug,Teri Medan Kering
+2026-12-03,80000.0,78000.0,Pasar Ciledug,Teri Medan Kering
+2026-12-04,80000.0,77000.0,Pasar Ciledug,Teri Medan Kering
+2026-12-05,80000.0,78500.0,Pasar Ciledug,Teri Medan Kering
+2026-12-06,80000.0,74000.0,Pasar Ciledug,Teri Medan Kering
 2026-11-23,25000.0,24500.0,Pasar Ciledug,Tomat Buah
 2026-11-24,25000.0,24500.0,Pasar Ciledug,Tomat Buah
 2026-11-25,25000.0,24500.0,Pasar Ciledug,Tomat Buah
@@ -2351,34 +2351,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,30000.0,27000.0,Pasar Cipeujeuh,Cabe Hijau
 2026-12-05,30000.0,26500.0,Pasar Cipeujeuh,Cabe Hijau
 2026-12-06,30000.0,27000.0,Pasar Cipeujeuh,Cabe Hijau
-2026-11-23,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
-2026-11-24,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
-2026-11-25,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
-2026-11-26,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
-2026-11-27,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
-2026-11-28,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
-2026-11-29,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
-2026-11-30,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
-2026-12-01,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
-2026-12-02,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
-2026-12-03,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
-2026-12-04,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
-2026-12-05,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
-2026-12-06,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
-2026-11-23,8000.0,8000.0,Pasar Cipeujeuh,Buncis
-2026-11-24,8000.0,8000.0,Pasar Cipeujeuh,Buncis
-2026-11-25,8000.0,8000.0,Pasar Cipeujeuh,Buncis
-2026-11-26,8000.0,8000.0,Pasar Cipeujeuh,Buncis
-2026-11-27,8000.0,8000.0,Pasar Cipeujeuh,Buncis
-2026-11-28,8000.0,8000.0,Pasar Cipeujeuh,Buncis
-2026-11-29,8000.0,8000.0,Pasar Cipeujeuh,Buncis
-2026-11-30,8000.0,8000.0,Pasar Cipeujeuh,Buncis
-2026-12-01,8000.0,8000.0,Pasar Cipeujeuh,Buncis
-2026-12-02,8000.0,8000.0,Pasar Cipeujeuh,Buncis
-2026-12-03,8000.0,8000.0,Pasar Cipeujeuh,Buncis
-2026-12-04,8000.0,8000.0,Pasar Cipeujeuh,Buncis
-2026-12-05,8000.0,8000.0,Pasar Cipeujeuh,Buncis
-2026-12-06,8000.0,8000.0,Pasar Cipeujeuh,Buncis
 2026-11-23,35000.0,34500.0,Pasar Cipeujeuh,Cabe Merah Biasa
 2026-11-24,30000.0,34000.0,Pasar Cipeujeuh,Cabe Merah Biasa
 2026-11-25,30000.0,34000.0,Pasar Cipeujeuh,Cabe Merah Biasa
@@ -2393,6 +2365,34 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,32000.0,34000.0,Pasar Cipeujeuh,Cabe Merah Biasa
 2026-12-05,32000.0,34000.0,Pasar Cipeujeuh,Cabe Merah Biasa
 2026-12-06,32000.0,35000.0,Pasar Cipeujeuh,Cabe Merah Biasa
+2026-11-23,8000.0,8000.0,Pasar Cipeujeuh,Buncis
+2026-11-24,8000.0,8000.0,Pasar Cipeujeuh,Buncis
+2026-11-25,8000.0,8000.0,Pasar Cipeujeuh,Buncis
+2026-11-26,8000.0,8000.0,Pasar Cipeujeuh,Buncis
+2026-11-27,8000.0,8000.0,Pasar Cipeujeuh,Buncis
+2026-11-28,8000.0,8000.0,Pasar Cipeujeuh,Buncis
+2026-11-29,8000.0,8000.0,Pasar Cipeujeuh,Buncis
+2026-11-30,8000.0,8000.0,Pasar Cipeujeuh,Buncis
+2026-12-01,8000.0,8000.0,Pasar Cipeujeuh,Buncis
+2026-12-02,8000.0,8000.0,Pasar Cipeujeuh,Buncis
+2026-12-03,8000.0,8000.0,Pasar Cipeujeuh,Buncis
+2026-12-04,8000.0,8000.0,Pasar Cipeujeuh,Buncis
+2026-12-05,8000.0,8000.0,Pasar Cipeujeuh,Buncis
+2026-12-06,8000.0,8000.0,Pasar Cipeujeuh,Buncis
+2026-11-23,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
+2026-11-24,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
+2026-11-25,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
+2026-11-26,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
+2026-11-27,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
+2026-11-28,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
+2026-11-29,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
+2026-11-30,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
+2026-12-01,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
+2026-12-02,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
+2026-12-03,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
+2026-12-04,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
+2026-12-05,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
+2026-12-06,16500.0,16500.0,Pasar Cipeujeuh,Beras Premium Super
 2026-11-23,60000.0,57000.0,Pasar Cipeujeuh,Cabe Merah Keriting
 2026-11-24,55000.0,56500.0,Pasar Cipeujeuh,Cabe Merah Keriting
 2026-11-25,55000.0,56000.0,Pasar Cipeujeuh,Cabe Merah Keriting
@@ -2435,20 +2435,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,70000.0,72000.0,Pasar Cipeujeuh,Cabe Rawit Merah
 2026-12-05,70000.0,68000.0,Pasar Cipeujeuh,Cabe Rawit Merah
 2026-12-06,70000.0,71000.0,Pasar Cipeujeuh,Cabe Rawit Merah
-2026-11-23,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
-2026-11-24,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
-2026-11-25,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
-2026-11-26,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
-2026-11-27,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
-2026-11-28,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
-2026-11-29,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
-2026-11-30,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
-2026-12-01,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
-2026-12-02,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
-2026-12-03,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
-2026-12-04,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
-2026-12-05,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
-2026-12-06,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
 2026-11-23,42000.0,41500.0,Pasar Cipeujeuh,Daging Ayam Broiler
 2026-11-24,38000.0,41500.0,Pasar Cipeujeuh,Daging Ayam Broiler
 2026-11-25,38000.0,41500.0,Pasar Cipeujeuh,Daging Ayam Broiler
@@ -2463,6 +2449,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,38000.0,40000.0,Pasar Cipeujeuh,Daging Ayam Broiler
 2026-12-05,38000.0,40000.0,Pasar Cipeujeuh,Daging Ayam Broiler
 2026-12-06,38000.0,40000.0,Pasar Cipeujeuh,Daging Ayam Broiler
+2026-11-23,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
+2026-11-24,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
+2026-11-25,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
+2026-11-26,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
+2026-11-27,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
+2026-11-28,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
+2026-11-29,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
+2026-11-30,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
+2026-12-01,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
+2026-12-02,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
+2026-12-03,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
+2026-12-04,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
+2026-12-05,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
+2026-12-06,55000.0,55000.0,Pasar Cipeujeuh,Daging Ayam Kampung
 2026-11-23,150000.0,148000.0,Pasar Cipeujeuh,Daging Sapi Kw 2
 2026-11-24,150000.0,148000.0,Pasar Cipeujeuh,Daging Sapi Kw 2
 2026-11-25,150000.0,148000.0,Pasar Cipeujeuh,Daging Sapi Kw 2
@@ -2575,20 +2575,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,15000.0,15000.0,Pasar Cipeujeuh,Ikan Asin Kembung
 2026-12-05,15000.0,15000.0,Pasar Cipeujeuh,Ikan Asin Kembung
 2026-12-06,15000.0,15000.0,Pasar Cipeujeuh,Ikan Asin Kembung
-2026-11-23,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
-2026-11-24,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
-2026-11-25,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
-2026-11-26,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
-2026-11-27,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
-2026-11-28,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
-2026-11-29,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
-2026-11-30,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
-2026-12-01,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
-2026-12-02,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
-2026-12-03,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
-2026-12-04,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
-2026-12-05,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
-2026-12-06,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
 2026-11-23,19000.0,19000.0,Pasar Cipeujeuh,Gula Merah
 2026-11-24,19000.0,19000.0,Pasar Cipeujeuh,Gula Merah
 2026-11-25,19000.0,19000.0,Pasar Cipeujeuh,Gula Merah
@@ -2603,6 +2589,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,19000.0,19000.0,Pasar Cipeujeuh,Gula Merah
 2026-12-05,19000.0,19000.0,Pasar Cipeujeuh,Gula Merah
 2026-12-06,19000.0,19000.0,Pasar Cipeujeuh,Gula Merah
+2026-11-23,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
+2026-11-24,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
+2026-11-25,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
+2026-11-26,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
+2026-11-27,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
+2026-11-28,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
+2026-11-29,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
+2026-11-30,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
+2026-12-01,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
+2026-12-02,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
+2026-12-03,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
+2026-12-04,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
+2026-12-05,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
+2026-12-06,18000.0,18000.0,Pasar Cipeujeuh,Gula Pasir lokal
 2026-11-23,45000.0,45000.0,Pasar Cipeujeuh,Ikan Asin Tiga Wajan
 2026-11-24,45000.0,45000.0,Pasar Cipeujeuh,Ikan Asin Tiga Wajan
 2026-11-25,45000.0,45000.0,Pasar Cipeujeuh,Ikan Asin Tiga Wajan
@@ -2659,20 +2659,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,32000.0,32000.0,Pasar Cipeujeuh,Ikan Kembung
 2026-12-05,32000.0,32000.0,Pasar Cipeujeuh,Ikan Kembung
 2026-12-06,32000.0,32000.0,Pasar Cipeujeuh,Ikan Kembung
-2026-11-23,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
-2026-11-24,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
-2026-11-25,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
-2026-11-26,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
-2026-11-27,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
-2026-11-28,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
-2026-11-29,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
-2026-11-30,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
-2026-12-01,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
-2026-12-02,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
-2026-12-03,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
-2026-12-04,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
-2026-12-05,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
-2026-12-06,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
 2026-11-23,35000.0,35000.0,Pasar Cipeujeuh,Indomie Kari Ayam
 2026-11-24,35000.0,35000.0,Pasar Cipeujeuh,Indomie Kari Ayam
 2026-11-25,35000.0,35000.0,Pasar Cipeujeuh,Indomie Kari Ayam
@@ -2687,20 +2673,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,35000.0,35000.0,Pasar Cipeujeuh,Indomie Kari Ayam
 2026-12-05,35000.0,35000.0,Pasar Cipeujeuh,Indomie Kari Ayam
 2026-12-06,35000.0,35000.0,Pasar Cipeujeuh,Indomie Kari Ayam
-2026-11-23,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
-2026-11-24,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
-2026-11-25,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
-2026-11-26,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
-2026-11-27,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
-2026-11-28,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
-2026-11-29,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
-2026-11-30,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
-2026-12-01,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
-2026-12-02,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
-2026-12-03,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
-2026-12-04,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
-2026-12-05,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
-2026-12-06,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
+2026-11-23,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
+2026-11-24,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
+2026-11-25,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
+2026-11-26,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
+2026-11-27,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
+2026-11-28,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
+2026-11-29,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
+2026-11-30,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
+2026-12-01,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
+2026-12-02,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
+2026-12-03,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
+2026-12-04,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
+2026-12-05,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
+2026-12-06,23000.0,23000.0,Pasar Cipeujeuh,Kacang Panjang
 2026-11-23,20000.0,20000.0,Pasar Cipeujeuh,Kacang Hijau
 2026-11-24,20000.0,20000.0,Pasar Cipeujeuh,Kacang Hijau
 2026-11-25,20000.0,20000.0,Pasar Cipeujeuh,Kacang Hijau
@@ -2715,20 +2701,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,20000.0,20000.0,Pasar Cipeujeuh,Kacang Hijau
 2026-12-05,20000.0,20000.0,Pasar Cipeujeuh,Kacang Hijau
 2026-12-06,20000.0,20000.0,Pasar Cipeujeuh,Kacang Hijau
-2026-11-23,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
-2026-11-24,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
-2026-11-25,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
-2026-11-26,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
-2026-11-27,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
-2026-11-28,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
-2026-11-29,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
-2026-11-30,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
-2026-12-01,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
-2026-12-02,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
-2026-12-03,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
-2026-12-04,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
-2026-12-05,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
-2026-12-06,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
+2026-11-23,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
+2026-11-24,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
+2026-11-25,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
+2026-11-26,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
+2026-11-27,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
+2026-11-28,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
+2026-11-29,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
+2026-11-30,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
+2026-12-01,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
+2026-12-02,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
+2026-12-03,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
+2026-12-04,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
+2026-12-05,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
+2026-12-06,11000.0,11000.0,Pasar Cipeujeuh,Margarine Blue Band
 2026-11-23,9000.0,9000.0,Pasar Cipeujeuh,Kacang Kedelai Impor
 2026-11-24,9000.0,9000.0,Pasar Cipeujeuh,Kacang Kedelai Impor
 2026-11-25,9000.0,9000.0,Pasar Cipeujeuh,Kacang Kedelai Impor
@@ -2743,6 +2729,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,9000.0,9000.0,Pasar Cipeujeuh,Kacang Kedelai Impor
 2026-12-05,9000.0,9000.0,Pasar Cipeujeuh,Kacang Kedelai Impor
 2026-12-06,9000.0,9000.0,Pasar Cipeujeuh,Kacang Kedelai Impor
+2026-11-23,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
+2026-11-24,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
+2026-11-25,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
+2026-11-26,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
+2026-11-27,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
+2026-11-28,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
+2026-11-29,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
+2026-11-30,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
+2026-12-01,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
+2026-12-02,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
+2026-12-03,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
+2026-12-04,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
+2026-12-05,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
+2026-12-06,12000.0,12000.0,Pasar Cipeujeuh,Kacang Kedelai Lokal
 2026-11-23,24000.0,24000.0,Pasar Cipeujeuh,Kacang Tanah kupas
 2026-11-24,24000.0,24000.0,Pasar Cipeujeuh,Kacang Tanah kupas
 2026-11-25,24000.0,24000.0,Pasar Cipeujeuh,Kacang Tanah kupas
@@ -2827,20 +2827,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,25000.0,26500.0,Pasar Cipeujeuh,Mie Instan Sedaap Soto
 2026-12-05,25000.0,26500.0,Pasar Cipeujeuh,Mie Instan Sedaap Soto
 2026-12-06,25000.0,26500.0,Pasar Cipeujeuh,Mie Instan Sedaap Soto
-2026-11-23,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
-2026-11-24,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
-2026-11-25,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
-2026-11-26,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
-2026-11-27,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
-2026-11-28,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
-2026-11-29,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
-2026-11-30,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
-2026-12-01,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
-2026-12-02,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
-2026-12-03,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
-2026-12-04,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
-2026-12-05,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
-2026-12-06,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
 2026-11-23,22000.0,21500.0,Pasar Cipeujeuh,Minyak Goreng Curah
 2026-11-24,22000.0,21500.0,Pasar Cipeujeuh,Minyak Goreng Curah
 2026-11-25,22000.0,21500.0,Pasar Cipeujeuh,Minyak Goreng Curah
@@ -2855,6 +2841,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,22000.0,21500.0,Pasar Cipeujeuh,Minyak Goreng Curah
 2026-12-05,22000.0,21500.0,Pasar Cipeujeuh,Minyak Goreng Curah
 2026-12-06,22000.0,21500.0,Pasar Cipeujeuh,Minyak Goreng Curah
+2026-11-23,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
+2026-11-24,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
+2026-11-25,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
+2026-11-26,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
+2026-11-27,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
+2026-11-28,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
+2026-11-29,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
+2026-11-30,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
+2026-12-01,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
+2026-12-02,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
+2026-12-03,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
+2026-12-04,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
+2026-12-05,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
+2026-12-06,16000.0,16000.0,Pasar Cipeujeuh,Minyak Goreng Kemasan Sederhana
 2026-11-23,23000.0,22500.0,Pasar Cipeujeuh,Minyak Goreng Tropical
 2026-11-24,23000.0,22500.0,Pasar Cipeujeuh,Minyak Goreng Tropical
 2026-11-25,23000.0,22500.0,Pasar Cipeujeuh,Minyak Goreng Tropical
@@ -2897,20 +2897,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,8000.0,8000.0,Pasar Cipeujeuh,Sawi Petsay
 2026-12-05,8000.0,8000.0,Pasar Cipeujeuh,Sawi Petsay
 2026-12-06,8000.0,8000.0,Pasar Cipeujeuh,Sawi Petsay
-2026-11-23,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
-2026-11-24,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
-2026-11-25,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
-2026-11-26,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
-2026-11-27,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
-2026-11-28,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
-2026-11-29,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
-2026-11-30,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
-2026-12-01,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
-2026-12-02,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
-2026-12-03,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
-2026-12-04,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
-2026-12-05,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
-2026-12-06,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
 2026-11-23,12500.0,12500.0,Pasar Cipeujeuh,Segitiga Biru
 2026-11-24,12500.0,12500.0,Pasar Cipeujeuh,Segitiga Biru
 2026-11-25,12500.0,12500.0,Pasar Cipeujeuh,Segitiga Biru
@@ -2939,6 +2925,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Indomilk Cokelat
 2026-12-05,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Indomilk Cokelat
 2026-12-06,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Indomilk Cokelat
+2026-11-23,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
+2026-11-24,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
+2026-11-25,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
+2026-11-26,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
+2026-11-27,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
+2026-11-28,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
+2026-11-29,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
+2026-11-30,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
+2026-12-01,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
+2026-12-02,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
+2026-12-03,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
+2026-12-04,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
+2026-12-05,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
+2026-12-06,9500.0,9500.0,Pasar Cipeujeuh,Susu Kental Manis Bendera Cokelat
 2026-11-23,30000.0,30000.0,Pasar Cipeujeuh,Telur Bebek Asin
 2026-11-24,30000.0,30000.0,Pasar Cipeujeuh,Telur Bebek Asin
 2026-11-25,30000.0,30000.0,Pasar Cipeujeuh,Telur Bebek Asin
@@ -2995,20 +2995,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,8500.0,8500.0,Pasar Cipeujeuh,Tepung Terigu Kunci Biru
 2026-12-05,8500.0,8500.0,Pasar Cipeujeuh,Tepung Terigu Kunci Biru
 2026-12-06,8500.0,8500.0,Pasar Cipeujeuh,Tepung Terigu Kunci Biru
-2026-11-23,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
-2026-11-24,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
-2026-11-25,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
-2026-11-26,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
-2026-11-27,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
-2026-11-28,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
-2026-11-29,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
-2026-11-30,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
-2026-12-01,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
-2026-12-02,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
-2026-12-03,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
-2026-12-04,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
-2026-12-05,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
-2026-12-06,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
 2026-11-23,27000.0,27000.0,Pasar Cipeujeuh,Telur Ayam Broiler
 2026-11-24,27000.0,27000.0,Pasar Cipeujeuh,Telur Ayam Broiler
 2026-11-25,25000.0,27000.0,Pasar Cipeujeuh,Telur Ayam Broiler
@@ -3023,6 +3009,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,25000.0,27500.0,Pasar Cipeujeuh,Telur Ayam Broiler
 2026-12-05,25000.0,27500.0,Pasar Cipeujeuh,Telur Ayam Broiler
 2026-12-06,25000.0,27500.0,Pasar Cipeujeuh,Telur Ayam Broiler
+2026-11-23,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
+2026-11-24,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
+2026-11-25,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
+2026-11-26,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
+2026-11-27,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
+2026-11-28,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
+2026-11-29,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
+2026-11-30,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
+2026-12-01,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
+2026-12-02,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
+2026-12-03,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
+2026-12-04,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
+2026-12-05,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
+2026-12-06,35000.0,35000.0,Pasar Cipeujeuh,Teri Medan Basah
 2026-11-23,27000.0,27000.0,Pasar Cipeujeuh,Telur Ayam Kampung
 2026-11-24,27000.0,27000.0,Pasar Cipeujeuh,Telur Ayam Kampung
 2026-11-25,27000.0,27000.0,Pasar Cipeujeuh,Telur Ayam Kampung
@@ -3065,20 +3065,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,90000.0,90000.0,Pasar Cipeujeuh,Teri Medan Kering
 2026-12-05,90000.0,90000.0,Pasar Cipeujeuh,Teri Medan Kering
 2026-12-06,90000.0,90000.0,Pasar Cipeujeuh,Teri Medan Kering
-2026-11-23,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
-2026-11-24,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
-2026-11-25,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
-2026-11-26,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
-2026-11-27,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
-2026-11-28,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
-2026-11-29,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
-2026-11-30,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
-2026-12-01,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
-2026-12-02,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
-2026-12-03,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
-2026-12-04,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
-2026-12-05,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
-2026-12-06,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
 2026-11-23,12000.0,12000.0,Pasar Cipeujeuh,Tomat Buah
 2026-11-24,12000.0,12000.0,Pasar Cipeujeuh,Tomat Buah
 2026-11-25,12000.0,12000.0,Pasar Cipeujeuh,Tomat Buah
@@ -3093,6 +3079,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,14000.0,11000.0,Pasar Cipeujeuh,Tomat Buah
 2026-12-05,14000.0,10500.0,Pasar Cipeujeuh,Tomat Buah
 2026-12-06,14000.0,11500.0,Pasar Cipeujeuh,Tomat Buah
+2026-11-23,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
+2026-11-24,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
+2026-11-25,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
+2026-11-26,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
+2026-11-27,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
+2026-11-28,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
+2026-11-29,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
+2026-11-30,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
+2026-12-01,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
+2026-12-02,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
+2026-12-03,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
+2026-12-04,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
+2026-12-05,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
+2026-12-06,35000.0,35000.0,Pasar Jamblang,Bawang Bombay
 2026-11-23,10000.0,10000.0,Pasar Cipeujeuh,Tomat Sayur
 2026-11-24,10000.0,10000.0,Pasar Cipeujeuh,Tomat Sayur
 2026-11-25,10000.0,10000.0,Pasar Cipeujeuh,Tomat Sayur
@@ -3177,20 +3177,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,35000.0,33500.0,Pasar Jamblang,Bawang Merah
 2026-12-05,35000.0,35000.0,Pasar Jamblang,Bawang Merah
 2026-12-06,35000.0,34500.0,Pasar Jamblang,Bawang Merah
-2026-11-23,32000.0,32000.0,Pasar Jamblang,Bawang Putih
-2026-11-24,32000.0,32000.0,Pasar Jamblang,Bawang Putih
-2026-11-25,32000.0,32000.0,Pasar Jamblang,Bawang Putih
-2026-11-26,32000.0,32000.0,Pasar Jamblang,Bawang Putih
-2026-11-27,32000.0,32000.0,Pasar Jamblang,Bawang Putih
-2026-11-28,32000.0,32000.0,Pasar Jamblang,Bawang Putih
-2026-11-29,32000.0,32000.0,Pasar Jamblang,Bawang Putih
-2026-11-30,32000.0,32000.0,Pasar Jamblang,Bawang Putih
-2026-12-01,32000.0,32500.0,Pasar Jamblang,Bawang Putih
-2026-12-02,32000.0,33000.0,Pasar Jamblang,Bawang Putih
-2026-12-03,32000.0,33000.0,Pasar Jamblang,Bawang Putih
-2026-12-04,32000.0,33000.0,Pasar Jamblang,Bawang Putih
-2026-12-05,32000.0,33500.0,Pasar Jamblang,Bawang Putih
-2026-12-06,32000.0,33500.0,Pasar Jamblang,Bawang Putih
 2026-11-23,20000.0,20000.0,Pasar Jamblang,Besi Beton 10 mm
 2026-11-24,20000.0,20000.0,Pasar Jamblang,Besi Beton 10 mm
 2026-11-25,20000.0,20000.0,Pasar Jamblang,Besi Beton 10 mm
@@ -3205,6 +3191,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,20000.0,20000.0,Pasar Jamblang,Besi Beton 10 mm
 2026-12-05,20000.0,20000.0,Pasar Jamblang,Besi Beton 10 mm
 2026-12-06,20000.0,20000.0,Pasar Jamblang,Besi Beton 10 mm
+2026-11-23,32000.0,32000.0,Pasar Jamblang,Bawang Putih
+2026-11-24,32000.0,32000.0,Pasar Jamblang,Bawang Putih
+2026-11-25,32000.0,32000.0,Pasar Jamblang,Bawang Putih
+2026-11-26,32000.0,32000.0,Pasar Jamblang,Bawang Putih
+2026-11-27,32000.0,32000.0,Pasar Jamblang,Bawang Putih
+2026-11-28,32000.0,32000.0,Pasar Jamblang,Bawang Putih
+2026-11-29,32000.0,32000.0,Pasar Jamblang,Bawang Putih
+2026-11-30,32000.0,32000.0,Pasar Jamblang,Bawang Putih
+2026-12-01,32000.0,32500.0,Pasar Jamblang,Bawang Putih
+2026-12-02,32000.0,33000.0,Pasar Jamblang,Bawang Putih
+2026-12-03,32000.0,33000.0,Pasar Jamblang,Bawang Putih
+2026-12-04,32000.0,33000.0,Pasar Jamblang,Bawang Putih
+2026-12-05,32000.0,33500.0,Pasar Jamblang,Bawang Putih
+2026-12-06,32000.0,33500.0,Pasar Jamblang,Bawang Putih
 2026-11-23,40000.0,39000.0,Pasar Jamblang,Bawang putih Katingan
 2026-11-24,40000.0,39000.0,Pasar Jamblang,Bawang putih Katingan
 2026-11-25,40000.0,39000.0,Pasar Jamblang,Bawang putih Katingan
@@ -3457,20 +3457,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,20000.0,20000.0,Pasar Jamblang,Gula Batu
 2026-12-05,20000.0,20000.0,Pasar Jamblang,Gula Batu
 2026-12-06,20000.0,20000.0,Pasar Jamblang,Gula Batu
-2026-11-23,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
-2026-11-24,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
-2026-11-25,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
-2026-11-26,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
-2026-11-27,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
-2026-11-28,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
-2026-11-29,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
-2026-11-30,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
-2026-12-01,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
-2026-12-02,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
-2026-12-03,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
-2026-12-04,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
-2026-12-05,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
-2026-12-06,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
 2026-11-23,17000.0,17000.0,Pasar Jamblang,Gula Impor
 2026-11-24,17000.0,17000.0,Pasar Jamblang,Gula Impor
 2026-11-25,17000.0,17000.0,Pasar Jamblang,Gula Impor
@@ -3485,6 +3471,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,17000.0,17000.0,Pasar Jamblang,Gula Impor
 2026-12-05,17000.0,17000.0,Pasar Jamblang,Gula Impor
 2026-12-06,17000.0,17000.0,Pasar Jamblang,Gula Impor
+2026-11-23,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
+2026-11-24,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
+2026-11-25,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
+2026-11-26,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
+2026-11-27,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
+2026-11-28,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
+2026-11-29,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
+2026-11-30,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
+2026-12-01,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
+2026-12-02,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
+2026-12-03,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
+2026-12-04,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
+2026-12-05,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
+2026-12-06,40000.0,40000.0,Pasar Jamblang,Ikan Asin Tiga Wajan
 2026-11-23,17000.0,17000.0,Pasar Jamblang,Gula Merah
 2026-11-24,17000.0,17000.0,Pasar Jamblang,Gula Merah
 2026-11-25,17000.0,17000.0,Pasar Jamblang,Gula Merah
@@ -3569,20 +3569,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,45000.0,44500.0,Pasar Jamblang,Indomie Kari Ayam
 2026-12-05,45000.0,44500.0,Pasar Jamblang,Indomie Kari Ayam
 2026-12-06,45000.0,44500.0,Pasar Jamblang,Indomie Kari Ayam
-2026-11-23,30000.0,30000.0,Pasar Jamblang,Ikan Tongkol
-2026-11-24,30000.0,29000.0,Pasar Jamblang,Ikan Tongkol
-2026-11-25,30000.0,29000.0,Pasar Jamblang,Ikan Tongkol
-2026-11-26,30000.0,28500.0,Pasar Jamblang,Ikan Tongkol
-2026-11-27,30000.0,28500.0,Pasar Jamblang,Ikan Tongkol
-2026-11-28,30000.0,28000.0,Pasar Jamblang,Ikan Tongkol
-2026-11-29,30000.0,28000.0,Pasar Jamblang,Ikan Tongkol
-2026-11-30,30000.0,28000.0,Pasar Jamblang,Ikan Tongkol
-2026-12-01,30000.0,28500.0,Pasar Jamblang,Ikan Tongkol
-2026-12-02,30000.0,29500.0,Pasar Jamblang,Ikan Tongkol
-2026-12-03,30000.0,30000.0,Pasar Jamblang,Ikan Tongkol
-2026-12-04,30000.0,30000.0,Pasar Jamblang,Ikan Tongkol
-2026-12-05,30000.0,30000.0,Pasar Jamblang,Ikan Tongkol
-2026-12-06,30000.0,30000.0,Pasar Jamblang,Ikan Tongkol
 2026-11-23,40000.0,39500.0,Pasar Jamblang,Ikan Mas
 2026-11-24,40000.0,39500.0,Pasar Jamblang,Ikan Mas
 2026-11-25,40000.0,39500.0,Pasar Jamblang,Ikan Mas
@@ -3597,6 +3583,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,40000.0,39500.0,Pasar Jamblang,Ikan Mas
 2026-12-05,40000.0,39500.0,Pasar Jamblang,Ikan Mas
 2026-12-06,40000.0,39500.0,Pasar Jamblang,Ikan Mas
+2026-11-23,30000.0,30000.0,Pasar Jamblang,Ikan Tongkol
+2026-11-24,30000.0,29000.0,Pasar Jamblang,Ikan Tongkol
+2026-11-25,30000.0,29000.0,Pasar Jamblang,Ikan Tongkol
+2026-11-26,30000.0,28500.0,Pasar Jamblang,Ikan Tongkol
+2026-11-27,30000.0,28500.0,Pasar Jamblang,Ikan Tongkol
+2026-11-28,30000.0,28000.0,Pasar Jamblang,Ikan Tongkol
+2026-11-29,30000.0,28000.0,Pasar Jamblang,Ikan Tongkol
+2026-11-30,30000.0,28000.0,Pasar Jamblang,Ikan Tongkol
+2026-12-01,30000.0,28500.0,Pasar Jamblang,Ikan Tongkol
+2026-12-02,30000.0,29500.0,Pasar Jamblang,Ikan Tongkol
+2026-12-03,30000.0,30000.0,Pasar Jamblang,Ikan Tongkol
+2026-12-04,30000.0,30000.0,Pasar Jamblang,Ikan Tongkol
+2026-12-05,30000.0,30000.0,Pasar Jamblang,Ikan Tongkol
+2026-12-06,30000.0,30000.0,Pasar Jamblang,Ikan Tongkol
 2026-11-23,10000.0,10000.0,Pasar Jamblang,Jagung Pipilan
 2026-11-24,10000.0,10000.0,Pasar Jamblang,Jagung Pipilan
 2026-11-25,10000.0,10000.0,Pasar Jamblang,Jagung Pipilan
@@ -3681,20 +3681,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,34000.0,34000.0,Pasar Jamblang,Kacang Tanah kupas
 2026-12-05,34000.0,34000.0,Pasar Jamblang,Kacang Tanah kupas
 2026-12-06,34000.0,34000.0,Pasar Jamblang,Kacang Tanah kupas
-2026-11-23,16000.0,16000.0,Pasar Jamblang,Kentang
-2026-11-24,16000.0,16000.0,Pasar Jamblang,Kentang
-2026-11-25,16000.0,16000.0,Pasar Jamblang,Kentang
-2026-11-26,16000.0,16000.0,Pasar Jamblang,Kentang
-2026-11-27,17000.0,16000.0,Pasar Jamblang,Kentang
-2026-11-28,17000.0,16000.0,Pasar Jamblang,Kentang
-2026-11-29,17500.0,16000.0,Pasar Jamblang,Kentang
-2026-11-30,17500.0,16000.0,Pasar Jamblang,Kentang
-2026-12-01,17500.0,16000.0,Pasar Jamblang,Kentang
-2026-12-02,18000.0,15500.0,Pasar Jamblang,Kentang
-2026-12-03,18000.0,15500.0,Pasar Jamblang,Kentang
-2026-12-04,17000.0,15500.0,Pasar Jamblang,Kentang
-2026-12-05,17000.0,15500.0,Pasar Jamblang,Kentang
-2026-12-06,17000.0,15500.0,Pasar Jamblang,Kentang
 2026-11-23,40000.0,39500.0,Pasar Jamblang,Kacang Tanah/Suuk
 2026-11-24,40000.0,39500.0,Pasar Jamblang,Kacang Tanah/Suuk
 2026-11-25,40000.0,39500.0,Pasar Jamblang,Kacang Tanah/Suuk
@@ -3709,6 +3695,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,40000.0,39500.0,Pasar Jamblang,Kacang Tanah/Suuk
 2026-12-05,40000.0,39500.0,Pasar Jamblang,Kacang Tanah/Suuk
 2026-12-06,40000.0,39500.0,Pasar Jamblang,Kacang Tanah/Suuk
+2026-11-23,16000.0,16000.0,Pasar Jamblang,Kentang
+2026-11-24,16000.0,16000.0,Pasar Jamblang,Kentang
+2026-11-25,16000.0,16000.0,Pasar Jamblang,Kentang
+2026-11-26,16000.0,16000.0,Pasar Jamblang,Kentang
+2026-11-27,17000.0,16000.0,Pasar Jamblang,Kentang
+2026-11-28,17000.0,16000.0,Pasar Jamblang,Kentang
+2026-11-29,17500.0,16000.0,Pasar Jamblang,Kentang
+2026-11-30,17500.0,16000.0,Pasar Jamblang,Kentang
+2026-12-01,17500.0,16000.0,Pasar Jamblang,Kentang
+2026-12-02,18000.0,15500.0,Pasar Jamblang,Kentang
+2026-12-03,18000.0,15500.0,Pasar Jamblang,Kentang
+2026-12-04,17000.0,15500.0,Pasar Jamblang,Kentang
+2026-12-05,17000.0,15500.0,Pasar Jamblang,Kentang
+2026-12-06,17000.0,15500.0,Pasar Jamblang,Kentang
 2026-11-23,7000.0,7000.0,Pasar Jamblang,Kol
 2026-11-24,7000.0,7000.0,Pasar Jamblang,Kol
 2026-11-25,7000.0,7000.0,Pasar Jamblang,Kol
@@ -3891,20 +3891,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,30000.0,30000.0,Pasar Jamblang,Telur Bebek Mentah
 2026-12-05,30000.0,30000.0,Pasar Jamblang,Telur Bebek Mentah
 2026-12-06,30000.0,30000.0,Pasar Jamblang,Telur Bebek Mentah
-2026-11-23,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
-2026-11-24,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
-2026-11-25,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
-2026-11-26,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
-2026-11-27,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
-2026-11-28,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
-2026-11-29,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
-2026-11-30,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
-2026-12-01,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
-2026-12-02,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
-2026-12-03,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
-2026-12-04,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
-2026-12-05,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
-2026-12-06,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
 2026-11-23,12000.0,12000.0,Pasar Jamblang,Tepung Terigu Kunci Biru
 2026-11-24,12000.0,12000.0,Pasar Jamblang,Tepung Terigu Kunci Biru
 2026-11-25,12000.0,12000.0,Pasar Jamblang,Tepung Terigu Kunci Biru
@@ -3919,6 +3905,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,12000.0,12000.0,Pasar Jamblang,Tepung Terigu Kunci Biru
 2026-12-05,12000.0,12000.0,Pasar Jamblang,Tepung Terigu Kunci Biru
 2026-12-06,12000.0,12000.0,Pasar Jamblang,Tepung Terigu Kunci Biru
+2026-11-23,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
+2026-11-24,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
+2026-11-25,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
+2026-11-26,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
+2026-11-27,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
+2026-11-28,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
+2026-11-29,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
+2026-11-30,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
+2026-12-01,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
+2026-12-02,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
+2026-12-03,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
+2026-12-04,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
+2026-12-05,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
+2026-12-06,8000.0,8000.0,Pasar Jamblang,Susu Kental Manis Bendera Cokelat
 2026-11-23,26000.0,26000.0,Pasar Jamblang,Telur Ayam Kampung
 2026-11-24,26000.0,26000.0,Pasar Jamblang,Telur Ayam Kampung
 2026-11-25,26000.0,26000.0,Pasar Jamblang,Telur Ayam Kampung
@@ -4142,7 +4142,7 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-03,40000.0,39500.0,Pasar Palimanan,Bawang putih Katingan
 2026-12-04,40000.0,40000.0,Pasar Palimanan,Bawang putih Katingan
 2026-12-05,40000.0,40000.0,Pasar Palimanan,Bawang putih Katingan
-2026-12-06,40000.0,39500.0,Pasar Palimanan,Bawang putih Katingan
+2026-12-06,40000.0,40000.0,Pasar Palimanan,Bawang putih Katingan
 2026-11-23,20000.0,20000.0,Pasar Palimanan,Besi Beton 10 mm
 2026-11-24,20000.0,20000.0,Pasar Palimanan,Besi Beton 10 mm
 2026-11-25,20000.0,20000.0,Pasar Palimanan,Besi Beton 10 mm
@@ -4171,20 +4171,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,12000.0,11500.0,Pasar Palimanan,Beras Bulog
 2026-12-05,12000.0,11500.0,Pasar Palimanan,Beras Bulog
 2026-12-06,12000.0,11500.0,Pasar Palimanan,Beras Bulog
-2026-11-23,16000.0,16000.0,Pasar Palimanan,Beras Premium I
-2026-11-24,16000.0,16000.0,Pasar Palimanan,Beras Premium I
-2026-11-25,16000.0,16000.0,Pasar Palimanan,Beras Premium I
-2026-11-26,16000.0,16000.0,Pasar Palimanan,Beras Premium I
-2026-11-27,16000.0,16000.0,Pasar Palimanan,Beras Premium I
-2026-11-28,16000.0,16000.0,Pasar Palimanan,Beras Premium I
-2026-11-29,16000.0,15500.0,Pasar Palimanan,Beras Premium I
-2026-11-30,16000.0,15500.0,Pasar Palimanan,Beras Premium I
-2026-12-01,16000.0,15500.0,Pasar Palimanan,Beras Premium I
-2026-12-02,16000.0,15500.0,Pasar Palimanan,Beras Premium I
-2026-12-03,16500.0,15500.0,Pasar Palimanan,Beras Premium I
-2026-12-04,16500.0,15500.0,Pasar Palimanan,Beras Premium I
-2026-12-05,16500.0,15500.0,Pasar Palimanan,Beras Premium I
-2026-12-06,16500.0,15500.0,Pasar Palimanan,Beras Premium I
 2026-11-23,15000.0,14500.0,Pasar Palimanan,Beras Medium
 2026-11-24,15000.0,14500.0,Pasar Palimanan,Beras Medium
 2026-11-25,15000.0,14500.0,Pasar Palimanan,Beras Medium
@@ -4199,6 +4185,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,15000.0,14000.0,Pasar Palimanan,Beras Medium
 2026-12-05,15000.0,14000.0,Pasar Palimanan,Beras Medium
 2026-12-06,15000.0,14000.0,Pasar Palimanan,Beras Medium
+2026-11-23,16000.0,16000.0,Pasar Palimanan,Beras Premium I
+2026-11-24,16000.0,16000.0,Pasar Palimanan,Beras Premium I
+2026-11-25,16000.0,16000.0,Pasar Palimanan,Beras Premium I
+2026-11-26,16000.0,16000.0,Pasar Palimanan,Beras Premium I
+2026-11-27,16000.0,16000.0,Pasar Palimanan,Beras Premium I
+2026-11-28,16000.0,16000.0,Pasar Palimanan,Beras Premium I
+2026-11-29,16000.0,15500.0,Pasar Palimanan,Beras Premium I
+2026-11-30,16000.0,15500.0,Pasar Palimanan,Beras Premium I
+2026-12-01,16000.0,15500.0,Pasar Palimanan,Beras Premium I
+2026-12-02,16000.0,15500.0,Pasar Palimanan,Beras Premium I
+2026-12-03,16500.0,15500.0,Pasar Palimanan,Beras Premium I
+2026-12-04,16500.0,15500.0,Pasar Palimanan,Beras Premium I
+2026-12-05,16500.0,15500.0,Pasar Palimanan,Beras Premium I
+2026-12-06,16500.0,15500.0,Pasar Palimanan,Beras Premium I
 2026-11-23,16000.0,16000.0,Pasar Palimanan,Beras Premium II
 2026-11-24,16000.0,16000.0,Pasar Palimanan,Beras Premium II
 2026-11-25,16000.0,16000.0,Pasar Palimanan,Beras Premium II
@@ -4255,34 +4255,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,35000.0,26000.0,Pasar Palimanan,Cabe Hijau
 2026-12-05,35000.0,25500.0,Pasar Palimanan,Cabe Hijau
 2026-12-06,35000.0,26500.0,Pasar Palimanan,Cabe Hijau
-2026-11-23,34000.0,34000.0,Pasar Palimanan,Cabe Merah Biasa
-2026-11-24,34000.0,34000.0,Pasar Palimanan,Cabe Merah Biasa
-2026-11-25,34000.0,34000.0,Pasar Palimanan,Cabe Merah Biasa
-2026-11-26,36000.0,34000.0,Pasar Palimanan,Cabe Merah Biasa
-2026-11-27,35000.0,34000.0,Pasar Palimanan,Cabe Merah Biasa
-2026-11-28,35000.0,33000.0,Pasar Palimanan,Cabe Merah Biasa
-2026-11-29,35000.0,33500.0,Pasar Palimanan,Cabe Merah Biasa
-2026-11-30,35000.0,35000.0,Pasar Palimanan,Cabe Merah Biasa
-2026-12-01,35000.0,32500.0,Pasar Palimanan,Cabe Merah Biasa
-2026-12-02,35000.0,34000.0,Pasar Palimanan,Cabe Merah Biasa
-2026-12-03,35000.0,33500.0,Pasar Palimanan,Cabe Merah Biasa
-2026-12-04,35000.0,34000.0,Pasar Palimanan,Cabe Merah Biasa
-2026-12-05,35000.0,35000.0,Pasar Palimanan,Cabe Merah Biasa
-2026-12-06,35000.0,36000.0,Pasar Palimanan,Cabe Merah Biasa
-2026-11-23,60000.0,54500.0,Pasar Palimanan,Cabe Merah Keriting
-2026-11-24,60000.0,54000.0,Pasar Palimanan,Cabe Merah Keriting
-2026-11-25,60000.0,54500.0,Pasar Palimanan,Cabe Merah Keriting
-2026-11-26,60000.0,55500.0,Pasar Palimanan,Cabe Merah Keriting
-2026-11-27,60000.0,56000.0,Pasar Palimanan,Cabe Merah Keriting
-2026-11-28,60000.0,56500.0,Pasar Palimanan,Cabe Merah Keriting
-2026-11-29,60000.0,57000.0,Pasar Palimanan,Cabe Merah Keriting
-2026-11-30,60000.0,59500.0,Pasar Palimanan,Cabe Merah Keriting
-2026-12-01,60000.0,59000.0,Pasar Palimanan,Cabe Merah Keriting
-2026-12-02,60000.0,58000.0,Pasar Palimanan,Cabe Merah Keriting
-2026-12-03,60000.0,58500.0,Pasar Palimanan,Cabe Merah Keriting
-2026-12-04,60000.0,57500.0,Pasar Palimanan,Cabe Merah Keriting
-2026-12-05,60000.0,57500.0,Pasar Palimanan,Cabe Merah Keriting
-2026-12-06,60000.0,58500.0,Pasar Palimanan,Cabe Merah Keriting
 2026-11-23,18000.0,18000.0,Pasar Palimanan,Buncis
 2026-11-24,18000.0,18000.0,Pasar Palimanan,Buncis
 2026-11-25,20000.0,18500.0,Pasar Palimanan,Buncis
@@ -4297,6 +4269,34 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,20000.0,16500.0,Pasar Palimanan,Buncis
 2026-12-05,20000.0,17500.0,Pasar Palimanan,Buncis
 2026-12-06,20000.0,17000.0,Pasar Palimanan,Buncis
+2026-11-23,60000.0,54500.0,Pasar Palimanan,Cabe Merah Keriting
+2026-11-24,60000.0,54000.0,Pasar Palimanan,Cabe Merah Keriting
+2026-11-25,60000.0,54500.0,Pasar Palimanan,Cabe Merah Keriting
+2026-11-26,60000.0,55500.0,Pasar Palimanan,Cabe Merah Keriting
+2026-11-27,60000.0,56000.0,Pasar Palimanan,Cabe Merah Keriting
+2026-11-28,60000.0,56500.0,Pasar Palimanan,Cabe Merah Keriting
+2026-11-29,60000.0,57000.0,Pasar Palimanan,Cabe Merah Keriting
+2026-11-30,60000.0,59500.0,Pasar Palimanan,Cabe Merah Keriting
+2026-12-01,60000.0,59000.0,Pasar Palimanan,Cabe Merah Keriting
+2026-12-02,60000.0,58000.0,Pasar Palimanan,Cabe Merah Keriting
+2026-12-03,60000.0,58500.0,Pasar Palimanan,Cabe Merah Keriting
+2026-12-04,60000.0,57500.0,Pasar Palimanan,Cabe Merah Keriting
+2026-12-05,60000.0,57500.0,Pasar Palimanan,Cabe Merah Keriting
+2026-12-06,60000.0,58500.0,Pasar Palimanan,Cabe Merah Keriting
+2026-11-23,34000.0,34000.0,Pasar Palimanan,Cabe Merah Biasa
+2026-11-24,34000.0,34000.0,Pasar Palimanan,Cabe Merah Biasa
+2026-11-25,34000.0,34000.0,Pasar Palimanan,Cabe Merah Biasa
+2026-11-26,36000.0,34000.0,Pasar Palimanan,Cabe Merah Biasa
+2026-11-27,35000.0,34000.0,Pasar Palimanan,Cabe Merah Biasa
+2026-11-28,35000.0,33000.0,Pasar Palimanan,Cabe Merah Biasa
+2026-11-29,35000.0,33500.0,Pasar Palimanan,Cabe Merah Biasa
+2026-11-30,35000.0,35000.0,Pasar Palimanan,Cabe Merah Biasa
+2026-12-01,35000.0,32500.0,Pasar Palimanan,Cabe Merah Biasa
+2026-12-02,35000.0,34000.0,Pasar Palimanan,Cabe Merah Biasa
+2026-12-03,35000.0,33500.0,Pasar Palimanan,Cabe Merah Biasa
+2026-12-04,35000.0,34000.0,Pasar Palimanan,Cabe Merah Biasa
+2026-12-05,35000.0,35000.0,Pasar Palimanan,Cabe Merah Biasa
+2026-12-06,35000.0,36000.0,Pasar Palimanan,Cabe Merah Biasa
 2026-11-23,50000.0,50000.0,Pasar Palimanan,Cabe Rawit Hijau
 2026-11-24,50000.0,50000.0,Pasar Palimanan,Cabe Rawit Hijau
 2026-11-25,50000.0,50000.0,Pasar Palimanan,Cabe Rawit Hijau
@@ -4493,20 +4493,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,18000.0,18000.0,Pasar Palimanan,Gula Impor
 2026-12-05,18000.0,18000.0,Pasar Palimanan,Gula Impor
 2026-12-06,18000.0,18000.0,Pasar Palimanan,Gula Impor
-2026-11-23,26000.0,24500.0,Pasar Palimanan,Gula Merah
-2026-11-24,25500.0,25000.0,Pasar Palimanan,Gula Merah
-2026-11-25,25000.0,25000.0,Pasar Palimanan,Gula Merah
-2026-11-26,26000.0,23500.0,Pasar Palimanan,Gula Merah
-2026-11-27,26000.0,24000.0,Pasar Palimanan,Gula Merah
-2026-11-28,24000.0,24500.0,Pasar Palimanan,Gula Merah
-2026-11-29,25000.0,23500.0,Pasar Palimanan,Gula Merah
-2026-11-30,24500.0,25000.0,Pasar Palimanan,Gula Merah
-2026-12-01,24000.0,25000.0,Pasar Palimanan,Gula Merah
-2026-12-02,26000.0,24000.0,Pasar Palimanan,Gula Merah
-2026-12-03,26000.0,23500.0,Pasar Palimanan,Gula Merah
-2026-12-04,26000.0,23500.0,Pasar Palimanan,Gula Merah
-2026-12-05,26000.0,23500.0,Pasar Palimanan,Gula Merah
-2026-12-06,26000.0,24000.0,Pasar Palimanan,Gula Merah
 2026-11-23,16000.0,16000.0,Pasar Palimanan,Ikan Asin Peda
 2026-11-24,16000.0,16000.0,Pasar Palimanan,Ikan Asin Peda
 2026-11-25,16000.0,16000.0,Pasar Palimanan,Ikan Asin Peda
@@ -4521,6 +4507,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,16000.0,16000.0,Pasar Palimanan,Ikan Asin Peda
 2026-12-05,16000.0,16000.0,Pasar Palimanan,Ikan Asin Peda
 2026-12-06,16000.0,16000.0,Pasar Palimanan,Ikan Asin Peda
+2026-11-23,26000.0,24500.0,Pasar Palimanan,Gula Merah
+2026-11-24,25500.0,25000.0,Pasar Palimanan,Gula Merah
+2026-11-25,25000.0,25000.0,Pasar Palimanan,Gula Merah
+2026-11-26,26000.0,23500.0,Pasar Palimanan,Gula Merah
+2026-11-27,26000.0,24000.0,Pasar Palimanan,Gula Merah
+2026-11-28,24000.0,24500.0,Pasar Palimanan,Gula Merah
+2026-11-29,25000.0,23500.0,Pasar Palimanan,Gula Merah
+2026-11-30,24500.0,25000.0,Pasar Palimanan,Gula Merah
+2026-12-01,24000.0,25000.0,Pasar Palimanan,Gula Merah
+2026-12-02,26000.0,24000.0,Pasar Palimanan,Gula Merah
+2026-12-03,26000.0,23500.0,Pasar Palimanan,Gula Merah
+2026-12-04,26000.0,23500.0,Pasar Palimanan,Gula Merah
+2026-12-05,26000.0,23500.0,Pasar Palimanan,Gula Merah
+2026-12-06,26000.0,24000.0,Pasar Palimanan,Gula Merah
 2026-11-23,19000.0,19000.0,Pasar Palimanan,Gula Pasir lokal
 2026-11-24,19000.0,19000.0,Pasar Palimanan,Gula Pasir lokal
 2026-11-25,19000.0,19000.0,Pasar Palimanan,Gula Pasir lokal
@@ -4577,20 +4577,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,45000.0,44000.0,Pasar Palimanan,Ikan Bandeng
 2026-12-05,45000.0,44000.0,Pasar Palimanan,Ikan Bandeng
 2026-12-06,45000.0,44000.0,Pasar Palimanan,Ikan Bandeng
-2026-11-23,60000.0,54000.0,Pasar Palimanan,Ikan Kembung
-2026-11-24,60000.0,58500.0,Pasar Palimanan,Ikan Kembung
-2026-11-25,60000.0,58000.0,Pasar Palimanan,Ikan Kembung
-2026-11-26,60000.0,58000.0,Pasar Palimanan,Ikan Kembung
-2026-11-27,60000.0,54000.0,Pasar Palimanan,Ikan Kembung
-2026-11-28,52500.0,53500.0,Pasar Palimanan,Ikan Kembung
-2026-11-29,45000.0,54000.0,Pasar Palimanan,Ikan Kembung
-2026-11-30,45000.0,53500.0,Pasar Palimanan,Ikan Kembung
-2026-12-01,45000.0,54000.0,Pasar Palimanan,Ikan Kembung
-2026-12-02,45000.0,54000.0,Pasar Palimanan,Ikan Kembung
-2026-12-03,45000.0,54000.0,Pasar Palimanan,Ikan Kembung
-2026-12-04,45000.0,53500.0,Pasar Palimanan,Ikan Kembung
-2026-12-05,45000.0,59000.0,Pasar Palimanan,Ikan Kembung
-2026-12-06,45000.0,52500.0,Pasar Palimanan,Ikan Kembung
 2026-11-23,3000.0,3000.0,Pasar Palimanan,Jagung Pipilan Kering
 2026-11-24,3000.0,3000.0,Pasar Palimanan,Jagung Pipilan Kering
 2026-11-25,3000.0,3000.0,Pasar Palimanan,Jagung Pipilan Kering
@@ -4605,6 +4591,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,3000.0,3000.0,Pasar Palimanan,Jagung Pipilan Kering
 2026-12-05,3000.0,3000.0,Pasar Palimanan,Jagung Pipilan Kering
 2026-12-06,3000.0,3000.0,Pasar Palimanan,Jagung Pipilan Kering
+2026-11-23,60000.0,54000.0,Pasar Palimanan,Ikan Kembung
+2026-11-24,60000.0,58500.0,Pasar Palimanan,Ikan Kembung
+2026-11-25,60000.0,58000.0,Pasar Palimanan,Ikan Kembung
+2026-11-26,60000.0,58000.0,Pasar Palimanan,Ikan Kembung
+2026-11-27,60000.0,54000.0,Pasar Palimanan,Ikan Kembung
+2026-11-28,52500.0,53500.0,Pasar Palimanan,Ikan Kembung
+2026-11-29,45000.0,54000.0,Pasar Palimanan,Ikan Kembung
+2026-11-30,45000.0,53500.0,Pasar Palimanan,Ikan Kembung
+2026-12-01,45000.0,54000.0,Pasar Palimanan,Ikan Kembung
+2026-12-02,45000.0,54000.0,Pasar Palimanan,Ikan Kembung
+2026-12-03,45000.0,54000.0,Pasar Palimanan,Ikan Kembung
+2026-12-04,45000.0,53500.0,Pasar Palimanan,Ikan Kembung
+2026-12-05,45000.0,59000.0,Pasar Palimanan,Ikan Kembung
+2026-12-06,45000.0,52500.0,Pasar Palimanan,Ikan Kembung
 2026-11-23,30000.0,30000.0,Pasar Palimanan,Ikan Mas
 2026-11-24,30000.0,30000.0,Pasar Palimanan,Ikan Mas
 2026-11-25,30000.0,30000.0,Pasar Palimanan,Ikan Mas
@@ -4703,20 +4703,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,26000.0,28000.0,Pasar Palimanan,Kacang Hijau
 2026-12-05,26000.0,27500.0,Pasar Palimanan,Kacang Hijau
 2026-12-06,26000.0,27500.0,Pasar Palimanan,Kacang Hijau
-2026-11-23,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
-2026-11-24,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
-2026-11-25,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
-2026-11-26,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
-2026-11-27,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
-2026-11-28,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
-2026-11-29,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
-2026-11-30,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
-2026-12-01,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
-2026-12-02,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
-2026-12-03,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
-2026-12-04,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
-2026-12-05,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
-2026-12-06,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
 2026-11-23,16000.0,15500.0,Pasar Palimanan,Kacang Kedelai Impor
 2026-11-24,16000.0,16000.0,Pasar Palimanan,Kacang Kedelai Impor
 2026-11-25,16000.0,15500.0,Pasar Palimanan,Kacang Kedelai Impor
@@ -4731,6 +4717,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,16000.0,13500.0,Pasar Palimanan,Kacang Kedelai Impor
 2026-12-05,16000.0,11000.0,Pasar Palimanan,Kacang Kedelai Impor
 2026-12-06,16000.0,12000.0,Pasar Palimanan,Kacang Kedelai Impor
+2026-11-23,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
+2026-11-24,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
+2026-11-25,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
+2026-11-26,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
+2026-11-27,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
+2026-11-28,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
+2026-11-29,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
+2026-11-30,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
+2026-12-01,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
+2026-12-02,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
+2026-12-03,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
+2026-12-04,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
+2026-12-05,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
+2026-12-06,23000.0,23000.0,Pasar Palimanan,Kacang Panjang
 2026-11-23,14000.0,13500.0,Pasar Palimanan,Kacang Kedelai Lokal
 2026-11-24,14000.0,13500.0,Pasar Palimanan,Kacang Kedelai Lokal
 2026-11-25,14000.0,13500.0,Pasar Palimanan,Kacang Kedelai Lokal
@@ -4745,6 +4745,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,14000.0,13500.0,Pasar Palimanan,Kacang Kedelai Lokal
 2026-12-05,14000.0,13500.0,Pasar Palimanan,Kacang Kedelai Lokal
 2026-12-06,14000.0,13500.0,Pasar Palimanan,Kacang Kedelai Lokal
+2026-11-23,12000.0,12000.0,Pasar Palimanan,Kunci Biru
+2026-11-24,12000.0,12000.0,Pasar Palimanan,Kunci Biru
+2026-11-25,12000.0,12000.0,Pasar Palimanan,Kunci Biru
+2026-11-26,12000.0,12000.0,Pasar Palimanan,Kunci Biru
+2026-11-27,12000.0,12000.0,Pasar Palimanan,Kunci Biru
+2026-11-28,12000.0,12000.0,Pasar Palimanan,Kunci Biru
+2026-11-29,12000.0,12000.0,Pasar Palimanan,Kunci Biru
+2026-11-30,12000.0,12000.0,Pasar Palimanan,Kunci Biru
+2026-12-01,12000.0,12000.0,Pasar Palimanan,Kunci Biru
+2026-12-02,12000.0,12000.0,Pasar Palimanan,Kunci Biru
+2026-12-03,12000.0,12000.0,Pasar Palimanan,Kunci Biru
+2026-12-04,12000.0,12000.0,Pasar Palimanan,Kunci Biru
+2026-12-05,12000.0,12000.0,Pasar Palimanan,Kunci Biru
+2026-12-06,12000.0,12000.0,Pasar Palimanan,Kunci Biru
 2026-11-23,35000.0,34500.0,Pasar Palimanan,Kacang Tanah kupas
 2026-11-24,35000.0,34500.0,Pasar Palimanan,Kacang Tanah kupas
 2026-11-25,35000.0,34500.0,Pasar Palimanan,Kacang Tanah kupas
@@ -4773,20 +4787,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,43000.0,46000.0,Pasar Palimanan,Kacang Tanah/Suuk
 2026-12-05,43000.0,55500.0,Pasar Palimanan,Kacang Tanah/Suuk
 2026-12-06,43000.0,56000.0,Pasar Palimanan,Kacang Tanah/Suuk
-2026-11-23,12000.0,12000.0,Pasar Palimanan,Kunci Biru
-2026-11-24,12000.0,12000.0,Pasar Palimanan,Kunci Biru
-2026-11-25,12000.0,12000.0,Pasar Palimanan,Kunci Biru
-2026-11-26,12000.0,12000.0,Pasar Palimanan,Kunci Biru
-2026-11-27,12000.0,12000.0,Pasar Palimanan,Kunci Biru
-2026-11-28,12000.0,12000.0,Pasar Palimanan,Kunci Biru
-2026-11-29,12000.0,12000.0,Pasar Palimanan,Kunci Biru
-2026-11-30,12000.0,12000.0,Pasar Palimanan,Kunci Biru
-2026-12-01,12000.0,12000.0,Pasar Palimanan,Kunci Biru
-2026-12-02,12000.0,12000.0,Pasar Palimanan,Kunci Biru
-2026-12-03,12000.0,12000.0,Pasar Palimanan,Kunci Biru
-2026-12-04,12000.0,12000.0,Pasar Palimanan,Kunci Biru
-2026-12-05,12000.0,12000.0,Pasar Palimanan,Kunci Biru
-2026-12-06,12000.0,12000.0,Pasar Palimanan,Kunci Biru
 2026-11-23,18000.0,18000.0,Pasar Palimanan,Kentang
 2026-11-24,18000.0,18000.0,Pasar Palimanan,Kentang
 2026-11-25,18000.0,18000.0,Pasar Palimanan,Kentang
@@ -4814,7 +4814,7 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-03,10000.0,9500.0,Pasar Palimanan,Kol
 2026-12-04,10000.0,10000.0,Pasar Palimanan,Kol
 2026-12-05,10000.0,10000.0,Pasar Palimanan,Kol
-2026-12-06,10000.0,9500.0,Pasar Palimanan,Kol
+2026-12-06,10000.0,10000.0,Pasar Palimanan,Kol
 2026-11-23,30000.0,31500.0,Pasar Palimanan,Mie Instan Sedaap Soto
 2026-11-24,30000.0,31500.0,Pasar Palimanan,Mie Instan Sedaap Soto
 2026-11-25,30000.0,31500.0,Pasar Palimanan,Mie Instan Sedaap Soto
@@ -4829,20 +4829,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,30000.0,31500.0,Pasar Palimanan,Mie Instan Sedaap Soto
 2026-12-05,30000.0,31500.0,Pasar Palimanan,Mie Instan Sedaap Soto
 2026-12-06,30000.0,31500.0,Pasar Palimanan,Mie Instan Sedaap Soto
-2026-11-23,7500.0,7500.0,Pasar Palimanan,Margarine Blue Band
-2026-11-24,7500.0,7500.0,Pasar Palimanan,Margarine Blue Band
-2026-11-25,7500.0,7500.0,Pasar Palimanan,Margarine Blue Band
-2026-11-26,7500.0,7500.0,Pasar Palimanan,Margarine Blue Band
-2026-11-27,7500.0,7500.0,Pasar Palimanan,Margarine Blue Band
-2026-11-28,7000.0,7500.0,Pasar Palimanan,Margarine Blue Band
-2026-11-29,7000.0,7500.0,Pasar Palimanan,Margarine Blue Band
-2026-11-30,7000.0,7500.0,Pasar Palimanan,Margarine Blue Band
-2026-12-01,6500.0,7500.0,Pasar Palimanan,Margarine Blue Band
-2026-12-02,7000.0,7500.0,Pasar Palimanan,Margarine Blue Band
-2026-12-03,7000.0,7500.0,Pasar Palimanan,Margarine Blue Band
-2026-12-04,7000.0,7500.0,Pasar Palimanan,Margarine Blue Band
-2026-12-05,7500.0,7500.0,Pasar Palimanan,Margarine Blue Band
-2026-12-06,7000.0,7500.0,Pasar Palimanan,Margarine Blue Band
 2026-11-23,7500.0,7500.0,Pasar Palimanan,Margarine Simas
 2026-11-24,7500.0,7000.0,Pasar Palimanan,Margarine Simas
 2026-11-25,7500.0,7000.0,Pasar Palimanan,Margarine Simas
@@ -4857,20 +4843,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,7500.0,7000.0,Pasar Palimanan,Margarine Simas
 2026-12-05,7500.0,7000.0,Pasar Palimanan,Margarine Simas
 2026-12-06,7500.0,7000.0,Pasar Palimanan,Margarine Simas
-2026-11-23,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
-2026-11-24,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
-2026-11-25,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
-2026-11-26,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
-2026-11-27,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
-2026-11-28,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
-2026-11-29,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
-2026-11-30,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
-2026-12-01,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
-2026-12-02,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
-2026-12-03,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
-2026-12-04,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
-2026-12-05,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
-2026-12-06,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
+2026-11-23,7500.0,7500.0,Pasar Palimanan,Margarine Blue Band
+2026-11-24,7500.0,7500.0,Pasar Palimanan,Margarine Blue Band
+2026-11-25,7500.0,7500.0,Pasar Palimanan,Margarine Blue Band
+2026-11-26,7500.0,7500.0,Pasar Palimanan,Margarine Blue Band
+2026-11-27,7500.0,7500.0,Pasar Palimanan,Margarine Blue Band
+2026-11-28,7000.0,7500.0,Pasar Palimanan,Margarine Blue Band
+2026-11-29,7000.0,7500.0,Pasar Palimanan,Margarine Blue Band
+2026-11-30,7000.0,7500.0,Pasar Palimanan,Margarine Blue Band
+2026-12-01,6500.0,7500.0,Pasar Palimanan,Margarine Blue Band
+2026-12-02,7000.0,7500.0,Pasar Palimanan,Margarine Blue Band
+2026-12-03,7000.0,7500.0,Pasar Palimanan,Margarine Blue Band
+2026-12-04,7000.0,7500.0,Pasar Palimanan,Margarine Blue Band
+2026-12-05,7500.0,7500.0,Pasar Palimanan,Margarine Blue Band
+2026-12-06,7000.0,7500.0,Pasar Palimanan,Margarine Blue Band
 2026-11-23,19500.0,19500.0,Pasar Palimanan,Minyak Goreng Bimoli
 2026-11-24,19500.0,19500.0,Pasar Palimanan,Minyak Goreng Bimoli
 2026-11-25,19500.0,19500.0,Pasar Palimanan,Minyak Goreng Bimoli
@@ -4899,20 +4885,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,19500.0,19000.0,Pasar Palimanan,Minyak Goreng Curah
 2026-12-05,19500.0,19000.0,Pasar Palimanan,Minyak Goreng Curah
 2026-12-06,19500.0,20000.0,Pasar Palimanan,Minyak Goreng Curah
-2026-11-23,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
-2026-11-24,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
-2026-11-25,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
-2026-11-26,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
-2026-11-27,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
-2026-11-28,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
-2026-11-29,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
-2026-11-30,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
-2026-12-01,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
-2026-12-02,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
-2026-12-03,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
-2026-12-04,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
-2026-12-05,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
-2026-12-06,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
+2026-11-23,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
+2026-11-24,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
+2026-11-25,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
+2026-11-26,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
+2026-11-27,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
+2026-11-28,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
+2026-11-29,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
+2026-11-30,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
+2026-12-01,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
+2026-12-02,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
+2026-12-03,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
+2026-12-04,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
+2026-12-05,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
+2026-12-06,17000.0,17000.0,Pasar Palimanan,Minyak Goreng Filma
 2026-11-23,15500.0,15500.0,Pasar Palimanan,Minyak Goreng Kemasan Sederhana
 2026-11-24,15500.0,15500.0,Pasar Palimanan,Minyak Goreng Kemasan Sederhana
 2026-11-25,15500.0,15500.0,Pasar Palimanan,Minyak Goreng Kemasan Sederhana
@@ -4927,6 +4913,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,15500.0,15500.0,Pasar Palimanan,Minyak Goreng Kemasan Sederhana
 2026-12-05,15500.0,15500.0,Pasar Palimanan,Minyak Goreng Kemasan Sederhana
 2026-12-06,15500.0,15500.0,Pasar Palimanan,Minyak Goreng Kemasan Sederhana
+2026-11-23,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
+2026-11-24,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
+2026-11-25,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
+2026-11-26,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
+2026-11-27,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
+2026-11-28,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
+2026-11-29,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
+2026-11-30,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
+2026-12-01,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
+2026-12-02,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
+2026-12-03,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
+2026-12-04,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
+2026-12-05,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
+2026-12-06,10000.0,10000.0,Pasar Palimanan,Segitiga Biru
 2026-11-23,24000.0,23500.0,Pasar Palimanan,Minyak Goreng Tropical
 2026-11-24,24000.0,22500.0,Pasar Palimanan,Minyak Goreng Tropical
 2026-11-25,24000.0,23500.0,Pasar Palimanan,Minyak Goreng Tropical
@@ -5011,20 +5011,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,11500.0,12000.0,Pasar Palimanan,Susu Bubuk Dancow Putih
 2026-12-05,11500.0,12000.0,Pasar Palimanan,Susu Bubuk Dancow Putih
 2026-12-06,11500.0,12000.0,Pasar Palimanan,Susu Bubuk Dancow Putih
-2026-11-23,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
-2026-11-24,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
-2026-11-25,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
-2026-11-26,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
-2026-11-27,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
-2026-11-28,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
-2026-11-29,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
-2026-11-30,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
-2026-12-01,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
-2026-12-02,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
-2026-12-03,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
-2026-12-04,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
-2026-12-05,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
-2026-12-06,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
 2026-11-23,13000.0,13000.0,Pasar Palimanan,Susu Kental Manis Bendera Putih
 2026-11-24,13000.0,13000.0,Pasar Palimanan,Susu Kental Manis Bendera Putih
 2026-11-25,13000.0,13000.0,Pasar Palimanan,Susu Kental Manis Bendera Putih
@@ -5039,6 +5025,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,13000.0,13000.0,Pasar Palimanan,Susu Kental Manis Bendera Putih
 2026-12-05,13000.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Putih
 2026-12-06,13000.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Putih
+2026-11-23,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
+2026-11-24,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
+2026-11-25,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
+2026-11-26,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
+2026-11-27,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
+2026-11-28,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
+2026-11-29,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
+2026-11-30,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
+2026-12-01,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
+2026-12-02,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
+2026-12-03,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
+2026-12-04,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
+2026-12-05,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
+2026-12-06,12500.0,12500.0,Pasar Palimanan,Susu Kental Manis Bendera Cokelat
 2026-11-23,35000.0,35000.0,Pasar Palimanan,Telur Bebek Asin
 2026-11-24,35000.0,35000.0,Pasar Palimanan,Telur Bebek Asin
 2026-11-25,35000.0,35000.0,Pasar Palimanan,Telur Bebek Asin
@@ -5375,20 +5375,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,15000.0,14500.0,Pasar Pasalaran,Beras Premium I
 2026-12-05,15000.0,14500.0,Pasar Pasalaran,Beras Premium I
 2026-12-06,15000.0,14500.0,Pasar Pasalaran,Beras Premium I
-2026-11-23,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
-2026-11-24,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
-2026-11-25,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
-2026-11-26,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
-2026-11-27,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
-2026-11-28,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
-2026-11-29,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
-2026-11-30,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
-2026-12-01,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
-2026-12-02,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
-2026-12-03,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
-2026-12-04,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
-2026-12-05,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
-2026-12-06,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
 2026-11-23,14500.0,14500.0,Pasar Pasalaran,Beras Premium Super
 2026-11-24,14500.0,14500.0,Pasar Pasalaran,Beras Premium Super
 2026-11-25,14500.0,14500.0,Pasar Pasalaran,Beras Premium Super
@@ -5403,20 +5389,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,14500.0,14500.0,Pasar Pasalaran,Beras Premium Super
 2026-12-05,14500.0,15000.0,Pasar Pasalaran,Beras Premium Super
 2026-12-06,14500.0,15000.0,Pasar Pasalaran,Beras Premium Super
-2026-11-23,15000.0,15000.0,Pasar Pasalaran,Buncis
-2026-11-24,15000.0,15000.0,Pasar Pasalaran,Buncis
-2026-11-25,15000.0,15000.0,Pasar Pasalaran,Buncis
-2026-11-26,15000.0,15000.0,Pasar Pasalaran,Buncis
-2026-11-27,15000.0,15000.0,Pasar Pasalaran,Buncis
-2026-11-28,15000.0,15000.0,Pasar Pasalaran,Buncis
-2026-11-29,15000.0,15000.0,Pasar Pasalaran,Buncis
-2026-11-30,15000.0,15000.0,Pasar Pasalaran,Buncis
-2026-12-01,15000.0,15000.0,Pasar Pasalaran,Buncis
-2026-12-02,15000.0,15000.0,Pasar Pasalaran,Buncis
-2026-12-03,15000.0,15000.0,Pasar Pasalaran,Buncis
-2026-12-04,15000.0,15000.0,Pasar Pasalaran,Buncis
-2026-12-05,15000.0,15000.0,Pasar Pasalaran,Buncis
-2026-12-06,15000.0,15000.0,Pasar Pasalaran,Buncis
+2026-11-23,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
+2026-11-24,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
+2026-11-25,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
+2026-11-26,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
+2026-11-27,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
+2026-11-28,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
+2026-11-29,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
+2026-11-30,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
+2026-12-01,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
+2026-12-02,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
+2026-12-03,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
+2026-12-04,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
+2026-12-05,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
+2026-12-06,15500.0,15500.0,Pasar Pasalaran,Beras Premium II
 2026-11-23,30000.0,29500.0,Pasar Pasalaran,Cabe Hijau
 2026-11-24,30000.0,29500.0,Pasar Pasalaran,Cabe Hijau
 2026-11-25,30000.0,29500.0,Pasar Pasalaran,Cabe Hijau
@@ -5431,20 +5417,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,30000.0,29500.0,Pasar Pasalaran,Cabe Hijau
 2026-12-05,30000.0,29500.0,Pasar Pasalaran,Cabe Hijau
 2026-12-06,30000.0,29500.0,Pasar Pasalaran,Cabe Hijau
-2026-11-23,35000.0,35500.0,Pasar Pasalaran,Cabe Merah Biasa
-2026-11-24,35000.0,35000.0,Pasar Pasalaran,Cabe Merah Biasa
-2026-11-25,37500.0,35500.0,Pasar Pasalaran,Cabe Merah Biasa
-2026-11-26,40000.0,36000.0,Pasar Pasalaran,Cabe Merah Biasa
-2026-11-27,39000.0,36000.0,Pasar Pasalaran,Cabe Merah Biasa
-2026-11-28,37500.0,37500.0,Pasar Pasalaran,Cabe Merah Biasa
-2026-11-29,36000.0,39000.0,Pasar Pasalaran,Cabe Merah Biasa
-2026-11-30,35000.0,40000.0,Pasar Pasalaran,Cabe Merah Biasa
-2026-12-01,35000.0,41500.0,Pasar Pasalaran,Cabe Merah Biasa
-2026-12-02,35000.0,41500.0,Pasar Pasalaran,Cabe Merah Biasa
-2026-12-03,35000.0,42000.0,Pasar Pasalaran,Cabe Merah Biasa
-2026-12-04,35000.0,41000.0,Pasar Pasalaran,Cabe Merah Biasa
-2026-12-05,35000.0,41000.0,Pasar Pasalaran,Cabe Merah Biasa
-2026-12-06,35000.0,42500.0,Pasar Pasalaran,Cabe Merah Biasa
+2026-11-23,15000.0,15000.0,Pasar Pasalaran,Buncis
+2026-11-24,15000.0,15000.0,Pasar Pasalaran,Buncis
+2026-11-25,15000.0,15000.0,Pasar Pasalaran,Buncis
+2026-11-26,15000.0,15000.0,Pasar Pasalaran,Buncis
+2026-11-27,15000.0,15000.0,Pasar Pasalaran,Buncis
+2026-11-28,15000.0,15000.0,Pasar Pasalaran,Buncis
+2026-11-29,15000.0,15000.0,Pasar Pasalaran,Buncis
+2026-11-30,15000.0,15000.0,Pasar Pasalaran,Buncis
+2026-12-01,15000.0,15000.0,Pasar Pasalaran,Buncis
+2026-12-02,15000.0,15000.0,Pasar Pasalaran,Buncis
+2026-12-03,15000.0,15000.0,Pasar Pasalaran,Buncis
+2026-12-04,15000.0,15000.0,Pasar Pasalaran,Buncis
+2026-12-05,15000.0,15000.0,Pasar Pasalaran,Buncis
+2026-12-06,15000.0,15000.0,Pasar Pasalaran,Buncis
 2026-11-23,80000.0,77500.0,Pasar Pasalaran,Cabe Merah Keriting
 2026-11-24,80000.0,77500.0,Pasar Pasalaran,Cabe Merah Keriting
 2026-11-25,80000.0,78500.0,Pasar Pasalaran,Cabe Merah Keriting
@@ -5459,6 +5445,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,80000.0,80000.0,Pasar Pasalaran,Cabe Merah Keriting
 2026-12-05,80000.0,80500.0,Pasar Pasalaran,Cabe Merah Keriting
 2026-12-06,80000.0,77500.0,Pasar Pasalaran,Cabe Merah Keriting
+2026-11-23,35000.0,35500.0,Pasar Pasalaran,Cabe Merah Biasa
+2026-11-24,35000.0,35000.0,Pasar Pasalaran,Cabe Merah Biasa
+2026-11-25,37500.0,35500.0,Pasar Pasalaran,Cabe Merah Biasa
+2026-11-26,40000.0,36000.0,Pasar Pasalaran,Cabe Merah Biasa
+2026-11-27,39000.0,36000.0,Pasar Pasalaran,Cabe Merah Biasa
+2026-11-28,37500.0,37500.0,Pasar Pasalaran,Cabe Merah Biasa
+2026-11-29,36000.0,39000.0,Pasar Pasalaran,Cabe Merah Biasa
+2026-11-30,35000.0,40000.0,Pasar Pasalaran,Cabe Merah Biasa
+2026-12-01,35000.0,41500.0,Pasar Pasalaran,Cabe Merah Biasa
+2026-12-02,35000.0,41500.0,Pasar Pasalaran,Cabe Merah Biasa
+2026-12-03,35000.0,42000.0,Pasar Pasalaran,Cabe Merah Biasa
+2026-12-04,35000.0,41000.0,Pasar Pasalaran,Cabe Merah Biasa
+2026-12-05,35000.0,41000.0,Pasar Pasalaran,Cabe Merah Biasa
+2026-12-06,35000.0,42500.0,Pasar Pasalaran,Cabe Merah Biasa
 2026-11-23,50000.0,49000.0,Pasar Pasalaran,Cabe Rawit Hijau
 2026-11-24,50000.0,49000.0,Pasar Pasalaran,Cabe Rawit Hijau
 2026-11-25,50000.0,49000.0,Pasar Pasalaran,Cabe Rawit Hijau
@@ -5500,7 +5500,7 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-03,34000.0,32000.0,Pasar Pasalaran,Daging Ayam Broiler
 2026-12-04,34000.0,31000.0,Pasar Pasalaran,Daging Ayam Broiler
 2026-12-05,34000.0,32000.0,Pasar Pasalaran,Daging Ayam Broiler
-2026-12-06,34000.0,32000.0,Pasar Pasalaran,Daging Ayam Broiler
+2026-12-06,34000.0,32500.0,Pasar Pasalaran,Daging Ayam Broiler
 2026-11-23,96000.0,95500.0,Pasar Pasalaran,Cumi Asin
 2026-11-24,96000.0,95500.0,Pasar Pasalaran,Cumi Asin
 2026-11-25,96000.0,95500.0,Pasar Pasalaran,Cumi Asin
@@ -5585,20 +5585,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,2500.0,3000.0,Pasar Pasalaran,Garam Beryodium
 2026-12-05,2500.0,3000.0,Pasar Pasalaran,Garam Beryodium
 2026-12-06,2500.0,3000.0,Pasar Pasalaran,Garam Beryodium
-2026-11-23,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
-2026-11-24,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
-2026-11-25,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
-2026-11-26,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
-2026-11-27,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
-2026-11-28,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
-2026-11-29,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
-2026-11-30,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
-2026-12-01,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
-2026-12-02,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
-2026-12-03,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
-2026-12-04,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
-2026-12-05,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
-2026-12-06,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
 2026-11-23,14000.0,14000.0,Pasar Pasalaran,Gula Batu
 2026-11-24,14000.0,14000.0,Pasar Pasalaran,Gula Batu
 2026-11-25,14000.0,14000.0,Pasar Pasalaran,Gula Batu
@@ -5613,6 +5599,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,14000.0,14000.0,Pasar Pasalaran,Gula Batu
 2026-12-05,14000.0,14000.0,Pasar Pasalaran,Gula Batu
 2026-12-06,14000.0,14000.0,Pasar Pasalaran,Gula Batu
+2026-11-23,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
+2026-11-24,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
+2026-11-25,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
+2026-11-26,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
+2026-11-27,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
+2026-11-28,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
+2026-11-29,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
+2026-11-30,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
+2026-12-01,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
+2026-12-02,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
+2026-12-03,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
+2026-12-04,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
+2026-12-05,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
+2026-12-06,20000.0,20000.0,Pasar Pasalaran,Gas Elpiji
 2026-11-23,18000.0,18000.0,Pasar Pasalaran,Gula Impor
 2026-11-24,18000.0,18000.0,Pasar Pasalaran,Gula Impor
 2026-11-25,18000.0,18000.0,Pasar Pasalaran,Gula Impor
@@ -5641,20 +5641,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,15000.0,15000.0,Pasar Pasalaran,Gula Merah
 2026-12-05,15000.0,15000.0,Pasar Pasalaran,Gula Merah
 2026-12-06,15000.0,15000.0,Pasar Pasalaran,Gula Merah
-2026-11-23,18000.0,18000.0,Pasar Pasalaran,Gula Pasir lokal
-2026-11-24,18000.0,18000.0,Pasar Pasalaran,Gula Pasir lokal
-2026-11-25,18500.0,18000.0,Pasar Pasalaran,Gula Pasir lokal
-2026-11-26,18500.0,18000.0,Pasar Pasalaran,Gula Pasir lokal
-2026-11-27,18500.0,18000.0,Pasar Pasalaran,Gula Pasir lokal
-2026-11-28,18000.0,18000.0,Pasar Pasalaran,Gula Pasir lokal
-2026-11-29,18000.0,17500.0,Pasar Pasalaran,Gula Pasir lokal
-2026-11-30,18000.0,18000.0,Pasar Pasalaran,Gula Pasir lokal
-2026-12-01,18000.0,18000.0,Pasar Pasalaran,Gula Pasir lokal
-2026-12-02,18000.0,17000.0,Pasar Pasalaran,Gula Pasir lokal
-2026-12-03,18000.0,16500.0,Pasar Pasalaran,Gula Pasir lokal
-2026-12-04,18000.0,17000.0,Pasar Pasalaran,Gula Pasir lokal
-2026-12-05,18000.0,17000.0,Pasar Pasalaran,Gula Pasir lokal
-2026-12-06,18000.0,17500.0,Pasar Pasalaran,Gula Pasir lokal
 2026-11-23,17000.0,17000.0,Pasar Pasalaran,Ikan Asin Kembung
 2026-11-24,17000.0,17000.0,Pasar Pasalaran,Ikan Asin Kembung
 2026-11-25,17000.0,17000.0,Pasar Pasalaran,Ikan Asin Kembung
@@ -5683,6 +5669,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,15000.0,15000.0,Pasar Pasalaran,Ikan Asin Peda
 2026-12-05,15000.0,15000.0,Pasar Pasalaran,Ikan Asin Peda
 2026-12-06,15000.0,15000.0,Pasar Pasalaran,Ikan Asin Peda
+2026-11-23,18000.0,18000.0,Pasar Pasalaran,Gula Pasir lokal
+2026-11-24,18000.0,18000.0,Pasar Pasalaran,Gula Pasir lokal
+2026-11-25,18500.0,18000.0,Pasar Pasalaran,Gula Pasir lokal
+2026-11-26,18500.0,18000.0,Pasar Pasalaran,Gula Pasir lokal
+2026-11-27,18500.0,18000.0,Pasar Pasalaran,Gula Pasir lokal
+2026-11-28,18000.0,18000.0,Pasar Pasalaran,Gula Pasir lokal
+2026-11-29,18000.0,17500.0,Pasar Pasalaran,Gula Pasir lokal
+2026-11-30,18000.0,18000.0,Pasar Pasalaran,Gula Pasir lokal
+2026-12-01,18000.0,18000.0,Pasar Pasalaran,Gula Pasir lokal
+2026-12-02,18000.0,17000.0,Pasar Pasalaran,Gula Pasir lokal
+2026-12-03,18000.0,16500.0,Pasar Pasalaran,Gula Pasir lokal
+2026-12-04,18000.0,17000.0,Pasar Pasalaran,Gula Pasir lokal
+2026-12-05,18000.0,17000.0,Pasar Pasalaran,Gula Pasir lokal
+2026-12-06,18000.0,17500.0,Pasar Pasalaran,Gula Pasir lokal
 2026-11-23,10000.0,12500.0,Pasar Pasalaran,Ikan Asin Tiga Wajan
 2026-11-24,10000.0,12500.0,Pasar Pasalaran,Ikan Asin Tiga Wajan
 2026-11-25,10000.0,12500.0,Pasar Pasalaran,Ikan Asin Tiga Wajan
@@ -5697,20 +5697,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,10000.0,12500.0,Pasar Pasalaran,Ikan Asin Tiga Wajan
 2026-12-05,10000.0,12500.0,Pasar Pasalaran,Ikan Asin Tiga Wajan
 2026-12-06,10000.0,12500.0,Pasar Pasalaran,Ikan Asin Tiga Wajan
-2026-11-23,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
-2026-11-24,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
-2026-11-25,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
-2026-11-26,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
-2026-11-27,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
-2026-11-28,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
-2026-11-29,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
-2026-11-30,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
-2026-12-01,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
-2026-12-02,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
-2026-12-03,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
-2026-12-04,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
-2026-12-05,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
-2026-12-06,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
 2026-11-23,30000.0,30000.0,Pasar Pasalaran,Ikan Mas
 2026-11-24,30000.0,30000.0,Pasar Pasalaran,Ikan Mas
 2026-11-25,30000.0,30000.0,Pasar Pasalaran,Ikan Mas
@@ -5725,6 +5711,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,30000.0,30000.0,Pasar Pasalaran,Ikan Mas
 2026-12-05,30000.0,30000.0,Pasar Pasalaran,Ikan Mas
 2026-12-06,30000.0,30000.0,Pasar Pasalaran,Ikan Mas
+2026-11-23,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
+2026-11-24,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
+2026-11-25,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
+2026-11-26,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
+2026-11-27,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
+2026-11-28,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
+2026-11-29,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
+2026-11-30,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
+2026-12-01,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
+2026-12-02,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
+2026-12-03,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
+2026-12-04,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
+2026-12-05,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
+2026-12-06,32000.0,32000.0,Pasar Pasalaran,Ikan Bandeng
 2026-11-23,48000.0,46500.0,Pasar Pasalaran,Ikan Kembung
 2026-11-24,48000.0,46500.0,Pasar Pasalaran,Ikan Kembung
 2026-11-25,48000.0,46500.0,Pasar Pasalaran,Ikan Kembung
@@ -5781,20 +5781,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,13000.0,10500.0,Pasar Pasalaran,Jagung Pipilan
 2026-12-05,13000.0,10000.0,Pasar Pasalaran,Jagung Pipilan
 2026-12-06,13000.0,10000.0,Pasar Pasalaran,Jagung Pipilan
-2026-11-23,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
-2026-11-24,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
-2026-11-25,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
-2026-11-26,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
-2026-11-27,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
-2026-11-28,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
-2026-11-29,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
-2026-11-30,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
-2026-12-01,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
-2026-12-02,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
-2026-12-03,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
-2026-12-04,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
-2026-12-05,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
-2026-12-06,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
 2026-11-23,27000.0,27000.0,Pasar Pasalaran,Kacang Hijau
 2026-11-24,27000.0,27000.0,Pasar Pasalaran,Kacang Hijau
 2026-11-25,27000.0,27000.0,Pasar Pasalaran,Kacang Hijau
@@ -5809,6 +5795,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,27000.0,27000.0,Pasar Pasalaran,Kacang Hijau
 2026-12-05,27000.0,27000.0,Pasar Pasalaran,Kacang Hijau
 2026-12-06,27000.0,27000.0,Pasar Pasalaran,Kacang Hijau
+2026-11-23,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
+2026-11-24,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
+2026-11-25,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
+2026-11-26,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
+2026-11-27,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
+2026-11-28,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
+2026-11-29,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
+2026-11-30,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
+2026-12-01,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
+2026-12-02,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
+2026-12-03,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
+2026-12-04,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
+2026-12-05,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
+2026-12-06,21000.0,21000.0,Pasar Pasalaran,Kacang Panjang
 2026-11-23,15000.0,14500.0,Pasar Pasalaran,Kacang Kedelai Impor
 2026-11-24,15000.0,14000.0,Pasar Pasalaran,Kacang Kedelai Impor
 2026-11-25,15000.0,14000.0,Pasar Pasalaran,Kacang Kedelai Impor
@@ -5823,20 +5823,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,15000.0,15000.0,Pasar Pasalaran,Kacang Kedelai Impor
 2026-12-05,15000.0,15000.0,Pasar Pasalaran,Kacang Kedelai Impor
 2026-12-06,15000.0,15000.0,Pasar Pasalaran,Kacang Kedelai Impor
-2026-11-23,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
-2026-11-24,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
-2026-11-25,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
-2026-11-26,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
-2026-11-27,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
-2026-11-28,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
-2026-11-29,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
-2026-11-30,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
-2026-12-01,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
-2026-12-02,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
-2026-12-03,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
-2026-12-04,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
-2026-12-05,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
-2026-12-06,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
 2026-11-23,28000.0,28000.0,Pasar Pasalaran,Kacang Tanah kupas
 2026-11-24,28000.0,28000.0,Pasar Pasalaran,Kacang Tanah kupas
 2026-11-25,28000.0,28000.0,Pasar Pasalaran,Kacang Tanah kupas
@@ -5851,6 +5837,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,28000.0,28000.0,Pasar Pasalaran,Kacang Tanah kupas
 2026-12-05,28000.0,28000.0,Pasar Pasalaran,Kacang Tanah kupas
 2026-12-06,28000.0,28000.0,Pasar Pasalaran,Kacang Tanah kupas
+2026-11-23,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
+2026-11-24,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
+2026-11-25,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
+2026-11-26,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
+2026-11-27,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
+2026-11-28,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
+2026-11-29,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
+2026-11-30,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
+2026-12-01,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
+2026-12-02,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
+2026-12-03,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
+2026-12-04,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
+2026-12-05,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
+2026-12-06,13000.0,13000.0,Pasar Pasalaran,Kacang Kedelai Lokal
 2026-11-23,28000.0,28000.0,Pasar Pasalaran,Kacang Tanah/Suuk
 2026-11-24,28000.0,28000.0,Pasar Pasalaran,Kacang Tanah/Suuk
 2026-11-25,28000.0,28000.0,Pasar Pasalaran,Kacang Tanah/Suuk
@@ -5879,20 +5879,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,18000.0,17000.0,Pasar Pasalaran,Kentang
 2026-12-05,18000.0,17000.0,Pasar Pasalaran,Kentang
 2026-12-06,18000.0,17000.0,Pasar Pasalaran,Kentang
-2026-11-23,14000.0,13000.0,Pasar Pasalaran,Kol
-2026-11-24,14000.0,10000.0,Pasar Pasalaran,Kol
-2026-11-25,14000.0,12000.0,Pasar Pasalaran,Kol
-2026-11-26,14000.0,10000.0,Pasar Pasalaran,Kol
-2026-11-27,14000.0,8500.0,Pasar Pasalaran,Kol
-2026-11-28,14000.0,8000.0,Pasar Pasalaran,Kol
-2026-11-29,14000.0,8000.0,Pasar Pasalaran,Kol
-2026-11-30,14000.0,8000.0,Pasar Pasalaran,Kol
-2026-12-01,14000.0,10500.0,Pasar Pasalaran,Kol
-2026-12-02,14000.0,8500.0,Pasar Pasalaran,Kol
-2026-12-03,14000.0,8500.0,Pasar Pasalaran,Kol
-2026-12-04,14000.0,7500.0,Pasar Pasalaran,Kol
-2026-12-05,14000.0,7500.0,Pasar Pasalaran,Kol
-2026-12-06,14000.0,7500.0,Pasar Pasalaran,Kol
 2026-11-23,11000.0,11000.0,Pasar Pasalaran,Margarine Blue Band
 2026-11-24,11000.0,11000.0,Pasar Pasalaran,Margarine Blue Band
 2026-11-25,11000.0,11000.0,Pasar Pasalaran,Margarine Blue Band
@@ -5907,6 +5893,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,11000.0,11000.0,Pasar Pasalaran,Margarine Blue Band
 2026-12-05,11000.0,11000.0,Pasar Pasalaran,Margarine Blue Band
 2026-12-06,11000.0,11000.0,Pasar Pasalaran,Margarine Blue Band
+2026-11-23,14000.0,13000.0,Pasar Pasalaran,Kol
+2026-11-24,14000.0,10000.0,Pasar Pasalaran,Kol
+2026-11-25,14000.0,12000.0,Pasar Pasalaran,Kol
+2026-11-26,14000.0,10000.0,Pasar Pasalaran,Kol
+2026-11-27,14000.0,8500.0,Pasar Pasalaran,Kol
+2026-11-28,14000.0,8000.0,Pasar Pasalaran,Kol
+2026-11-29,14000.0,8000.0,Pasar Pasalaran,Kol
+2026-11-30,14000.0,8000.0,Pasar Pasalaran,Kol
+2026-12-01,14000.0,10500.0,Pasar Pasalaran,Kol
+2026-12-02,14000.0,8500.0,Pasar Pasalaran,Kol
+2026-12-03,14000.0,8500.0,Pasar Pasalaran,Kol
+2026-12-04,14000.0,7500.0,Pasar Pasalaran,Kol
+2026-12-05,14000.0,7500.0,Pasar Pasalaran,Kol
+2026-12-06,14000.0,7500.0,Pasar Pasalaran,Kol
 2026-11-23,6500.0,6500.0,Pasar Pasalaran,Margarine Simas
 2026-11-24,6500.0,6500.0,Pasar Pasalaran,Margarine Simas
 2026-11-25,6500.0,6500.0,Pasar Pasalaran,Margarine Simas
@@ -6089,20 +6089,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Cokelat
 2026-12-05,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Cokelat
 2026-12-06,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Cokelat
-2026-11-23,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
-2026-11-24,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
-2026-11-25,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
-2026-11-26,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
-2026-11-27,12000.0,11500.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
-2026-11-28,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
-2026-11-29,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
-2026-11-30,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
-2026-12-01,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
-2026-12-02,12000.0,9500.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
-2026-12-03,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
-2026-12-04,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
-2026-12-05,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
-2026-12-06,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
 2026-11-23,24000.0,24500.0,Pasar Pasalaran,Telur Ayam Broiler
 2026-11-24,24000.0,24500.0,Pasar Pasalaran,Telur Ayam Broiler
 2026-11-25,24000.0,24500.0,Pasar Pasalaran,Telur Ayam Broiler
@@ -6117,20 +6103,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,26000.0,26500.0,Pasar Pasalaran,Telur Ayam Broiler
 2026-12-05,26000.0,26000.0,Pasar Pasalaran,Telur Ayam Broiler
 2026-12-06,26000.0,26500.0,Pasar Pasalaran,Telur Ayam Broiler
-2026-11-23,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
-2026-11-24,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
-2026-11-25,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
-2026-11-26,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
-2026-11-27,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
-2026-11-28,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
-2026-11-29,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
-2026-11-30,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
-2026-12-01,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
-2026-12-02,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
-2026-12-03,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
-2026-12-04,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
-2026-12-05,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
-2026-12-06,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
+2026-11-23,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
+2026-11-24,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
+2026-11-25,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
+2026-11-26,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
+2026-11-27,12000.0,11500.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
+2026-11-28,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
+2026-11-29,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
+2026-11-30,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
+2026-12-01,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
+2026-12-02,12000.0,9500.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
+2026-12-03,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
+2026-12-04,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
+2026-12-05,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
+2026-12-06,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Bendera Putih
 2026-11-23,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk Cokelat
 2026-11-24,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk Cokelat
 2026-11-25,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk Cokelat
@@ -6145,6 +6131,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk Cokelat
 2026-12-05,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk Cokelat
 2026-12-06,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk Cokelat
+2026-11-23,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
+2026-11-24,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
+2026-11-25,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
+2026-11-26,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
+2026-11-27,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
+2026-11-28,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
+2026-11-29,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
+2026-11-30,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
+2026-12-01,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
+2026-12-02,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
+2026-12-03,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
+2026-12-04,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
+2026-12-05,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
+2026-12-06,12000.0,12000.0,Pasar Pasalaran,Susu Kental Manis Indomilk
 2026-11-23,29000.0,29000.0,Pasar Pasalaran,Telur Ayam Kampung
 2026-11-24,29000.0,29000.0,Pasar Pasalaran,Telur Ayam Kampung
 2026-11-25,29000.0,29000.0,Pasar Pasalaran,Telur Ayam Kampung
@@ -6173,20 +6173,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,80000.0,80000.0,Pasar Pasalaran,Teri Medan Basah
 2026-12-05,80000.0,80000.0,Pasar Pasalaran,Teri Medan Basah
 2026-12-06,80000.0,80000.0,Pasar Pasalaran,Teri Medan Basah
-2026-11-23,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
-2026-11-24,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
-2026-11-25,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
-2026-11-26,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
-2026-11-27,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
-2026-11-28,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
-2026-11-29,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
-2026-11-30,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
-2026-12-01,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
-2026-12-02,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
-2026-12-03,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
-2026-12-04,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
-2026-12-05,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
-2026-12-06,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
 2026-11-23,30000.0,30000.0,Pasar Pasalaran,Telur Bebek Asin
 2026-11-24,30000.0,30000.0,Pasar Pasalaran,Telur Bebek Asin
 2026-11-25,30000.0,30000.0,Pasar Pasalaran,Telur Bebek Asin
@@ -6201,6 +6187,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,30000.0,30000.0,Pasar Pasalaran,Telur Bebek Asin
 2026-12-05,30000.0,30000.0,Pasar Pasalaran,Telur Bebek Asin
 2026-12-06,30000.0,30000.0,Pasar Pasalaran,Telur Bebek Asin
+2026-11-23,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
+2026-11-24,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
+2026-11-25,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
+2026-11-26,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
+2026-11-27,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
+2026-11-28,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
+2026-11-29,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
+2026-11-30,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
+2026-12-01,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
+2026-12-02,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
+2026-12-03,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
+2026-12-04,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
+2026-12-05,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
+2026-12-06,28000.0,28000.0,Pasar Pasalaran,Telur Bebek Mentah
 2026-11-23,9000.0,9000.0,Pasar Pasalaran,Tepung Terigu Kunci Biru
 2026-11-24,9000.0,9000.0,Pasar Pasalaran,Tepung Terigu Kunci Biru
 2026-11-25,9000.0,9000.0,Pasar Pasalaran,Tepung Terigu Kunci Biru
@@ -6285,20 +6285,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,8000.0,9000.0,Pasar Pasalaran,Ubi Jalar
 2026-12-05,8000.0,9000.0,Pasar Pasalaran,Ubi Jalar
 2026-12-06,8000.0,9000.0,Pasar Pasalaran,Ubi Jalar
-2026-11-23,60000.0,60000.0,Pasar Pasalaran,Udang
-2026-11-24,60000.0,60000.0,Pasar Pasalaran,Udang
-2026-11-25,60000.0,60000.0,Pasar Pasalaran,Udang
-2026-11-26,60000.0,60000.0,Pasar Pasalaran,Udang
-2026-11-27,60000.0,60000.0,Pasar Pasalaran,Udang
-2026-11-28,60000.0,60000.0,Pasar Pasalaran,Udang
-2026-11-29,60000.0,60000.0,Pasar Pasalaran,Udang
-2026-11-30,60000.0,60000.0,Pasar Pasalaran,Udang
-2026-12-01,60000.0,60000.0,Pasar Pasalaran,Udang
-2026-12-02,60000.0,60000.0,Pasar Pasalaran,Udang
-2026-12-03,60000.0,60000.0,Pasar Pasalaran,Udang
-2026-12-04,60000.0,60000.0,Pasar Pasalaran,Udang
-2026-12-05,60000.0,60000.0,Pasar Pasalaran,Udang
-2026-12-06,60000.0,60000.0,Pasar Pasalaran,Udang
 2026-11-23,45000.0,44000.0,Pasar Sumber,Bawang Bombay
 2026-11-24,45000.0,44500.0,Pasar Sumber,Bawang Bombay
 2026-11-25,45000.0,44500.0,Pasar Sumber,Bawang Bombay
@@ -6313,6 +6299,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,45000.0,44000.0,Pasar Sumber,Bawang Bombay
 2026-12-05,45000.0,44500.0,Pasar Sumber,Bawang Bombay
 2026-12-06,45000.0,44000.0,Pasar Sumber,Bawang Bombay
+2026-11-23,60000.0,60000.0,Pasar Pasalaran,Udang
+2026-11-24,60000.0,60000.0,Pasar Pasalaran,Udang
+2026-11-25,60000.0,60000.0,Pasar Pasalaran,Udang
+2026-11-26,60000.0,60000.0,Pasar Pasalaran,Udang
+2026-11-27,60000.0,60000.0,Pasar Pasalaran,Udang
+2026-11-28,60000.0,60000.0,Pasar Pasalaran,Udang
+2026-11-29,60000.0,60000.0,Pasar Pasalaran,Udang
+2026-11-30,60000.0,60000.0,Pasar Pasalaran,Udang
+2026-12-01,60000.0,60000.0,Pasar Pasalaran,Udang
+2026-12-02,60000.0,60000.0,Pasar Pasalaran,Udang
+2026-12-03,60000.0,60000.0,Pasar Pasalaran,Udang
+2026-12-04,60000.0,60000.0,Pasar Pasalaran,Udang
+2026-12-05,60000.0,60000.0,Pasar Pasalaran,Udang
+2026-12-06,60000.0,60000.0,Pasar Pasalaran,Udang
 2026-11-23,15000.0,15000.0,Pasar Pasalaran,Wortel
 2026-11-24,15000.0,15000.0,Pasar Pasalaran,Wortel
 2026-11-25,15000.0,15000.0,Pasar Pasalaran,Wortel
@@ -6341,20 +6341,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,36000.0,34500.0,Pasar Sumber,Bawang Merah
 2026-12-05,36000.0,34000.0,Pasar Sumber,Bawang Merah
 2026-12-06,36000.0,34500.0,Pasar Sumber,Bawang Merah
-2026-11-23,32000.0,32000.0,Pasar Sumber,Bawang Putih
-2026-11-24,32000.0,32000.0,Pasar Sumber,Bawang Putih
-2026-11-25,32000.0,32000.0,Pasar Sumber,Bawang Putih
-2026-11-26,32000.0,32000.0,Pasar Sumber,Bawang Putih
-2026-11-27,32000.0,31500.0,Pasar Sumber,Bawang Putih
-2026-11-28,32000.0,31500.0,Pasar Sumber,Bawang Putih
-2026-11-29,32000.0,31500.0,Pasar Sumber,Bawang Putih
-2026-11-30,32000.0,32000.0,Pasar Sumber,Bawang Putih
-2026-12-01,32000.0,32000.0,Pasar Sumber,Bawang Putih
-2026-12-02,32000.0,31000.0,Pasar Sumber,Bawang Putih
-2026-12-03,32000.0,31500.0,Pasar Sumber,Bawang Putih
-2026-12-04,32000.0,31500.0,Pasar Sumber,Bawang Putih
-2026-12-05,32000.0,32000.0,Pasar Sumber,Bawang Putih
-2026-12-06,32000.0,32500.0,Pasar Sumber,Bawang Putih
 2026-11-23,40000.0,39500.0,Pasar Sumber,Bawang putih Katingan
 2026-11-24,40000.0,39500.0,Pasar Sumber,Bawang putih Katingan
 2026-11-25,40000.0,39500.0,Pasar Sumber,Bawang putih Katingan
@@ -6369,6 +6355,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,40000.0,39000.0,Pasar Sumber,Bawang putih Katingan
 2026-12-05,40000.0,39000.0,Pasar Sumber,Bawang putih Katingan
 2026-12-06,40000.0,39000.0,Pasar Sumber,Bawang putih Katingan
+2026-11-23,32000.0,32000.0,Pasar Sumber,Bawang Putih
+2026-11-24,32000.0,32000.0,Pasar Sumber,Bawang Putih
+2026-11-25,32000.0,32000.0,Pasar Sumber,Bawang Putih
+2026-11-26,32000.0,32000.0,Pasar Sumber,Bawang Putih
+2026-11-27,32000.0,31500.0,Pasar Sumber,Bawang Putih
+2026-11-28,32000.0,31500.0,Pasar Sumber,Bawang Putih
+2026-11-29,32000.0,31500.0,Pasar Sumber,Bawang Putih
+2026-11-30,32000.0,32000.0,Pasar Sumber,Bawang Putih
+2026-12-01,32000.0,32000.0,Pasar Sumber,Bawang Putih
+2026-12-02,32000.0,31000.0,Pasar Sumber,Bawang Putih
+2026-12-03,32000.0,31500.0,Pasar Sumber,Bawang Putih
+2026-12-04,32000.0,31500.0,Pasar Sumber,Bawang Putih
+2026-12-05,32000.0,32000.0,Pasar Sumber,Bawang Putih
+2026-12-06,32000.0,32500.0,Pasar Sumber,Bawang Putih
 2026-11-23,12000.0,12000.0,Pasar Sumber,Beras Premium Super
 2026-11-24,12000.0,12000.0,Pasar Sumber,Beras Premium Super
 2026-11-25,12000.0,12000.0,Pasar Sumber,Beras Premium Super
@@ -6411,20 +6411,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,15000.0,15000.0,Pasar Sumber,Beras Premium I
 2026-12-05,15000.0,15000.0,Pasar Sumber,Beras Premium I
 2026-12-06,15000.0,15000.0,Pasar Sumber,Beras Premium I
-2026-11-23,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
-2026-11-24,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
-2026-11-25,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
-2026-11-26,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
-2026-11-27,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
-2026-11-28,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
-2026-11-29,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
-2026-11-30,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
-2026-12-01,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
-2026-12-02,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
-2026-12-03,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
-2026-12-04,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
-2026-12-05,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
-2026-12-06,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
 2026-11-23,12000.0,12000.0,Pasar Sumber,Beras Premium II
 2026-11-24,12000.0,12000.0,Pasar Sumber,Beras Premium II
 2026-11-25,12000.0,12000.0,Pasar Sumber,Beras Premium II
@@ -6439,6 +6425,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,12000.0,12000.0,Pasar Sumber,Beras Premium II
 2026-12-05,12000.0,12000.0,Pasar Sumber,Beras Premium II
 2026-12-06,12000.0,12000.0,Pasar Sumber,Beras Premium II
+2026-11-23,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
+2026-11-24,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
+2026-11-25,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
+2026-11-26,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
+2026-11-27,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
+2026-11-28,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
+2026-11-29,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
+2026-11-30,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
+2026-12-01,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
+2026-12-02,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
+2026-12-03,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
+2026-12-04,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
+2026-12-05,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
+2026-12-06,20000.0,20000.0,Pasar Sumber,Besi Beton 10 mm
 2026-11-23,32000.0,29000.0,Pasar Sumber,Cabe Hijau
 2026-11-24,32000.0,29000.0,Pasar Sumber,Cabe Hijau
 2026-11-25,34000.0,28500.0,Pasar Sumber,Cabe Hijau
@@ -6452,7 +6452,7 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-03,32000.0,28000.0,Pasar Sumber,Cabe Hijau
 2026-12-04,34000.0,28000.0,Pasar Sumber,Cabe Hijau
 2026-12-05,34000.0,29000.0,Pasar Sumber,Cabe Hijau
-2026-12-06,34000.0,27000.0,Pasar Sumber,Cabe Hijau
+2026-12-06,34000.0,28500.0,Pasar Sumber,Cabe Hijau
 2026-11-23,32000.0,33500.0,Pasar Sumber,Cabe Merah Biasa
 2026-11-24,36000.0,34000.0,Pasar Sumber,Cabe Merah Biasa
 2026-11-25,40000.0,33500.0,Pasar Sumber,Cabe Merah Biasa
@@ -6579,20 +6579,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,32000.0,32500.0,Pasar Sumber,Daging Ayam Kampung
 2026-12-05,32000.0,32500.0,Pasar Sumber,Daging Ayam Kampung
 2026-12-06,32000.0,32500.0,Pasar Sumber,Daging Ayam Kampung
-2026-11-23,170000.0,169000.0,Pasar Sumber,Daging Kambing
-2026-11-24,170000.0,169000.0,Pasar Sumber,Daging Kambing
-2026-11-25,170000.0,169000.0,Pasar Sumber,Daging Kambing
-2026-11-26,170000.0,169000.0,Pasar Sumber,Daging Kambing
-2026-11-27,170000.0,169000.0,Pasar Sumber,Daging Kambing
-2026-11-28,170000.0,169000.0,Pasar Sumber,Daging Kambing
-2026-11-29,170000.0,169000.0,Pasar Sumber,Daging Kambing
-2026-11-30,170000.0,169000.0,Pasar Sumber,Daging Kambing
-2026-12-01,170000.0,169000.0,Pasar Sumber,Daging Kambing
-2026-12-02,170000.0,168500.0,Pasar Sumber,Daging Kambing
-2026-12-03,170000.0,168500.0,Pasar Sumber,Daging Kambing
-2026-12-04,170000.0,168500.0,Pasar Sumber,Daging Kambing
-2026-12-05,170000.0,168500.0,Pasar Sumber,Daging Kambing
-2026-12-06,170000.0,168500.0,Pasar Sumber,Daging Kambing
 2026-11-23,7000.0,7000.0,Pasar Sumber,Garam Beryodium Bata
 2026-11-24,7000.0,7000.0,Pasar Sumber,Garam Beryodium Bata
 2026-11-25,7000.0,7000.0,Pasar Sumber,Garam Beryodium Bata
@@ -6607,6 +6593,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,7000.0,7000.0,Pasar Sumber,Garam Beryodium Bata
 2026-12-05,7000.0,7000.0,Pasar Sumber,Garam Beryodium Bata
 2026-12-06,7000.0,7000.0,Pasar Sumber,Garam Beryodium Bata
+2026-11-23,170000.0,169000.0,Pasar Sumber,Daging Kambing
+2026-11-24,170000.0,169000.0,Pasar Sumber,Daging Kambing
+2026-11-25,170000.0,169000.0,Pasar Sumber,Daging Kambing
+2026-11-26,170000.0,169000.0,Pasar Sumber,Daging Kambing
+2026-11-27,170000.0,169000.0,Pasar Sumber,Daging Kambing
+2026-11-28,170000.0,169000.0,Pasar Sumber,Daging Kambing
+2026-11-29,170000.0,169000.0,Pasar Sumber,Daging Kambing
+2026-11-30,170000.0,169000.0,Pasar Sumber,Daging Kambing
+2026-12-01,170000.0,169000.0,Pasar Sumber,Daging Kambing
+2026-12-02,170000.0,168500.0,Pasar Sumber,Daging Kambing
+2026-12-03,170000.0,168500.0,Pasar Sumber,Daging Kambing
+2026-12-04,170000.0,168500.0,Pasar Sumber,Daging Kambing
+2026-12-05,170000.0,168500.0,Pasar Sumber,Daging Kambing
+2026-12-06,170000.0,168500.0,Pasar Sumber,Daging Kambing
 2026-11-23,110000.0,110000.0,Pasar Sumber,Daging Sapi Kw 2
 2026-11-24,110000.0,110000.0,Pasar Sumber,Daging Sapi Kw 2
 2026-11-25,110000.0,110000.0,Pasar Sumber,Daging Sapi Kw 2
@@ -6635,20 +6635,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,160000.0,152000.0,Pasar Sumber,Daging Sapi Murni
 2026-12-05,160000.0,152500.0,Pasar Sumber,Daging Sapi Murni
 2026-12-06,160000.0,151000.0,Pasar Sumber,Daging Sapi Murni
-2026-11-23,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
-2026-11-24,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
-2026-11-25,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
-2026-11-26,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
-2026-11-27,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
-2026-11-28,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
-2026-11-29,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
-2026-11-30,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
-2026-12-01,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
-2026-12-02,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
-2026-12-03,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
-2026-12-04,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
-2026-12-05,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
-2026-12-06,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
 2026-11-23,2000.0,2000.0,Pasar Sumber,Garam Beryodium
 2026-11-24,2000.0,2000.0,Pasar Sumber,Garam Beryodium
 2026-11-25,2000.0,2000.0,Pasar Sumber,Garam Beryodium
@@ -6663,6 +6649,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,2000.0,2000.0,Pasar Sumber,Garam Beryodium
 2026-12-05,2000.0,2000.0,Pasar Sumber,Garam Beryodium
 2026-12-06,2000.0,2000.0,Pasar Sumber,Garam Beryodium
+2026-11-23,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
+2026-11-24,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
+2026-11-25,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
+2026-11-26,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
+2026-11-27,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
+2026-11-28,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
+2026-11-29,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
+2026-11-30,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
+2026-12-01,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
+2026-12-02,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
+2026-12-03,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
+2026-12-04,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
+2026-12-05,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
+2026-12-06,20000.0,20000.0,Pasar Sumber,Ikan Asin Peda
 2026-11-23,12500.0,13000.0,Pasar Sumber,Gas Elpiji
 2026-11-24,12500.0,13000.0,Pasar Sumber,Gas Elpiji
 2026-11-25,12500.0,13000.0,Pasar Sumber,Gas Elpiji
@@ -6705,20 +6705,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,18000.0,18000.0,Pasar Sumber,Ikan Asin Kembung
 2026-12-05,18000.0,18000.0,Pasar Sumber,Ikan Asin Kembung
 2026-12-06,18000.0,18000.0,Pasar Sumber,Ikan Asin Kembung
-2026-11-23,18000.0,18000.0,Pasar Sumber,Gula Batu
-2026-11-24,18000.0,18000.0,Pasar Sumber,Gula Batu
-2026-11-25,18000.0,18000.0,Pasar Sumber,Gula Batu
-2026-11-26,18000.0,18000.0,Pasar Sumber,Gula Batu
-2026-11-27,18000.0,18000.0,Pasar Sumber,Gula Batu
-2026-11-28,18000.0,18000.0,Pasar Sumber,Gula Batu
-2026-11-29,18000.0,18000.0,Pasar Sumber,Gula Batu
-2026-11-30,18000.0,18000.0,Pasar Sumber,Gula Batu
-2026-12-01,18000.0,18000.0,Pasar Sumber,Gula Batu
-2026-12-02,18000.0,18000.0,Pasar Sumber,Gula Batu
-2026-12-03,18000.0,18000.0,Pasar Sumber,Gula Batu
-2026-12-04,18000.0,18000.0,Pasar Sumber,Gula Batu
-2026-12-05,18000.0,18000.0,Pasar Sumber,Gula Batu
-2026-12-06,18000.0,18000.0,Pasar Sumber,Gula Batu
 2026-11-23,17000.0,17000.0,Pasar Sumber,Gula Impor
 2026-11-24,17000.0,17000.0,Pasar Sumber,Gula Impor
 2026-11-25,17000.0,17000.0,Pasar Sumber,Gula Impor
@@ -6733,20 +6719,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,17000.0,17000.0,Pasar Sumber,Gula Impor
 2026-12-05,17000.0,17000.0,Pasar Sumber,Gula Impor
 2026-12-06,17000.0,17000.0,Pasar Sumber,Gula Impor
-2026-11-23,18000.0,18000.0,Pasar Sumber,Gula Merah
-2026-11-24,18000.0,18000.0,Pasar Sumber,Gula Merah
-2026-11-25,18000.0,18000.0,Pasar Sumber,Gula Merah
-2026-11-26,18000.0,18000.0,Pasar Sumber,Gula Merah
-2026-11-27,18000.0,18000.0,Pasar Sumber,Gula Merah
-2026-11-28,18000.0,18000.0,Pasar Sumber,Gula Merah
-2026-11-29,18000.0,18000.0,Pasar Sumber,Gula Merah
-2026-11-30,18000.0,18000.0,Pasar Sumber,Gula Merah
-2026-12-01,18000.0,18000.0,Pasar Sumber,Gula Merah
-2026-12-02,18000.0,18000.0,Pasar Sumber,Gula Merah
-2026-12-03,18000.0,18000.0,Pasar Sumber,Gula Merah
-2026-12-04,18000.0,18000.0,Pasar Sumber,Gula Merah
-2026-12-05,18000.0,18000.0,Pasar Sumber,Gula Merah
-2026-12-06,18000.0,18000.0,Pasar Sumber,Gula Merah
+2026-11-23,18000.0,18000.0,Pasar Sumber,Gula Batu
+2026-11-24,18000.0,18000.0,Pasar Sumber,Gula Batu
+2026-11-25,18000.0,18000.0,Pasar Sumber,Gula Batu
+2026-11-26,18000.0,18000.0,Pasar Sumber,Gula Batu
+2026-11-27,18000.0,18000.0,Pasar Sumber,Gula Batu
+2026-11-28,18000.0,18000.0,Pasar Sumber,Gula Batu
+2026-11-29,18000.0,18000.0,Pasar Sumber,Gula Batu
+2026-11-30,18000.0,18000.0,Pasar Sumber,Gula Batu
+2026-12-01,18000.0,18000.0,Pasar Sumber,Gula Batu
+2026-12-02,18000.0,18000.0,Pasar Sumber,Gula Batu
+2026-12-03,18000.0,18000.0,Pasar Sumber,Gula Batu
+2026-12-04,18000.0,18000.0,Pasar Sumber,Gula Batu
+2026-12-05,18000.0,18000.0,Pasar Sumber,Gula Batu
+2026-12-06,18000.0,18000.0,Pasar Sumber,Gula Batu
 2026-11-23,19000.0,19500.0,Pasar Sumber,Gula Pasir lokal
 2026-11-24,19000.0,19000.0,Pasar Sumber,Gula Pasir lokal
 2026-11-25,19000.0,19000.0,Pasar Sumber,Gula Pasir lokal
@@ -6761,6 +6747,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,19000.0,19000.0,Pasar Sumber,Gula Pasir lokal
 2026-12-05,19000.0,19000.0,Pasar Sumber,Gula Pasir lokal
 2026-12-06,19000.0,19000.0,Pasar Sumber,Gula Pasir lokal
+2026-11-23,18000.0,18000.0,Pasar Sumber,Gula Merah
+2026-11-24,18000.0,18000.0,Pasar Sumber,Gula Merah
+2026-11-25,18000.0,18000.0,Pasar Sumber,Gula Merah
+2026-11-26,18000.0,18000.0,Pasar Sumber,Gula Merah
+2026-11-27,18000.0,18000.0,Pasar Sumber,Gula Merah
+2026-11-28,18000.0,18000.0,Pasar Sumber,Gula Merah
+2026-11-29,18000.0,18000.0,Pasar Sumber,Gula Merah
+2026-11-30,18000.0,18000.0,Pasar Sumber,Gula Merah
+2026-12-01,18000.0,18000.0,Pasar Sumber,Gula Merah
+2026-12-02,18000.0,18000.0,Pasar Sumber,Gula Merah
+2026-12-03,18000.0,18000.0,Pasar Sumber,Gula Merah
+2026-12-04,18000.0,18000.0,Pasar Sumber,Gula Merah
+2026-12-05,18000.0,18000.0,Pasar Sumber,Gula Merah
+2026-12-06,18000.0,18000.0,Pasar Sumber,Gula Merah
 2026-11-23,110000.0,110000.0,Pasar Sumber,Ikan Kembung Layang
 2026-11-24,110000.0,110000.0,Pasar Sumber,Ikan Kembung Layang
 2026-11-25,110000.0,110000.0,Pasar Sumber,Ikan Kembung Layang
@@ -7097,20 +7097,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,20500.0,19000.0,Pasar Sumber,Minyak Goreng Curah
 2026-12-05,20500.0,19000.0,Pasar Sumber,Minyak Goreng Curah
 2026-12-06,20500.0,19000.0,Pasar Sumber,Minyak Goreng Curah
-2026-11-23,12000.0,12000.0,Pasar Sumber,Segitiga Biru
-2026-11-24,12000.0,12000.0,Pasar Sumber,Segitiga Biru
-2026-11-25,12000.0,12000.0,Pasar Sumber,Segitiga Biru
-2026-11-26,12000.0,12000.0,Pasar Sumber,Segitiga Biru
-2026-11-27,12000.0,12000.0,Pasar Sumber,Segitiga Biru
-2026-11-28,12000.0,12000.0,Pasar Sumber,Segitiga Biru
-2026-11-29,12000.0,12000.0,Pasar Sumber,Segitiga Biru
-2026-11-30,12000.0,12000.0,Pasar Sumber,Segitiga Biru
-2026-12-01,12000.0,12000.0,Pasar Sumber,Segitiga Biru
-2026-12-02,12000.0,12000.0,Pasar Sumber,Segitiga Biru
-2026-12-03,12000.0,12000.0,Pasar Sumber,Segitiga Biru
-2026-12-04,12000.0,12000.0,Pasar Sumber,Segitiga Biru
-2026-12-05,12000.0,12000.0,Pasar Sumber,Segitiga Biru
-2026-12-06,12000.0,12000.0,Pasar Sumber,Segitiga Biru
 2026-11-23,15500.0,15500.0,Pasar Sumber,Minyak Goreng Kemasan Sederhana
 2026-11-24,15500.0,15500.0,Pasar Sumber,Minyak Goreng Kemasan Sederhana
 2026-11-25,15500.0,15500.0,Pasar Sumber,Minyak Goreng Kemasan Sederhana
@@ -7125,6 +7111,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,15500.0,15500.0,Pasar Sumber,Minyak Goreng Kemasan Sederhana
 2026-12-05,15500.0,15500.0,Pasar Sumber,Minyak Goreng Kemasan Sederhana
 2026-12-06,15500.0,15500.0,Pasar Sumber,Minyak Goreng Kemasan Sederhana
+2026-11-23,12000.0,12000.0,Pasar Sumber,Segitiga Biru
+2026-11-24,12000.0,12000.0,Pasar Sumber,Segitiga Biru
+2026-11-25,12000.0,12000.0,Pasar Sumber,Segitiga Biru
+2026-11-26,12000.0,12000.0,Pasar Sumber,Segitiga Biru
+2026-11-27,12000.0,12000.0,Pasar Sumber,Segitiga Biru
+2026-11-28,12000.0,12000.0,Pasar Sumber,Segitiga Biru
+2026-11-29,12000.0,12000.0,Pasar Sumber,Segitiga Biru
+2026-11-30,12000.0,12000.0,Pasar Sumber,Segitiga Biru
+2026-12-01,12000.0,12000.0,Pasar Sumber,Segitiga Biru
+2026-12-02,12000.0,12000.0,Pasar Sumber,Segitiga Biru
+2026-12-03,12000.0,12000.0,Pasar Sumber,Segitiga Biru
+2026-12-04,12000.0,12000.0,Pasar Sumber,Segitiga Biru
+2026-12-05,12000.0,12000.0,Pasar Sumber,Segitiga Biru
+2026-12-06,12000.0,12000.0,Pasar Sumber,Segitiga Biru
 2026-11-23,12500.0,12500.0,Pasar Sumber,Minyak Goreng Filma
 2026-11-24,12500.0,12500.0,Pasar Sumber,Minyak Goreng Filma
 2026-11-25,12500.0,13500.0,Pasar Sumber,Minyak Goreng Filma
@@ -7349,20 +7349,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,35000.0,34000.0,Pasar Sumber,Tomat Buah
 2026-12-05,35000.0,34000.0,Pasar Sumber,Tomat Buah
 2026-12-06,35000.0,34000.0,Pasar Sumber,Tomat Buah
-2026-11-23,15000.0,14500.0,Pasar Sumber,Ubi Jalar
-2026-11-24,15000.0,14000.0,Pasar Sumber,Ubi Jalar
-2026-11-25,15000.0,14000.0,Pasar Sumber,Ubi Jalar
-2026-11-26,15000.0,14000.0,Pasar Sumber,Ubi Jalar
-2026-11-27,15000.0,14000.0,Pasar Sumber,Ubi Jalar
-2026-11-28,15000.0,14000.0,Pasar Sumber,Ubi Jalar
-2026-11-29,15000.0,14000.0,Pasar Sumber,Ubi Jalar
-2026-11-30,15000.0,14000.0,Pasar Sumber,Ubi Jalar
-2026-12-01,15000.0,13500.0,Pasar Sumber,Ubi Jalar
-2026-12-02,15000.0,13500.0,Pasar Sumber,Ubi Jalar
-2026-12-03,15000.0,13500.0,Pasar Sumber,Ubi Jalar
-2026-12-04,15000.0,13500.0,Pasar Sumber,Ubi Jalar
-2026-12-05,15000.0,13500.0,Pasar Sumber,Ubi Jalar
-2026-12-06,15000.0,13500.0,Pasar Sumber,Ubi Jalar
 2026-11-23,30000.0,29000.0,Pasar Sumber,Tomat Sayur
 2026-11-24,30000.0,29000.0,Pasar Sumber,Tomat Sayur
 2026-11-25,30000.0,29000.0,Pasar Sumber,Tomat Sayur
@@ -7377,6 +7363,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,30000.0,29000.0,Pasar Sumber,Tomat Sayur
 2026-12-05,30000.0,29000.0,Pasar Sumber,Tomat Sayur
 2026-12-06,30000.0,29000.0,Pasar Sumber,Tomat Sayur
+2026-11-23,15000.0,14500.0,Pasar Sumber,Ubi Jalar
+2026-11-24,15000.0,14000.0,Pasar Sumber,Ubi Jalar
+2026-11-25,15000.0,14000.0,Pasar Sumber,Ubi Jalar
+2026-11-26,15000.0,14000.0,Pasar Sumber,Ubi Jalar
+2026-11-27,15000.0,14000.0,Pasar Sumber,Ubi Jalar
+2026-11-28,15000.0,14000.0,Pasar Sumber,Ubi Jalar
+2026-11-29,15000.0,14000.0,Pasar Sumber,Ubi Jalar
+2026-11-30,15000.0,14000.0,Pasar Sumber,Ubi Jalar
+2026-12-01,15000.0,13500.0,Pasar Sumber,Ubi Jalar
+2026-12-02,15000.0,13500.0,Pasar Sumber,Ubi Jalar
+2026-12-03,15000.0,13500.0,Pasar Sumber,Ubi Jalar
+2026-12-04,15000.0,13500.0,Pasar Sumber,Ubi Jalar
+2026-12-05,15000.0,13500.0,Pasar Sumber,Ubi Jalar
+2026-12-06,15000.0,13500.0,Pasar Sumber,Ubi Jalar
 2026-11-23,60000.0,60000.0,Pasar Sumber,Udang
 2026-11-24,60000.0,60000.0,Pasar Sumber,Udang
 2026-11-25,60000.0,60000.0,Pasar Sumber,Udang
@@ -7391,20 +7391,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,60000.0,60000.0,Pasar Sumber,Udang
 2026-12-05,60000.0,59500.0,Pasar Sumber,Udang
 2026-12-06,60000.0,60000.0,Pasar Sumber,Udang
-2026-11-23,20000.0,19500.0,Pasar Sumber,Wortel
-2026-11-24,20000.0,19500.0,Pasar Sumber,Wortel
-2026-11-25,20000.0,19500.0,Pasar Sumber,Wortel
-2026-11-26,20000.0,19500.0,Pasar Sumber,Wortel
-2026-11-27,20000.0,19500.0,Pasar Sumber,Wortel
-2026-11-28,20000.0,19500.0,Pasar Sumber,Wortel
-2026-11-29,20000.0,19500.0,Pasar Sumber,Wortel
-2026-11-30,20000.0,19500.0,Pasar Sumber,Wortel
-2026-12-01,20000.0,19500.0,Pasar Sumber,Wortel
-2026-12-02,20000.0,19500.0,Pasar Sumber,Wortel
-2026-12-03,20000.0,19500.0,Pasar Sumber,Wortel
-2026-12-04,20000.0,19500.0,Pasar Sumber,Wortel
-2026-12-05,20000.0,19500.0,Pasar Sumber,Wortel
-2026-12-06,20000.0,19500.0,Pasar Sumber,Wortel
 2026-11-23,34857.142857142855,34500.0,Semua Pasar (Gabungan),Bawang Bombay
 2026-11-24,35142.857142857145,34500.0,Semua Pasar (Gabungan),Bawang Bombay
 2026-11-25,34857.142857142855,34500.0,Semua Pasar (Gabungan),Bawang Bombay
@@ -7419,6 +7405,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,35714.28571428572,34500.0,Semua Pasar (Gabungan),Bawang Bombay
 2026-12-05,35714.28571428572,34500.0,Semua Pasar (Gabungan),Bawang Bombay
 2026-12-06,35714.28571428572,34500.0,Semua Pasar (Gabungan),Bawang Bombay
+2026-11-23,20000.0,19500.0,Pasar Sumber,Wortel
+2026-11-24,20000.0,19500.0,Pasar Sumber,Wortel
+2026-11-25,20000.0,19500.0,Pasar Sumber,Wortel
+2026-11-26,20000.0,19500.0,Pasar Sumber,Wortel
+2026-11-27,20000.0,19500.0,Pasar Sumber,Wortel
+2026-11-28,20000.0,19500.0,Pasar Sumber,Wortel
+2026-11-29,20000.0,19500.0,Pasar Sumber,Wortel
+2026-11-30,20000.0,19500.0,Pasar Sumber,Wortel
+2026-12-01,20000.0,19500.0,Pasar Sumber,Wortel
+2026-12-02,20000.0,19500.0,Pasar Sumber,Wortel
+2026-12-03,20000.0,19500.0,Pasar Sumber,Wortel
+2026-12-04,20000.0,19500.0,Pasar Sumber,Wortel
+2026-12-05,20000.0,19500.0,Pasar Sumber,Wortel
+2026-12-06,20000.0,19500.0,Pasar Sumber,Wortel
 2026-11-23,32142.85714285714,32000.0,Semua Pasar (Gabungan),Bawang Merah
 2026-11-24,32000.0,32000.0,Semua Pasar (Gabungan),Bawang Merah
 2026-11-25,32142.85714285714,32000.0,Semua Pasar (Gabungan),Bawang Merah
@@ -7586,7 +7586,7 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-03,35428.57142857143,37500.0,Semua Pasar (Gabungan),Cabe Merah Biasa
 2026-12-04,35857.142857142855,37500.0,Semua Pasar (Gabungan),Cabe Merah Biasa
 2026-12-05,35857.142857142855,37500.0,Semua Pasar (Gabungan),Cabe Merah Biasa
-2026-12-06,35857.142857142855,37000.0,Semua Pasar (Gabungan),Cabe Merah Biasa
+2026-12-06,35857.142857142855,37500.0,Semua Pasar (Gabungan),Cabe Merah Biasa
 2026-11-23,64714.28571428572,61500.0,Semua Pasar (Gabungan),Cabe Merah Keriting
 2026-11-24,65428.57142857143,61500.0,Semua Pasar (Gabungan),Cabe Merah Keriting
 2026-11-25,66142.85714285714,61500.0,Semua Pasar (Gabungan),Cabe Merah Keriting
@@ -7797,20 +7797,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,16571.428571428572,16500.0,Semua Pasar (Gabungan),Gula Impor
 2026-12-05,16571.428571428572,16500.0,Semua Pasar (Gabungan),Gula Impor
 2026-12-06,16571.428571428572,16500.0,Semua Pasar (Gabungan),Gula Impor
-2026-11-23,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
-2026-11-24,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
-2026-11-25,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
-2026-11-26,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
-2026-11-27,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
-2026-11-28,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
-2026-11-29,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
-2026-11-30,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
-2026-12-01,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
-2026-12-02,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
-2026-12-03,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
-2026-12-04,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
-2026-12-05,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
-2026-12-06,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
 2026-11-23,19571.428571428572,19000.0,Semua Pasar (Gabungan),Gula Merah
 2026-11-24,19500.0,19000.0,Semua Pasar (Gabungan),Gula Merah
 2026-11-25,19428.571428571428,19000.0,Semua Pasar (Gabungan),Gula Merah
@@ -7825,6 +7811,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,19571.428571428572,19000.0,Semua Pasar (Gabungan),Gula Merah
 2026-12-05,19571.428571428572,19000.0,Semua Pasar (Gabungan),Gula Merah
 2026-12-06,19571.428571428572,19000.0,Semua Pasar (Gabungan),Gula Merah
+2026-11-23,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
+2026-11-24,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
+2026-11-25,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
+2026-11-26,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
+2026-11-27,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
+2026-11-28,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
+2026-11-29,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
+2026-11-30,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
+2026-12-01,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
+2026-12-02,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
+2026-12-03,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
+2026-12-04,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
+2026-12-05,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
+2026-12-06,17285.714285714286,17500.0,Semua Pasar (Gabungan),Ikan Asin Kembung
 2026-11-23,18857.14285714286,18500.0,Semua Pasar (Gabungan),Gula Pasir lokal
 2026-11-24,18857.14285714286,18500.0,Semua Pasar (Gabungan),Gula Pasir lokal
 2026-11-25,18928.571428571428,18500.0,Semua Pasar (Gabungan),Gula Pasir lokal
@@ -7923,20 +7923,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,44285.71428571428,45500.0,Semua Pasar (Gabungan),Ikan Kembung
 2026-12-05,44285.71428571428,45500.0,Semua Pasar (Gabungan),Ikan Kembung
 2026-12-06,44285.71428571428,45000.0,Semua Pasar (Gabungan),Ikan Kembung
-2026-11-23,13571.42857142857,13500.0,Semua Pasar (Gabungan),Indomie Kari Ayam
-2026-11-24,13571.42857142857,13500.0,Semua Pasar (Gabungan),Indomie Kari Ayam
-2026-11-25,13571.42857142857,13500.0,Semua Pasar (Gabungan),Indomie Kari Ayam
-2026-11-26,13571.42857142857,13500.0,Semua Pasar (Gabungan),Indomie Kari Ayam
-2026-11-27,13571.42857142857,13500.0,Semua Pasar (Gabungan),Indomie Kari Ayam
-2026-11-28,13571.42857142857,13500.0,Semua Pasar (Gabungan),Indomie Kari Ayam
-2026-11-29,13571.42857142857,13500.0,Semua Pasar (Gabungan),Indomie Kari Ayam
-2026-11-30,13571.42857142857,11500.0,Semua Pasar (Gabungan),Indomie Kari Ayam
-2026-12-01,13571.42857142857,11500.0,Semua Pasar (Gabungan),Indomie Kari Ayam
-2026-12-02,13571.42857142857,12000.0,Semua Pasar (Gabungan),Indomie Kari Ayam
-2026-12-03,13571.42857142857,12000.0,Semua Pasar (Gabungan),Indomie Kari Ayam
-2026-12-04,13571.42857142857,12000.0,Semua Pasar (Gabungan),Indomie Kari Ayam
-2026-12-05,13571.42857142857,12000.0,Semua Pasar (Gabungan),Indomie Kari Ayam
-2026-12-06,13571.42857142857,12500.0,Semua Pasar (Gabungan),Indomie Kari Ayam
 2026-11-23,32800.0,32500.0,Semua Pasar (Gabungan),Ikan Mas
 2026-11-24,32800.0,32500.0,Semua Pasar (Gabungan),Ikan Mas
 2026-11-25,32800.0,32500.0,Semua Pasar (Gabungan),Ikan Mas
@@ -7951,6 +7937,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,32800.0,32500.0,Semua Pasar (Gabungan),Ikan Mas
 2026-12-05,32800.0,32500.0,Semua Pasar (Gabungan),Ikan Mas
 2026-12-06,32800.0,32500.0,Semua Pasar (Gabungan),Ikan Mas
+2026-11-23,13571.42857142857,13500.0,Semua Pasar (Gabungan),Indomie Kari Ayam
+2026-11-24,13571.42857142857,13500.0,Semua Pasar (Gabungan),Indomie Kari Ayam
+2026-11-25,13571.42857142857,13500.0,Semua Pasar (Gabungan),Indomie Kari Ayam
+2026-11-26,13571.42857142857,13500.0,Semua Pasar (Gabungan),Indomie Kari Ayam
+2026-11-27,13571.42857142857,13500.0,Semua Pasar (Gabungan),Indomie Kari Ayam
+2026-11-28,13571.42857142857,13500.0,Semua Pasar (Gabungan),Indomie Kari Ayam
+2026-11-29,13571.42857142857,13500.0,Semua Pasar (Gabungan),Indomie Kari Ayam
+2026-11-30,13571.42857142857,11500.0,Semua Pasar (Gabungan),Indomie Kari Ayam
+2026-12-01,13571.42857142857,11500.0,Semua Pasar (Gabungan),Indomie Kari Ayam
+2026-12-02,13571.42857142857,12000.0,Semua Pasar (Gabungan),Indomie Kari Ayam
+2026-12-03,13571.42857142857,12000.0,Semua Pasar (Gabungan),Indomie Kari Ayam
+2026-12-04,13571.42857142857,12000.0,Semua Pasar (Gabungan),Indomie Kari Ayam
+2026-12-05,13571.42857142857,12000.0,Semua Pasar (Gabungan),Indomie Kari Ayam
+2026-12-06,13571.42857142857,12500.0,Semua Pasar (Gabungan),Indomie Kari Ayam
 2026-11-23,31666.666666666668,31500.0,Semua Pasar (Gabungan),Ikan Tongkol
 2026-11-24,31666.666666666668,31500.0,Semua Pasar (Gabungan),Ikan Tongkol
 2026-11-25,31666.666666666668,31500.0,Semua Pasar (Gabungan),Ikan Tongkol
@@ -7993,20 +7993,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,9500.0,9500.0,Semua Pasar (Gabungan),Jagung Manis
 2026-12-05,9500.0,9500.0,Semua Pasar (Gabungan),Jagung Manis
 2026-12-06,9500.0,9500.0,Semua Pasar (Gabungan),Jagung Manis
-2026-11-23,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
-2026-11-24,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
-2026-11-25,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
-2026-11-26,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
-2026-11-27,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
-2026-11-28,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
-2026-11-29,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
-2026-11-30,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
-2026-12-01,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
-2026-12-02,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
-2026-12-03,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
-2026-12-04,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
-2026-12-05,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
-2026-12-06,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
 2026-11-23,170000.0,170000.0,Semua Pasar (Gabungan),Kangkung
 2026-11-24,170000.0,170000.0,Semua Pasar (Gabungan),Kangkung
 2026-11-25,170000.0,170000.0,Semua Pasar (Gabungan),Kangkung
@@ -8021,6 +8007,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,170000.0,170000.0,Semua Pasar (Gabungan),Kangkung
 2026-12-05,170000.0,170000.0,Semua Pasar (Gabungan),Kangkung
 2026-12-06,170000.0,170000.0,Semua Pasar (Gabungan),Kangkung
+2026-11-23,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
+2026-11-24,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
+2026-11-25,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
+2026-11-26,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
+2026-11-27,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
+2026-11-28,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
+2026-11-29,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
+2026-11-30,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
+2026-12-01,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
+2026-12-02,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
+2026-12-03,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
+2026-12-04,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
+2026-12-05,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
+2026-12-06,10357.142857142857,10000.0,Semua Pasar (Gabungan),Jagung Pipilan
 2026-11-23,24857.14285714286,24500.0,Semua Pasar (Gabungan),Kacang Hijau
 2026-11-24,24857.14285714286,24500.0,Semua Pasar (Gabungan),Kacang Hijau
 2026-11-25,24857.14285714286,24500.0,Semua Pasar (Gabungan),Kacang Hijau
@@ -8175,20 +8175,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,10857.142857142857,9000.0,Semua Pasar (Gabungan),Kol
 2026-12-05,10857.142857142857,9000.0,Semua Pasar (Gabungan),Kol
 2026-12-06,10857.142857142857,9000.0,Semua Pasar (Gabungan),Kol
-2026-11-23,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
-2026-11-24,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
-2026-11-25,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
-2026-11-26,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
-2026-11-27,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
-2026-11-28,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
-2026-11-29,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
-2026-11-30,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
-2026-12-01,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
-2026-12-02,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
-2026-12-03,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
-2026-12-04,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
-2026-12-05,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
-2026-12-06,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
 2026-11-23,9857.142857142857,10000.0,Semua Pasar (Gabungan),Margarine Blue Band
 2026-11-24,9857.142857142857,10000.0,Semua Pasar (Gabungan),Margarine Blue Band
 2026-11-25,9857.142857142857,10000.0,Semua Pasar (Gabungan),Margarine Blue Band
@@ -8217,6 +8203,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,9833.333333333334,9500.0,Semua Pasar (Gabungan),Margarine Simas
 2026-12-05,9833.333333333334,9500.0,Semua Pasar (Gabungan),Margarine Simas
 2026-12-06,9833.333333333334,9500.0,Semua Pasar (Gabungan),Margarine Simas
+2026-11-23,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
+2026-11-24,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
+2026-11-25,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
+2026-11-26,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
+2026-11-27,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
+2026-11-28,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
+2026-11-29,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
+2026-11-30,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
+2026-12-01,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
+2026-12-02,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
+2026-12-03,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
+2026-12-04,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
+2026-12-05,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
+2026-12-06,28571.428571428572,30500.0,Semua Pasar (Gabungan),Mie Instan Sedaap Soto
 2026-11-23,18285.714285714286,18000.0,Semua Pasar (Gabungan),Minyak Goreng Bimoli
 2026-11-24,18285.714285714286,18000.0,Semua Pasar (Gabungan),Minyak Goreng Bimoli
 2026-11-25,18285.714285714286,18000.0,Semua Pasar (Gabungan),Minyak Goreng Bimoli
@@ -8300,21 +8300,7 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-03,11142.857142857143,10000.0,Semua Pasar (Gabungan),Sawi Hijau
 2026-12-04,11142.857142857143,10000.0,Semua Pasar (Gabungan),Sawi Hijau
 2026-12-05,11142.857142857143,10000.0,Semua Pasar (Gabungan),Sawi Hijau
-2026-12-06,11142.857142857143,9500.0,Semua Pasar (Gabungan),Sawi Hijau
-2026-11-23,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
-2026-11-24,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
-2026-11-25,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
-2026-11-26,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
-2026-11-27,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
-2026-11-28,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
-2026-11-29,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
-2026-11-30,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
-2026-12-01,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
-2026-12-02,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
-2026-12-03,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
-2026-12-04,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
-2026-12-05,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
-2026-12-06,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
+2026-12-06,11142.857142857143,10000.0,Semua Pasar (Gabungan),Sawi Hijau
 2026-11-23,12857.142857142857,12500.0,Semua Pasar (Gabungan),Sawi Petsay
 2026-11-24,12857.142857142857,12500.0,Semua Pasar (Gabungan),Sawi Petsay
 2026-11-25,12857.142857142857,12500.0,Semua Pasar (Gabungan),Sawi Petsay
@@ -8329,6 +8315,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,12285.714285714286,12500.0,Semua Pasar (Gabungan),Sawi Petsay
 2026-12-05,12285.714285714286,12500.0,Semua Pasar (Gabungan),Sawi Petsay
 2026-12-06,12285.714285714286,12500.0,Semua Pasar (Gabungan),Sawi Petsay
+2026-11-23,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
+2026-11-24,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
+2026-11-25,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
+2026-11-26,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
+2026-11-27,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
+2026-11-28,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
+2026-11-29,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
+2026-11-30,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
+2026-12-01,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
+2026-12-02,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
+2026-12-03,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
+2026-12-04,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
+2026-12-05,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
+2026-12-06,11857.142857142857,12000.0,Semua Pasar (Gabungan),Segitiga Biru
 2026-11-23,6250.0,6000.0,Semua Pasar (Gabungan),Singkong
 2026-11-24,6250.0,6000.0,Semua Pasar (Gabungan),Singkong
 2026-11-25,6250.0,6000.0,Semua Pasar (Gabungan),Singkong
@@ -8385,20 +8385,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,11357.142857142857,11500.0,Semua Pasar (Gabungan),Susu Kental Manis Bendera Cokelat
 2026-12-05,11357.142857142857,11500.0,Semua Pasar (Gabungan),Susu Kental Manis Bendera Cokelat
 2026-12-06,11357.142857142857,11500.0,Semua Pasar (Gabungan),Susu Kental Manis Bendera Cokelat
-2026-11-23,24571.428571428572,24500.0,Semua Pasar (Gabungan),Telur Ayam Broiler
-2026-11-24,24571.428571428572,24500.0,Semua Pasar (Gabungan),Telur Ayam Broiler
-2026-11-25,24571.428571428572,24500.0,Semua Pasar (Gabungan),Telur Ayam Broiler
-2026-11-26,24214.285714285714,25000.0,Semua Pasar (Gabungan),Telur Ayam Broiler
-2026-11-27,24285.714285714286,25000.0,Semua Pasar (Gabungan),Telur Ayam Broiler
-2026-11-28,24357.14285714286,25000.0,Semua Pasar (Gabungan),Telur Ayam Broiler
-2026-11-29,24428.571428571428,25000.0,Semua Pasar (Gabungan),Telur Ayam Broiler
-2026-11-30,25000.0,25000.0,Semua Pasar (Gabungan),Telur Ayam Broiler
-2026-12-01,25214.285714285714,25500.0,Semua Pasar (Gabungan),Telur Ayam Broiler
-2026-12-02,25285.714285714286,25500.0,Semua Pasar (Gabungan),Telur Ayam Broiler
-2026-12-03,26000.0,25500.0,Semua Pasar (Gabungan),Telur Ayam Broiler
-2026-12-04,26285.714285714286,25500.0,Semua Pasar (Gabungan),Telur Ayam Broiler
-2026-12-05,26285.714285714286,25500.0,Semua Pasar (Gabungan),Telur Ayam Broiler
-2026-12-06,26285.714285714286,25500.0,Semua Pasar (Gabungan),Telur Ayam Broiler
 2026-11-23,11500.0,11500.0,Semua Pasar (Gabungan),Susu Kental Manis Bendera Putih
 2026-11-24,11500.0,11500.0,Semua Pasar (Gabungan),Susu Kental Manis Bendera Putih
 2026-11-25,11500.0,11500.0,Semua Pasar (Gabungan),Susu Kental Manis Bendera Putih
@@ -8413,20 +8399,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,11500.0,11500.0,Semua Pasar (Gabungan),Susu Kental Manis Bendera Putih
 2026-12-05,11500.0,11500.0,Semua Pasar (Gabungan),Susu Kental Manis Bendera Putih
 2026-12-06,11500.0,11500.0,Semua Pasar (Gabungan),Susu Kental Manis Bendera Putih
-2026-11-23,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
-2026-11-24,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
-2026-11-25,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
-2026-11-26,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
-2026-11-27,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
-2026-11-28,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
-2026-11-29,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
-2026-11-30,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
-2026-12-01,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
-2026-12-02,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
-2026-12-03,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
-2026-12-04,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
-2026-12-05,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
-2026-12-06,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
+2026-11-23,24571.428571428572,24500.0,Semua Pasar (Gabungan),Telur Ayam Broiler
+2026-11-24,24571.428571428572,24500.0,Semua Pasar (Gabungan),Telur Ayam Broiler
+2026-11-25,24571.428571428572,24500.0,Semua Pasar (Gabungan),Telur Ayam Broiler
+2026-11-26,24214.285714285714,25000.0,Semua Pasar (Gabungan),Telur Ayam Broiler
+2026-11-27,24285.714285714286,25000.0,Semua Pasar (Gabungan),Telur Ayam Broiler
+2026-11-28,24357.14285714286,25000.0,Semua Pasar (Gabungan),Telur Ayam Broiler
+2026-11-29,24428.571428571428,25000.0,Semua Pasar (Gabungan),Telur Ayam Broiler
+2026-11-30,25000.0,25000.0,Semua Pasar (Gabungan),Telur Ayam Broiler
+2026-12-01,25214.285714285714,25500.0,Semua Pasar (Gabungan),Telur Ayam Broiler
+2026-12-02,25285.714285714286,25500.0,Semua Pasar (Gabungan),Telur Ayam Broiler
+2026-12-03,26000.0,25500.0,Semua Pasar (Gabungan),Telur Ayam Broiler
+2026-12-04,26285.714285714286,25500.0,Semua Pasar (Gabungan),Telur Ayam Broiler
+2026-12-05,26285.714285714286,25500.0,Semua Pasar (Gabungan),Telur Ayam Broiler
+2026-12-06,26285.714285714286,25500.0,Semua Pasar (Gabungan),Telur Ayam Broiler
 2026-11-23,11300.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk
 2026-11-24,11300.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk
 2026-11-25,11300.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk
@@ -8455,6 +8441,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,28000.0,28000.0,Semua Pasar (Gabungan),Telur Ayam Kampung
 2026-12-05,28000.0,28000.0,Semua Pasar (Gabungan),Telur Ayam Kampung
 2026-12-06,28000.0,28000.0,Semua Pasar (Gabungan),Telur Ayam Kampung
+2026-11-23,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
+2026-11-24,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
+2026-11-25,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
+2026-11-26,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
+2026-11-27,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
+2026-11-28,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
+2026-11-29,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
+2026-11-30,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
+2026-12-01,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
+2026-12-02,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
+2026-12-03,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
+2026-12-04,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
+2026-12-05,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
+2026-12-06,11200.0,11000.0,Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat
 2026-11-23,33333.333333333336,33000.0,Semua Pasar (Gabungan),Telur Bebek Asin
 2026-11-24,33333.333333333336,33000.0,Semua Pasar (Gabungan),Telur Bebek Asin
 2026-11-25,33333.333333333336,33000.0,Semua Pasar (Gabungan),Telur Bebek Asin
@@ -8511,20 +8511,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,90000.0,90000.0,Semua Pasar (Gabungan),Tepung Terigu Segitiga Biru
 2026-12-05,90000.0,90000.0,Semua Pasar (Gabungan),Tepung Terigu Segitiga Biru
 2026-12-06,90000.0,90000.0,Semua Pasar (Gabungan),Tepung Terigu Segitiga Biru
-2026-11-23,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
-2026-11-24,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
-2026-11-25,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
-2026-11-26,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
-2026-11-27,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
-2026-11-28,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
-2026-11-29,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
-2026-11-30,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
-2026-12-01,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
-2026-12-02,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
-2026-12-03,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
-2026-12-04,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
-2026-12-05,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
-2026-12-06,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
 2026-11-23,10785.714285714286,11000.0,Semua Pasar (Gabungan),Tepung Terigu Kunci Biru
 2026-11-24,10785.714285714286,11000.0,Semua Pasar (Gabungan),Tepung Terigu Kunci Biru
 2026-11-25,10785.714285714286,11000.0,Semua Pasar (Gabungan),Tepung Terigu Kunci Biru
@@ -8539,6 +8525,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,10785.714285714286,11000.0,Semua Pasar (Gabungan),Tepung Terigu Kunci Biru
 2026-12-05,10785.714285714286,11000.0,Semua Pasar (Gabungan),Tepung Terigu Kunci Biru
 2026-12-06,10785.714285714286,11000.0,Semua Pasar (Gabungan),Tepung Terigu Kunci Biru
+2026-11-23,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
+2026-11-24,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
+2026-11-25,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
+2026-11-26,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
+2026-11-27,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
+2026-11-28,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
+2026-11-29,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
+2026-11-30,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
+2026-12-01,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
+2026-12-02,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
+2026-12-03,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
+2026-12-04,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
+2026-12-05,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
+2026-12-06,12000.0,12000.0,Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru
 2026-11-23,63571.42857142857,63500.0,Semua Pasar (Gabungan),Teri Medan Basah
 2026-11-24,63571.42857142857,63500.0,Semua Pasar (Gabungan),Teri Medan Basah
 2026-11-25,63571.42857142857,63500.0,Semua Pasar (Gabungan),Teri Medan Basah
@@ -8595,20 +8595,6 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,15571.42857142857,15000.0,Semua Pasar (Gabungan),Tomat Sayur
 2026-12-05,15571.42857142857,15000.0,Semua Pasar (Gabungan),Tomat Sayur
 2026-12-06,15571.42857142857,15000.0,Semua Pasar (Gabungan),Tomat Sayur
-2026-11-23,67857.14285714286,66500.0,Semua Pasar (Gabungan),Udang
-2026-11-24,67857.14285714286,66500.0,Semua Pasar (Gabungan),Udang
-2026-11-25,67857.14285714286,66500.0,Semua Pasar (Gabungan),Udang
-2026-11-26,67857.14285714286,66000.0,Semua Pasar (Gabungan),Udang
-2026-11-27,67857.14285714286,66000.0,Semua Pasar (Gabungan),Udang
-2026-11-28,67857.14285714286,66000.0,Semua Pasar (Gabungan),Udang
-2026-11-29,67857.14285714286,65500.0,Semua Pasar (Gabungan),Udang
-2026-11-30,67857.14285714286,66000.0,Semua Pasar (Gabungan),Udang
-2026-12-01,67857.14285714286,66000.0,Semua Pasar (Gabungan),Udang
-2026-12-02,67857.14285714286,65500.0,Semua Pasar (Gabungan),Udang
-2026-12-03,67857.14285714286,65500.0,Semua Pasar (Gabungan),Udang
-2026-12-04,67857.14285714286,65500.0,Semua Pasar (Gabungan),Udang
-2026-12-05,67857.14285714286,65500.0,Semua Pasar (Gabungan),Udang
-2026-12-06,67857.14285714286,66000.0,Semua Pasar (Gabungan),Udang
 2026-11-23,9571.42857142857,9500.0,Semua Pasar (Gabungan),Ubi Jalar
 2026-11-24,9571.42857142857,9500.0,Semua Pasar (Gabungan),Ubi Jalar
 2026-11-25,9571.42857142857,9500.0,Semua Pasar (Gabungan),Ubi Jalar
@@ -8623,6 +8609,20 @@ Tanggal,Harga_Bersih,yhat,Pasar,Komoditas
 2026-12-04,9428.57142857143,8000.0,Semua Pasar (Gabungan),Ubi Jalar
 2026-12-05,9500.0,8000.0,Semua Pasar (Gabungan),Ubi Jalar
 2026-12-06,9500.0,8000.0,Semua Pasar (Gabungan),Ubi Jalar
+2026-11-23,67857.14285714286,66500.0,Semua Pasar (Gabungan),Udang
+2026-11-24,67857.14285714286,66500.0,Semua Pasar (Gabungan),Udang
+2026-11-25,67857.14285714286,66500.0,Semua Pasar (Gabungan),Udang
+2026-11-26,67857.14285714286,66000.0,Semua Pasar (Gabungan),Udang
+2026-11-27,67857.14285714286,66000.0,Semua Pasar (Gabungan),Udang
+2026-11-28,67857.14285714286,66000.0,Semua Pasar (Gabungan),Udang
+2026-11-29,67857.14285714286,65500.0,Semua Pasar (Gabungan),Udang
+2026-11-30,67857.14285714286,66000.0,Semua Pasar (Gabungan),Udang
+2026-12-01,67857.14285714286,66000.0,Semua Pasar (Gabungan),Udang
+2026-12-02,67857.14285714286,65500.0,Semua Pasar (Gabungan),Udang
+2026-12-03,67857.14285714286,65500.0,Semua Pasar (Gabungan),Udang
+2026-12-04,67857.14285714286,65500.0,Semua Pasar (Gabungan),Udang
+2026-12-05,67857.14285714286,65500.0,Semua Pasar (Gabungan),Udang
+2026-12-06,67857.14285714286,66000.0,Semua Pasar (Gabungan),Udang
 2026-11-23,16642.85714285714,16500.0,Semua Pasar (Gabungan),Wortel
 2026-11-24,16714.285714285714,16500.0,Semua Pasar (Gabungan),Wortel
 2026-11-25,16714.285714285714,16500.0,Semua Pasar (Gabungan),Wortel
