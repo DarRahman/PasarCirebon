@@ -29,15 +29,19 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Run ETL and XGBoost forecast
+      - name: Run ETL and XGBoost Direct Differencing forecast
         run: |
-          python update_harian.py
+          python -u update_harian.py
 
       - name: Commit and push updated data
         run: |
           git config --global user.name "DarRahman"
           git config --global user.email "badarrahman1905@gmail.com"
-          git add master_historis_pangan_cirebon.csv forecast_14_hari.csv validation_metrics.csv validation_detail.csv || true
+          if [ "${{ github.event.schedule }}" = "23 13 * * *" ] && git diff --quiet master_historis_pangan_cirebon.csv; then
+            echo "Backup schedule: no new market rows in master CSV, skipping duplicate commit."
+            exit 0
+          fi
+          git add master_historis_pangan_cirebon.csv forecast_14_hari.csv validation_metrics.csv validation_detail.csv data/weather_history.csv data/sentiment_daily_log.csv data/quarantine_rows.csv data/walkforward_backtest.csv || true
           if git diff --staged --quiet; then
             echo "No data changes to commit."
           else

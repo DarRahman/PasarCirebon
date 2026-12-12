@@ -2,93 +2,112 @@
 
 # Pemantauan & Peramalan Harga Pangan Kabupaten Cirebon
 
-Proyek ini menyajikan sistem pemantauan, audit kualitas, dan peramalan harga bahan pangan pokok di Kabupaten Cirebon berbasis Data Science. Dirancang sebagai dashboard siap saji untuk membantu masyarakat umum memahami dinamika harga pasar dan membantu dinas terkait dalam mendeteksi anomali pelaporan harga lapangan.
+Proyek ini menyajikan sistem pemantauan, audit kualitas data, dan peramalan harga bahan pangan pokok di Kabupaten Cirebon berbasis Data Science. Dirancang sebagai dashboard siap pakai untuk membantu masyarakat memahami dinamika harga pasar sekaligus membantu instansi terkait mendeteksi anomali pelaporan harga di lapangan.
 
 ---
 
 ## Teknologi & Pustaka (Tech Stack)
 
-Sistem dibangun menggunakan ekosistem Python modern dengan pustaka-pustaka standar industri berikut:
-* **Analisis & Manipulasi Data**: `pandas` (ETL, pivoting, data wrangling) dan `numpy` (operasi numerik & kalkulasi vektor).
-* **Pemodelan Machine Learning**: `xgboost` (XGBoost Regressor untuk regresi multivariat runtun waktu cepat & presisi) dan `scikit-learn` (Linear Regression untuk trend detrending).
-* **Visualisasi & Dashboard**: `streamlit` (kerangka antarmuka aplikasi web) dan `plotly` (grafik interaktif runtun waktu & audit trail).
-* **Scraping & Request API**: `requests` (penarik data cuaca Open-Meteo & API berita) dan `importlib` (manajemen reloading modul harian).
+* **Analisis & Tata Kelola Data**: `pandas`, `numpy`, dan `config/commodities.json` (aturan batas harga per satuan, kanonisasi nama komoditas, jendela karantina, dan Audit Trail).
+* **Pemodelan Machine Learning**: `xgboost` (*Horizon-Conditioned Direct Differencing* dengan L1 loss) dan `scikit-learn`.
+* **Visualisasi & Dashboard**: `streamlit` dan `plotly` (grafik runtun waktu interaktif, audit trail anomali, disparitas pasar, serta evaluasi *walk-forward* pre-computed).
+* **Scraping & API Eksternal**: `requests`, `beautifulsoup4`, dan `lxml` (portal Kemendag Kepokmas Cirebon, Open-Meteo Archive + Forecast API, serta Google News RSS).
+* **Keamanan NLQ**: Sandbox read-only berbasis AST (`nlq_sandbox.py`) untuk mengeksekusi query Text-to-Pandas secara aman.
 
 ---
 
 ## Komponen & Arsitektur Sistem
 
-Sistem ini memisahkan proses pengolahan data (ETL/Modeling) dengan antarmuka pengguna untuk menjaga efisiensi dan stabilitas:
+Sistem memisahkan pipeline pengolahan data/pemodelan dari antarmuka Streamlit agar dashboard menyajikan hasil peramalan secara instan tanpa membebani browser dengan pelatihan ulang model:
 
-1. **Pipeline ETL & Automated Scraping (`update_harian.py`)**
-   * Berjalan secara terjadwal otomatis (Cron Job / GitHub Actions) setiap hari pada pukul **13:00 WIB**.
-   * Mengunduh data harian dari portal resmi Kemendag Kepokmas Kabupaten Cirebon secara terprogram.
-   * Melakukan pembersihan data otomatis, scraping berita & cuaca terbaru, retraining model, dan memperbarui database.
+1. **Pipeline ETL, Scraping & Peramalan Otomatis (`update_harian.py`)**
+   * Berjalan otomatis via GitHub Actions (`.github/workflows/daily_update.yml`) setiap hari pukul **13:17 WIB (06:17 UTC)** dengan jadwal cadangan pukul **20:23 WIB (13:23 UTC)** yang melewati commit duplikat jika tidak ada baris harga baru.
+   * Menarik data harian dari portal resmi Kemendag Kepokmas Kabupaten Cirebon (dengan retry/backoff dan penarikan lintas bulan pada tanggal 1-5 setiap bulan).
+   * Mendelegasikan pembersihan data ke `etl_rules.py`, fitur kalender ke `calendar_features.py`, serta pemodelan dan evaluasi ke `forecasting.py`.
 
 2. **Dashboard Interaktif (`app.py`)**
-   * Aplikasi visual berbasis Streamlit untuk menyajikan data secara instan tanpa membebani performa browser dengan training ulang model di sisi pengguna.
-   * Modul visual: Tren Harga Aktual, Deteksi Anomali (Audit Trail), Disparitas Pasar, Kualitas Data, dan Tanya Jawab AI (Natural Language Query / Text-to-Pandas).
+   * Mendeteksi otomatis apakah `master_historis_pangan_cirebon_clean.csv` lokal sudah basi dibanding `master_historis_pangan_cirebon.csv` berdasarkan `mtime`.
+   * Menyajikan hasil peramalan 14 hari *pre-computed*, metrik validasi jujur terhadap *Naive Persistence Baseline*, serta hasil *walk-forward backtest* 2026.
+   * Halaman utama: Tren Harga Aktual, Deteksi Anomali (Audit Trail), Peramalan Harga 14 Hari, Disparitas & Korelasi Pasar, Kualitas Data, dan Tanya Jawab AI (NLQ Text-to-Pandas).
 
 ---
 
 ## Metodologi Pembersihan Data & Deteksi Anomali
 
-Data mentah laporan petugas pasar sering kali memiliki anomali akibat kesalahan input (typo penulisan nominal). Pipa data otomatis menyaring anomali tersebut melalui:
-* **Skala Koreksi Otomatis**: Memperbaiki harga typo yang kekurangan angka nol secara otomatis (misal: Rp 3.500 diinput Rp 350 akan dikoreksi ke batas wajar).
-* **Deteksi Outlier Runtun Waktu**: Menggunakan metode statistik **Interquartile Range (IQR)** pada selisih perubahan harga harian untuk mendeteksi lonjakan tidak realistis yang disebabkan oleh kesalahan input.
-* **Imputasi Gaps**: Nilai anomali dihapus dan diganti menggunakan interpolasi linier, sedangkan tanggal kosong diisi secara Forward Fill (`ffill`) untuk menjaga kontinuitas visualisasi runtun waktu.
+Data mentah survei pasar sering mengandung salah ketik nominal, pencampuran satuan, atau komoditas non-pangan. Pipeline (`etl_rules.py` + `config/commodities.json`) membersihkan data melalui:
+
+* **Karantina Non-Pangan & Anomali Batch**: Memisahkan barang non-pangan (`Gas Elpiji`, `Besi Beton 10 mm`, `Kayu Meranti`) dan anomali batch Juni 2026 ke `data/quarantine_rows.csv`, sekaligus menyatukan nama komoditas duplikat secara kanonik.
+* **Koreksi Skala & Batas Domain per Satuan**: Mengalikan nilai `< Rp 200` dengan `1.000` (kasus kurang tiga angka nol) dan memeriksa setiap komoditas terhadap batas realistis `[floor, ceiling]` sesuai satuannya (`per_kg`, `per_butir`, `per_liter`, `per_bungkus`, `per_kaleng`, `per_kotak`).
+* **Deteksi Outlier `last_valid_price`**: Mengevaluasi lonjakan IQR dan persentase terhadap harga valid terakhir dengan skala toleransi jeda hari dan **penjaga konsensus lintas-pasar** (jika minimal 3 pasar melonjak searah pada tanggal yang sama, dianggap pergerakan pasar riil dan tidak dihapus).
+* **Audit Trail Utuh**: Menyimpan `Harga_Original` *sebelum* filter `[floor, ceiling]` beserta kolom `Anomaly_Reason`, `Is_Reported`, `Is_Active`, dan `Unit`.
+* **Resampling Rentang Aktif**: Melakukan resampling setiap pasangan `(Pasar, Komoditas)` hanya pada rentang aktifnya (tanpa *backfill* global 9 tahun pada komoditas baru, dan pasangan tidak aktif >90 hari berhenti di laporan terakhirnya).
 
 ---
 
-## Model Peramalan: XGBoost 14 Hari (Multi-Faktor)
+## Model Peramalan: XGBoost Direct Differencing 14 Hari
 
-Harga pangan harian pasar tradisional sangat fluktuatif dalam jangka pendek. Sistem membatasi horizon peramalan secara realistis hingga **14 hari ke depan** menggunakan model **XGBoost Regressor** dengan mengintegrasikan faktor penentu harga:
+Model pohon keputusan pada level harga mentah sulit mengekstrapolasi rezim inflasi baru. Sistem ini memprediksi **perubahan harga relatif** `(y_{t+h} - y_t) / y_t` untuk horizon **14 hari ke depan** menggunakan *Horizon-Conditioned XGBoost* terregularisasi (`objective="reg:absoluteerror"`) yang dilatih khusus pada hari laporan pasar riil (`Is_Reported == True`):
 
-* **Siklus Cuaca & Hama (Open-Meteo API)**: Parameter `Curah_Hujan` dan `Suhu_Rata` harian untuk mengukur risiko gagal panen.
-* **Sentimen Publik (Google News RSS)**: Pengukur sentimen berita pangan lokal (isu kelangkaan pasokan atau ketersediaan stok).
-* **Kebijakan & Demand (Makan Bergizi Gratis)**: Status aktif/libur sekolah di Kabupaten Cirebon yang memengaruhi permintaan bahan pangan.
-* **Siklus Musiman Tahunan**: Variabel `Hari_Dalam_Tahun` untuk mengenali musim panen raya atau paceklik berulang.
-* **Hari Raya Keagamaan (HBKN)**: Variabel `Jarak_Ke_Hari_Raya` (Idulfitri, Natal, Tahun Baru) untuk mengantisipasi lonjakan permintaan ekstrem musiman.
-* **Struktur Harga**: Lag historis (`Lag_1`, `Lag_2`, `Lag_7`) untuk menjaga stabilitas inersia harga pasar.
+* **Cuaca Cirebon (Open-Meteo Archive + Forecast)**: Arsip cuaca 9 tahun di-cache persisten (`data/weather_history.csv`) dan digabung dengan prakiraan 16 hari (`Curah_Hujan` dan `Suhu_Rata`).
+* **Kalender Hari Raya & Ramadan (2017-2030)**: Terpusat di `calendar_features.py` (`Hari_Dalam_Tahun`, `Hari_Dalam_Minggu`, `Jarak_Ke_Hari_Raya`, `Is_Ramadan`, `Is_Pre_Holiday_14d`, `Is_Post_Holiday_7d`).
+* **Kebijakan & Permintaan Lokal**: `MBG_Aktif` (proksi hari sekolah Program Makan Bergizi Gratis).
+* **Momentum & Mean-Reversion Invarian Skala**: Perubahan relatif (`1d`, `2d`, `7d`), volatilitas bergulir (`7d`), serta selisih terhadap rata-rata bergulir `7d`, `30d`, dan `90d`.
+* **Log Sentimen Berita Harian**: Dicatat inkremental per tanggal di `data/sentiment_daily_log.csv` untuk konteks real-time dashboard tanpa menempel mundur ke data latih masa lalu.
 
 ---
 
-## Metrik Akurasi & Validasi
+## Validasi Jujur & Benchmark vs Naive Persistence Baseline
 
-Sistem mengukur performa model dengan metrik statistik standar industri yang objektif dan bebas bias:
-* **Rata-rata Persentase Error (MAPE)**: Rata-rata persentase penyimpangan garis prediksi dari harga aktual lapangan asli.
-* **Rata-rata Selisih Harga (MAE)**: Rata-rata selisih nominal kesalahan tebakan model dalam Rupiah dari harga lapangan asli.
+Seluruh metrik validasi utama (`MAPE`, `MAE`, `sMAPE`, `RMSE`, dan `Skill_Score_MAE`) dihitung khusus pada **hari laporan pasar riil (`Is_Reported == True`)** dan dibandingkan langsung melawan **Naive Persistence Baseline** (menahan harga terakhir). Pasangan tanpa laporan riil pada jendela uji ditandai `no_reported_test_days` (`NaN`), tidak pernah dilaporkan `MAPE = 0,00%` palsu.
+
+Ringkasan benchmark terbaru (data hingga `2026-12-11`):
+* **Holdout 14 Hari (334 pasangan aktif, laporan riil saja)**: XGBoost Direct Differencing mencatat **Mean MAPE 2,68% / MAE Rp 874,3** vs Naive Baseline **2,66% / Rp 875,6** (membaik jauh dari 4,35% / Rp 1.368,1 pada model level lama).
+* **Walk-Forward Backtest 2026 (4 cutoff independen, Gabungan, 3.696 baris)**: XGBoost mencatat **Mean APE 1,85% / MAE Rp 555,2**, mengungguli Naive Baseline (**1,90% / Rp 568,1**).
+* **Integritas Output Prediksi**: **0 nilai `NaN`** di seluruh 4.984 baris `forecast_14_hari.csv`.
 
 ---
 
 ## Panduan Instalasi & Eksekusi Lokal
 
-### 1. Dependensi
-Pastikan Python 3.9+ telah terpasang. Instalasi pustaka pendukung dapat dilakukan cepat menggunakan:
+### 1. Instalasi Dependensi
+Pastikan Python 3.10+ telah terpasang, lalu jalankan:
 ```bash
-pip install pandas numpy streamlit plotly xgboost scikit-learn requests beautifulsoup4
+pip install -r requirements.txt
 ```
 
-### 2. Langkah Pertama (Inisialisasi Data & Training)
-Sebelum menjalankan dashboard untuk pertama kali, Anda **harus** menjalankan skrip ETL harian untuk membersihkan data mentah asli (`master_historis_pangan_cirebon.csv`) dan melatih model peramalan *Direct Forecasting* secara lokal:
+### 2. Menjalankan Pipeline ETL & Peramalan
 ```bash
 python update_harian.py
 ```
-Proses ini akan menghasilkan berkas data bersih (`master_historis_pangan_cirebon_clean.csv`) beserta detail metrik model (`validation_detail.csv`, `validation_metrics.csv`, dan `forecast_14_hari.csv`).
+Opsi CLI tambahan:
+* `python update_harian.py --skip-scrape --etl-only` (membangun ulang `clean.csv` & cache cuaca secara lokal tanpa scraping/training)
+* `python update_harian.py --forecast-only` (melatih ulang model, evaluasi holdout, dan walk-forward 2026 dari `clean.csv` yang ada)
 
-### 3. Menjalankan Dashboard
-Setelah proses inisialisasi data selesai, jalankan perintah berikut pada direktori proyek Anda:
+### 3. Menjalankan Pengujian Otomatis
+```bash
+python tests/test_nlq_sandbox.py
+python tests/test_etl_pipeline.py
+python tests/test_forecasting.py
+```
+
+### 4. Menjalankan Dashboard
 ```bash
 streamlit run app.py
 ```
-Aplikasi dapat dibuka melalui peramban web pada alamat default: `http://localhost:8501`.
+Buka `http://localhost:8501` di browser.
 
-### 4. Struktur File Repositori
-* `app.py`: Antarmuka visual Streamlit dan chatbot tanya jawab AI.
-* `update_harian.py`: Skrip penarik data (ETL), pembersih anomali, dan pelatihan model terpisah (Direct Forecasting).
-* `master_historis_pangan_cirebon.csv`: Database master harga pangan historis mentah (24 MB).
-* `README.md`: Dokumentasi petunjuk penggunaan berbahasa Inggris.
-* `README.id.md`: Dokumentasi petunjuk penggunaan berbahasa Indonesia.
-* `master_historis_pangan_cirebon_clean.csv` *(Generated setelah run)*: Database bersih hasil pembersihan data dan penggabungan faktor eksternal.
-* `forecast_14_hari.csv` *(Generated setelah run)*: Hasil peramalan 14 hari ke depan untuk semua pasar-komoditas.
-* `validation_metrics.csv` & `validation_detail.csv` *(Generated setelah run)*: Hasil kalkulasi metrik evaluasi model.
+---
+
+## Struktur File Repositori
+
+* `app.py`: Antarmuka visual Streamlit dan fitur Tanya Jawab AI (NLQ).
+* `update_harian.py`: Orkestrator harian untuk scraping, ETL, cache cuaca, dan peramalan.
+* `etl_rules.py`: Konsolidasi skema, karantina, kanonisasi, dan detektor outlier berbasis `last_valid_price`.
+* `calendar_features.py`: Generator fitur kalender hari raya Indonesia dan Ramadan (2017-2030).
+* `forecasting.py`: Pelatihan XGBoost Direct Differencing, benchmark Naive, dan walk-forward backtest.
+* `nlq_sandbox.py`: Sandbox AST read-only untuk eksekusi aman kode NLQ.
+* `config/commodities.json`: Konfigurasi satuan, batas `[floor, ceiling]`, daftar blokir non-pangan, dan peta kanonisasi.
+* `tests/`: Rangkaian unit test otomatis (`test_nlq_sandbox.py`, `test_etl_pipeline.py`, `test_forecasting.py`).
+* `master_historis_pangan_cirebon.csv`: Dataset master historis harga pangan (skema tunggal `Harga`).
+* `forecast_14_hari.csv`, `validation_metrics.csv`, `validation_detail.csv`: Hasil peramalan 14 hari *pre-computed* dan log evaluasi.
+* `data/`: Cache dan artifak audit (`weather_history.csv`, `sentiment_daily_log.csv`, `quarantine_rows.csv`, `walkforward_backtest.csv`).

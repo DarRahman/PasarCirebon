@@ -51,3 +51,16 @@ langflow_env/
 .obsidian/
 2026-*.md
 Untitled*
+
+
+# Local generated large datasets (rebuilt automatically by update_harian.py)
+master_historis_pangan_cirebon_clean.csv
+master_historis_pangan_cirebon_filtered.csv
+
+# Non-destructive isolation for local workspace & cross-project files
+.hermes/
+src/
+app.md
+update_harian.md
+get_forecast.md
+get_mbg_status.md

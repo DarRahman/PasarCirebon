@@ -3,18 +3,22 @@ import pandas as pd
 import numpy as np
 import plotly.express as px
 import plotly.graph_objects as go
-from sklearn.ensemble import RandomForestRegressor
-import xgboost as xgb
-import torch
-import torch.nn as nn
-import torch.optim as optim
-from prophet import Prophet
 from pathlib import Path
 import os
+import subprocess
+import sys
 import requests
+from nlq_sandbox import validate_and_eval
 
 BASE_DIR = Path(__file__).resolve().parent
+DATA_DIR = BASE_DIR / "data"
 DATA_FILE = BASE_DIR / "master_historis_pangan_cirebon.csv"
+CLEAN_FILE = BASE_DIR / "master_historis_pangan_cirebon_clean.csv"
+FORECAST_FILE = BASE_DIR / "forecast_14_hari.csv"
+METRICS_FILE = BASE_DIR / "validation_metrics.csv"
+VAL_DETAIL_FILE = BASE_DIR / "validation_detail.csv"
+WALKFORWARD_FILE = DATA_DIR / "walkforward_backtest.csv"
+QUARANTINE_FILE = DATA_DIR / "quarantine_rows.csv"
 
 # Konfigurasi Halaman Streamlit
 st.set_page_config(
@@ -22,237 +26,131 @@ st.set_page_config(
     layout="wide"
 )
 
-CLEAN_FILE = BASE_DIR / "master_historis_pangan_cirebon_clean.csv"
-FEATURES = ["Curah_Hujan", "Suhu_Rata", "MBG_Aktif", "Sentimen_Berita", "Lag_1", "Lag_2", "Lag_7", "Hari_Dalam_Tahun", "Jarak_Ke_Hari_Raya"]
 
-# Load data bersih kaya fitur dengan cache
+def _file_mtime(path: Path) -> float:
+    return path.stat().st_mtime if path.exists() else 0.0
+
+
+# Load data bersih kaya fitur dengan deteksi staleness otomatis terhadap master CSV
 @st.cache_data
-def load_clean_data(clean_path, mtime):
-    # Jika clean file belum ada, picu update_harian.py secara lokal untuk membuatnya
-    if not clean_path.exists() or clean_path.stat().st_size == 0:
-        import subprocess
-        import sys
-        subprocess.run([sys.executable, str(BASE_DIR / "update_harian.py")], check=True)
-        
-    df_c = pd.read_csv(clean_path)
+def load_clean_data(clean_path: Path, clean_mtime: float, raw_mtime: float):
+    is_missing = (not clean_path.exists()) or (clean_path.stat().st_size == 0)
+    is_stale = raw_mtime > 0 and clean_mtime < raw_mtime
+    if is_missing or is_stale:
+        cmd = [sys.executable, str(BASE_DIR / "update_harian.py"), "--skip-scrape"]
+        if FORECAST_FILE.exists() and METRICS_FILE.exists() and not is_stale:
+            cmd.append("--etl-only")
+        subprocess.run(cmd, check=True)
+
+    df_c = pd.read_csv(clean_path, low_memory=False)
     df_c["Tanggal"] = pd.to_datetime(df_c["Tanggal"])
     df_c["Is_Imputed"] = df_c["Is_Imputed"].astype(bool)
+    if "Is_Reported" in df_c.columns:
+        df_c["Is_Reported"] = df_c["Is_Reported"].astype(bool)
+    else:
+        df_c["Is_Reported"] = True
+    if "Is_Active" in df_c.columns:
+        df_c["Is_Active"] = df_c["Is_Active"].astype(bool)
+    else:
+        df_c["Is_Active"] = True
+    if "Unit" not in df_c.columns:
+        df_c["Unit"] = "per_kg"
+    if "Anomaly_Reason" not in df_c.columns:
+        df_c["Anomaly_Reason"] = np.where(df_c["Is_Imputed"], "outlier", "none")
     return df_c
+
 
 # Membaca tanggal data mentah asli yang dilaporkan untuk menyaring visualisasi ffill
 @st.cache_data
-def load_raw_dataset(raw_path, mtime):
-    df_r = pd.read_csv(raw_path)
+def load_raw_dataset(raw_path: Path, mtime: float):
+    df_r = pd.read_csv(raw_path, low_memory=False)
     df_r["Tanggal"] = pd.to_datetime(df_r["Tanggal"])
+    if "Harga" not in df_r.columns and "Harga_Numerik" in df_r.columns:
+        df_r["Harga"] = df_r["Harga_Numerik"]
     return df_r[["Tanggal", "Pasar", "Komoditas", "Harga"]].dropna()
 
+
+@st.cache_data
+def load_precomputed_artifacts(f_mtime: float, m_mtime: float, v_mtime: float, wf_mtime: float):
+    f_df = pd.read_csv(FORECAST_FILE) if FORECAST_FILE.exists() else pd.DataFrame()
+    if not f_df.empty and "Tanggal" in f_df.columns:
+        f_df["Tanggal"] = pd.to_datetime(f_df["Tanggal"])
+
+    m_df = pd.read_csv(METRICS_FILE) if METRICS_FILE.exists() else pd.DataFrame()
+
+    v_df = pd.read_csv(VAL_DETAIL_FILE) if VAL_DETAIL_FILE.exists() else pd.DataFrame()
+    if not v_df.empty and "Tanggal" in v_df.columns:
+        v_df["Tanggal"] = pd.to_datetime(v_df["Tanggal"])
+        if "Is_Reported" in v_df.columns:
+            v_df["Is_Reported"] = v_df["Is_Reported"].astype(bool)
+
+    wf_df = pd.read_csv(WALKFORWARD_FILE) if WALKFORWARD_FILE.exists() else pd.DataFrame()
+    if not wf_df.empty and "Tanggal" in wf_df.columns:
+        wf_df["Tanggal"] = pd.to_datetime(wf_df["Tanggal"])
+        if "Is_Reported" in wf_df.columns:
+            wf_df["Is_Reported"] = wf_df["Is_Reported"].astype(bool)
+
+    return f_df, m_df, v_df, wf_df
+
+
+@st.cache_data(ttl=1800)
+def get_cached_news_headlines():
+    try:
+        from update_harian import fetch_news_headlines_and_sentiment
+        return fetch_news_headlines_and_sentiment()
+    except Exception:
+        return [], 0.0
+
+
 try:
-    df = load_clean_data(CLEAN_FILE, CLEAN_FILE.stat().st_mtime if CLEAN_FILE.exists() else 0)
-    df_raw_actual = load_raw_dataset(DATA_FILE, DATA_FILE.stat().st_mtime if DATA_FILE.exists() else 0)
+    df = load_clean_data(CLEAN_FILE, _file_mtime(CLEAN_FILE), _file_mtime(DATA_FILE))
+    df_raw_actual = load_raw_dataset(DATA_FILE, _file_mtime(DATA_FILE))
+    df_forecast_all, df_metrics_all, df_val_detail_all, df_walkforward_all = load_precomputed_artifacts(
+        _file_mtime(FORECAST_FILE),
+        _file_mtime(METRICS_FILE),
+        _file_mtime(VAL_DETAIL_FILE),
+        _file_mtime(WALKFORWARD_FILE),
+    )
 except Exception as e:
     st.error(f"Gagal memuat data: {e}")
     st.stop()
 
-HOLIDAYS = sorted(pd.to_datetime([
-    # 2017
-    "2017-01-01", "2017-06-25", "2017-09-01", "2017-12-25",
-    # 2018
-    "2018-01-01", "2018-06-15", "2018-08-21", "2018-12-25",
-    # 2019
-    "2019-01-01", "2019-06-05", "2019-08-11", "2019-12-25",
-    # 2020
-    "2020-01-01", "2020-05-24", "2020-07-31", "2020-12-25",
-    # 2021
-    "2021-01-01", "2021-05-13", "2021-07-20", "2021-12-25",
-    # 2022
-    "2022-01-01", "2022-05-02", "2022-07-09", "2022-12-25",
-    # 2023
-    "2023-01-01", "2023-04-21", "2023-06-29", "2023-12-25",
-    # 2024
-    "2024-01-01", "2024-04-10", "2024-06-16", "2024-12-25",
-    # 2025
-    "2025-01-01", "2025-03-30", "2025-06-06", "2025-12-25",
-    # 2026
-    "2026-01-01", "2026-03-20", "2026-05-27", "2026-12-25",
-    # 2027
-    "2027-01-01", "2027-03-09", "2027-05-16", "2027-12-25"
-]))
 
-@st.cache_data
-def get_forecast(selected_commodity, selected_market, _df_full, days_to_predict=14):
-    # Filter data spesifik komoditas dan pasar
-    if selected_market == "Semua Pasar (Gabungan)":
-        sub_df = _df_full[_df_full["Komoditas"] == selected_commodity].groupby("Tanggal").agg({
-            "Harga_Bersih": "mean",
-            "Curah_Hujan": "mean",
-            "Suhu_Rata": "mean",
-            "MBG_Aktif": "max",
-            "Sentimen_Berita": "mean",
-            "Is_Imputed": "max"
-        }).reset_index()
-        sub_df["Pasar"] = "Semua Pasar (Gabungan)"
-        sub_df["Komoditas"] = selected_commodity
-    else:
-        sub_df = _df_full[(_df_full["Komoditas"] == selected_commodity) & (_df_full["Pasar"] == selected_market)].copy()
-        
-    sub_df = sub_df.sort_values("Tanggal").drop_duplicates(subset=["Tanggal"]).reset_index(drop=True)
-    
-    # Hitung Hari_Dalam_Tahun dan Jarak_Ke_Hari_Raya
-    sub_df["Hari_Dalam_Tahun"] = sub_df["Tanggal"].dt.dayofyear
-    idx = np.searchsorted(HOLIDAYS, sub_df["Tanggal"])
-    idx = np.clip(idx, 0, len(HOLIDAYS) - 1)
-    next_holidays = pd.to_datetime([HOLIDAYS[i] for i in idx])
-    sub_df["Jarak_Ke_Hari_Raya"] = (next_holidays - sub_df["Tanggal"]).dt.days
-    
-    # Generate future dates
-    future_dates = pd.date_range(start=sub_df["Tanggal"].max() + pd.Timedelta(days=1), periods=days_to_predict, freq='D')
-    
-    if len(sub_df) <= 100:
-        last_val = sub_df["Harga_Bersih"].iloc[-1] if not sub_df.empty else 0.0
-        future_pred = pd.DataFrame({"Tanggal": future_dates, "Harga_Prediksi": [last_val] * days_to_predict})
-        future_pred["Harga_Prediksi"] = np.round(future_pred["Harga_Prediksi"] / 500.0) * 500.0
-        return future_pred, 0.0, 0.0, pd.DataFrame(), pd.DataFrame()
+def get_forecast_precalculated(commodity: str, market: str, _df=None):
+    """Ambil hasil peramalan 14 hari & metrik validasi pre-calculated (sinkron Halaman 3 & NLQ)."""
+    f_sub = pd.DataFrame(columns=["Tanggal", "Harga_Prediksi"])
+    v_sub = pd.DataFrame()
+    m_info: dict = {}
 
-    eval_df = sub_df.copy()
-    
-    # Validasi 14 hari terakhir
-    cutoff_date = eval_df["Tanggal"].max() - pd.Timedelta(days=14)
-    train_df = eval_df[eval_df["Tanggal"] <= cutoff_date].copy()
-    test_df = eval_df[eval_df["Tanggal"] > cutoff_date].copy()
-    
-    train_df["Lag_1"] = train_df["Harga_Bersih"].shift(1)
-    train_df["Lag_2"] = train_df["Harga_Bersih"].shift(2)
-    train_df["Lag_7"] = train_df["Harga_Bersih"].shift(7)
-    train_df_clean = train_df.dropna(subset=["Lag_1", "Lag_2", "Lag_7"])
-    
-    features = ["Curah_Hujan", "Suhu_Rata", "MBG_Aktif", "Sentimen_Berita", "Lag_1", "Lag_2", "Lag_7", "Hari_Dalam_Tahun", "Jarak_Ke_Hari_Raya"]
-    
-    if len(train_df_clean) <= 60 or len(test_df) == 0:
-        last_val = eval_df["Harga_Bersih"].iloc[-1]
-        future_pred = pd.DataFrame({"Tanggal": future_dates, "Harga_Prediksi": [last_val] * days_to_predict})
-        future_pred["Harga_Prediksi"] = np.round(future_pred["Harga_Prediksi"] / 500.0) * 500.0
-        return future_pred, 0.0, 0.0, pd.DataFrame(), pd.DataFrame()
-        
-    # --- TRAINING MODEL VALIDASI (14 HARI TERAKHIR) ---
-    preds_xgb_val = [0.0] * days_to_predict
-    
-    lag1_val = train_df["Harga_Bersih"].iloc[-1]
-    lag2_val = train_df["Harga_Bersih"].iloc[-2] if len(train_df) > 1 else lag1_val
-    lag7_val = train_df["Harga_Bersih"].iloc[-7] if len(train_df) > 6 else lag1_val
-    
-    # XGBoost Direct Validation
-    for k in range(days_to_predict):
-        train_df_clean[f"Target_H_{k+1}"] = train_df_clean["Harga_Bersih"].shift(-(k+1))
-        train_df_h = train_df_clean.dropna(subset=[f"Target_H_{k+1}"])
-        
-        if len(train_df_h) > 30:
-            xgb_h = xgb.XGBRegressor(n_estimators=30, max_depth=5, learning_rate=0.1, random_state=42, n_jobs=-1)
-            xgb_h.fit(train_df_h[features].fillna(0), train_df_h[f"Target_H_{k+1}"])
-            
-            row_test = test_df.iloc[k]
-            row_feat = pd.DataFrame([{
-                "Curah_Hujan": row_test["Curah_Hujan"],
-                "Suhu_Rata": row_test["Suhu_Rata"],
-                "MBG_Aktif": row_test["MBG_Aktif"],
-                "Sentimen_Berita": row_test["Sentimen_Berita"],
-                "Lag_1": lag1_val,
-                "Lag_2": lag2_val,
-                "Lag_7": lag7_val,
-                "Hari_Dalam_Tahun": row_test["Hari_Dalam_Tahun"],
-                "Jarak_Ke_Hari_Raya": row_test["Jarak_Ke_Hari_Raya"]
-            }])
-            preds_xgb_val[k] = xgb_h.predict(row_feat)[0]
-        else:
-            preds_xgb_val[k] = lag1_val
-            
-    pred_xgb_val_df = test_df.copy()
-    pred_xgb_val_df["yhat"] = np.round(np.array(preds_xgb_val) / 500.0) * 500.0
-    mape_xgb = np.mean(np.abs((pred_xgb_val_df["Harga_Bersih"] - pred_xgb_val_df["yhat"]) / pred_xgb_val_df["Harga_Bersih"])) * 100
-    mae_xgb = np.mean(np.abs(pred_xgb_val_df["Harga_Bersih"] - pred_xgb_val_df["yhat"]))
+    if not df_forecast_all.empty:
+        f_sub = (
+            df_forecast_all[
+                (df_forecast_all["Komoditas"] == commodity) & (df_forecast_all["Pasar"] == market)
+            ][["Tanggal", "Harga_Prediksi"]]
+            .sort_values("Tanggal")
+            .reset_index(drop=True)
+        )
 
-    # --- TRAINING MODEL FINAL (PROYEKSI MASA DEPAN) ---
-    eval_df["Lag_1"] = eval_df["Harga_Bersih"].shift(1)
-    eval_df["Lag_2"] = eval_df["Harga_Bersih"].shift(2)
-    eval_df["Lag_7"] = eval_df["Harga_Bersih"].shift(7)
-    eval_df_clean = eval_df.dropna(subset=["Lag_1", "Lag_2", "Lag_7"]).copy()
-    
-    lag1_final = eval_df["Harga_Bersih"].iloc[-1]
-    lag2_final = eval_df["Harga_Bersih"].iloc[-2] if len(eval_df) > 1 else lag1_final
-    lag7_final = eval_df["Harga_Bersih"].iloc[-7] if len(eval_df) > 6 else lag1_final
-    
-    # Generate Weather & News for future
-    from update_harian import fetch_weather_data, get_mbg_status, fetch_news_sentiment
-    df_w_fut = fetch_weather_data(future_dates.min(), future_dates.max())
-    news_sent_fut = fetch_news_sentiment()
-    
-    future_features = pd.DataFrame({"Tanggal": future_dates})
-    future_features = future_features.merge(df_w_fut, on="Tanggal", how="left").fillna(0)
-    future_features["MBG_Aktif"] = future_features["Tanggal"].apply(get_mbg_status)
-    future_features["Sentimen_Berita"] = news_sent_fut
-    future_features["Hari_Dalam_Tahun"] = future_features["Tanggal"].dt.dayofyear
-    idx_fut = np.searchsorted(HOLIDAYS, future_features["Tanggal"])
-    idx_fut = np.clip(idx_fut, 0, len(HOLIDAYS) - 1)
-    next_holidays_fut = pd.to_datetime([HOLIDAYS[i] for i in idx_fut])
-    future_features["Jarak_Ke_Hari_Raya"] = (next_holidays_fut - future_features["Tanggal"]).dt.days
-    
-    preds_xgb_future = [0.0] * days_to_predict
-    
-    for k in range(days_to_predict):
-        eval_df_clean[f"Target_H_{k+1}"] = eval_df_clean["Harga_Bersih"].shift(-(k+1))
-        eval_df_h = eval_df_clean.dropna(subset=[f"Target_H_{k+1}"])
-        
-        if len(eval_df_h) > 30:
-            xgb_f = xgb.XGBRegressor(n_estimators=30, max_depth=5, learning_rate=0.1, random_state=42, n_jobs=-1)
-            xgb_f.fit(eval_df_h[features].fillna(0), eval_df_h[f"Target_H_{k+1}"])
-            
-            row_feat = pd.DataFrame([{
-                "Curah_Hujan": future_features["Curah_Hujan"].iloc[k],
-                "Suhu_Rata": future_features["Suhu_Rata"].iloc[k],
-                "MBG_Aktif": future_features["MBG_Aktif"].iloc[k],
-                "Sentimen_Berita": future_features["Sentimen_Berita"].iloc[k],
-                "Lag_1": lag1_final,
-                "Lag_2": lag2_final,
-                "Lag_7": lag7_final,
-                "Hari_Dalam_Tahun": future_features["Hari_Dalam_Tahun"].iloc[k],
-                "Jarak_Ke_Hari_Raya": future_features["Jarak_Ke_Hari_Raya"].iloc[k]
-            }])
-            preds_xgb_future[k] = xgb_f.predict(row_feat)[0]
-        else:
-            preds_xgb_future[k] = lag1_final
-            
-    future_pred = pd.DataFrame({
-        "Tanggal": future_dates,
-        "Harga_Prediksi": np.round(np.array(preds_xgb_future) / 500.0) * 500.0
-    })
-    
-    return future_pred, mape_xgb, mae_xgb, test_df, pred_xgb_val_df
+    if not df_metrics_all.empty:
+        m_match = df_metrics_all[
+            (df_metrics_all["Komoditas"] == commodity) & (df_metrics_all["Pasar"] == market)
+        ]
+        if not m_match.empty:
+            m_info = m_match.iloc[0].to_dict()
 
-def get_forecast_precalculated(commodity, market, _df):
-    forecast_path = BASE_DIR / "forecast_14_hari.csv"
-    metrics_path = BASE_DIR / "validation_metrics.csv"
-    val_detail_path = BASE_DIR / "validation_detail.csv"
-    
-    try:
-        if forecast_path.exists() and metrics_path.exists():
-            f_df = pd.read_csv(forecast_path)
-            f_df["Tanggal"] = pd.to_datetime(f_df["Tanggal"])
-            f_sub = f_df[(f_df["Komoditas"] == commodity) & (f_df["Pasar"] == market)].copy()
-            f_sub = f_sub.sort_values("Tanggal").reset_index(drop=True)
-            
-            m_df = pd.read_csv(metrics_path)
-            m_row = m_df[(m_df["Komoditas"] == commodity) & (m_df["Pasar"] == market)].iloc[0]
-            
-            if val_detail_path.exists():
-                v_df = pd.read_csv(val_detail_path)
-                v_df["Tanggal"] = pd.to_datetime(v_df["Tanggal"])
-                v_sub = v_df[(v_df["Komoditas"] == commodity) & (v_df["Pasar"] == market)].copy()
-            else:
-                v_sub = pd.DataFrame()
-                
-            return f_sub, m_row["MAPE_Validasi"], m_row["MAE_Validasi"], v_sub, v_sub
-    except:
-        pass
-    return get_forecast(commodity, market, _df)
+    if not df_val_detail_all.empty:
+        v_sub = (
+            df_val_detail_all[
+                (df_val_detail_all["Komoditas"] == commodity) & (df_val_detail_all["Pasar"] == market)
+            ]
+            .sort_values("Tanggal")
+            .reset_index(drop=True)
+        )
+
+    mape = m_info.get("MAPE_Validasi", np.nan)
+    mae = m_info.get("MAE_Validasi", np.nan)
+    return f_sub, mape, mae, v_sub, m_info
+
 
 def format_tanggal_indonesia(tanggal):
     bulan = {
@@ -262,6 +160,8 @@ def format_tanggal_indonesia(tanggal):
     }
     return f"{tanggal.day} {bulan[tanggal.month]} {tanggal.year}"
 
+
+tanggal_awal = df["Tanggal"].min()
 tanggal_terakhir = df["Tanggal"].max()
 status_data_text = f"Status Data: Data harga pasar telah diperbarui hingga {format_tanggal_indonesia(tanggal_terakhir)}."
 
@@ -275,16 +175,18 @@ page = st.sidebar.radio(
         "Peramalan Harga (Forecasting)",
         "Disparitas & Korelasi Pasar",
         "Kualitas Data",
-        "Tanya Jawab AI (Chatbot)"
+        "Tanya Jawab AI (NLQ)"
     ]
 )
 
+active_comm_count = int(df[df["Is_Active"]]["Komoditas"].nunique()) if "Is_Active" in df.columns else int(df["Komoditas"].nunique())
+
 st.sidebar.markdown("---")
 st.sidebar.markdown("**Data Pangan Kabupaten Cirebon**")
-st.sidebar.markdown("Rentang Data: 2017 - Juni 2026")
-st.sidebar.markdown(f"Jumlah komoditas: {df['Komoditas'].nunique()}")
-st.sidebar.markdown(f"Jumlah baris: {len(df):,}")
-st.sidebar.markdown(f"Total Korelasi/Imputasi: {df['Is_Imputed'].sum():,}")
+st.sidebar.markdown(f"Rentang Data: {tanggal_awal.year} - {format_tanggal_indonesia(tanggal_terakhir)}")
+st.sidebar.markdown(f"Komoditas aktif: {active_comm_count} / {df['Komoditas'].nunique()} total")
+st.sidebar.markdown(f"Jumlah baris bersih: {len(df):,}")
+st.sidebar.markdown(f"Total Koreksi/Imputasi: {int(df['Is_Imputed'].sum()):,}")
 
 st.sidebar.markdown("---")
 st.sidebar.markdown("### Pembuat & Kontributor")
@@ -293,7 +195,7 @@ st.sidebar.markdown("[GitHub: DarRahman](https://github.com/DarRahman)")
 
 st.sidebar.markdown("### Sumber Data Utama")
 st.sidebar.markdown("- **[Kemendag Kepokmas Cirebon](http://kepokmas.cirebonkab.go.id)**: Data Harga Harian")
-st.sidebar.markdown("- **[Open-Meteo API](https://open-meteo.com)**: Suhu & Curah Hujan")
+st.sidebar.markdown("- **[Open-Meteo API](https://open-meteo.com)**: Suhu & Curah Hujan (Archive + Forecast)")
 st.sidebar.markdown("- **[Google News RSS](https://news.google.com)**: Sentimen & Kebijakan MBG")
 
 # ==========================================
@@ -547,46 +449,59 @@ elif page == "Deteksi Anomali Harga":
 # HALAMAN 3: PERAMALAN HARGA (FORECASTING)
 # ==========================================
 elif page == "Peramalan Harga (Forecasting)":
-    st.title("Peramalan Harga Pangan Cirebon (XGBoost 14 Hari)")
+    st.title("Peramalan Harga Pangan Cirebon (XGBoost Direct Differencing 14 Hari)")
     st.info(status_data_text)
-    st.write("Prediksi pergerakan harga pangan 14 hari ke depan menggunakan model multivariat XGBoost Regressor berbasis pengaruh eksternal (cuaca, sentimen, kebijakan, dan hari raya).")
+    st.write(
+        "Prediksi pergerakan harga pangan 14 hari ke depan berbasis hasil *pre-computed* dari pipeline "
+        "**XGBoost Direct Differencing (L1)** dengan fitur cuaca Open-Meteo, kalender Ramadan & Hari Raya, "
+        "kebijakan MBG, serta evaluasi transparan terhadap *Naive Persistence Baseline*."
+    )
+
+    if not df_forecast_all.empty:
+        comm_options = sorted(df_forecast_all["Komoditas"].unique().tolist())
+    else:
+        comm_options = sorted(df[df["Is_Active"]]["Komoditas"].unique().tolist())
 
     col1, col2 = st.columns(2)
     with col1:
-        selected_commodity = st.selectbox("Pilih Komoditas:", df["Komoditas"].unique())
+        selected_commodity = st.selectbox("Pilih Komoditas Aktif:", comm_options)
     with col2:
-        market_options = list(df["Pasar"].unique()) + ["Semua Pasar (Gabungan)"]
+        if not df_forecast_all.empty:
+            avail_markets = sorted(
+                df_forecast_all[df_forecast_all["Komoditas"] == selected_commodity]["Pasar"].unique().tolist()
+            )
+            if "Semua Pasar (Gabungan)" in avail_markets:
+                avail_markets = ["Semua Pasar (Gabungan)"] + [m for m in avail_markets if m != "Semua Pasar (Gabungan)"]
+            market_options = avail_markets
+        else:
+            market_options = ["Semua Pasar (Gabungan)"] + sorted(df["Pasar"].unique().tolist())
         selected_market = st.selectbox("Pilih Pasar:", market_options)
 
-    # Filter data spesifik komoditas dan pasar
+    # Filter data historis spesifik komoditas dan pasar
     if selected_market == "Semua Pasar (Gabungan)":
-        sub_df = df[df["Komoditas"] == selected_commodity].groupby("Tanggal").agg({
+        sub_df = df[df["Komoditas"] == selected_commodity].groupby("Tanggal", as_index=False).agg({
             "Harga_Bersih": "mean",
             "Curah_Hujan": "mean",
             "Suhu_Rata": "mean",
             "MBG_Aktif": "max",
             "Sentimen_Berita": "mean",
-            "Is_Imputed": "max"
-        }).reset_index()
+            "Is_Imputed": "max",
+            "Unit": "first",
+        })
         sub_df["Pasar"] = "Semua Pasar (Gabungan)"
         sub_df["Komoditas"] = selected_commodity
     else:
         sub_df = df[(df["Komoditas"] == selected_commodity) & (df["Pasar"] == selected_market)].copy()
-        
+
     sub_df = sub_df.sort_values("Tanggal").drop_duplicates(subset=["Tanggal"]).reset_index(drop=True)
+    unit_label = str(sub_df["Unit"].iloc[-1]) if (not sub_df.empty and "Unit" in sub_df.columns) else "per_kg"
 
-    if len(sub_df) > 100:
-        # Latih model secara dinamis
-        with st.spinner("Melatih model XGBoost Regressor..."):
-            try:
-                future_pred, best_mape, best_mae, test_df, pred_val = get_forecast(selected_commodity, selected_market, df, days_to_predict=14)
-            except Exception as e:
-                st.error(f"Gagal melatih model: {e}")
-                st.stop()
+    future_pred, best_mape, best_mae, val_df, m_info = get_forecast_precalculated(selected_commodity, selected_market, df)
 
+    if not future_pred.empty and not sub_df.empty:
         # Plot Grafik Prediksi Utama
         fig = go.Figure()
-        
+
         # Historis 6 bulan terakhir
         recent_df = sub_df.loc[sub_df["Tanggal"] >= sub_df["Tanggal"].max() - pd.Timedelta(days=180)]
         fig.add_trace(go.Scatter(
@@ -597,176 +512,201 @@ elif page == "Peramalan Harga (Forecasting)":
             line=dict(color='#00BFFF', width=2)
         ))
 
-        # Prediksi masa depan
+        # Prediksi masa depan (pre-computed)
         fig.add_trace(go.Scatter(
             x=future_pred["Tanggal"],
             y=future_pred["Harga_Prediksi"],
             mode='lines+markers',
-            name='Prediksi Masa Depan (14 Hari)',
+            name='Prediksi 14 Hari (XGBoost Direct Diff)',
             line=dict(color='green', dash='dash')
         ))
 
         fig.update_layout(
-            title=f"Peramalan Harga {selected_commodity} di {selected_market} (Horizon: 14 Hari) - XGBoost Regressor",
+            title=f"Peramalan Harga {selected_commodity} ({unit_label}) di {selected_market} - 14 Hari",
             xaxis_title="Tanggal",
-            yaxis_title="Harga (Rp)",
+            yaxis_title=f"Harga (Rp / {unit_label})",
             yaxis=dict(rangemode="tozero"),
             template="plotly_white"
         )
         st.plotly_chart(fig, use_container_width=True)
 
         # Tabel prediksi masa depan
-        st.subheader("Tabel Prediksi Harga (Kelipatan Rp 500 Terdekat)")
-        st.dataframe(future_pred.set_index("Tanggal"))
+        step_lbl = "Rp 100" if (unit_label in {"per_butir", "per_bungkus"} or sub_df["Harga_Bersih"].median() < 5000) else "Rp 500"
+        st.subheader(f"Tabel Prediksi Harga 14 Hari (Kelipatan {step_lbl} Terdekat)")
+        pred_display = future_pred.copy()
+        pred_display["Tanggal"] = pred_display["Tanggal"].dt.strftime("%Y-%m-%d")
+        pred_display["Harga_Prediksi"] = pred_display["Harga_Prediksi"].apply(lambda x: f"Rp {int(round(x)):,}")
+        st.dataframe(pred_display.set_index("Tanggal"), use_container_width=True)
 
-        # EXPANDER DETAIL AKURASI VALIDASI
+        # EXPANDER 1: DETAIL AKURASI VALIDASI VS NAIVE BASELINE
         st.markdown("---")
-        with st.expander("Detail Akurasi Validasi (Simulasi 14 Hari Terakhir)"):
-            st.write("Model XGBoost Regressor diuji coba memprediksi data 14 hari terakhir untuk mengukur keandalan prediksi sebelum dilepas ke sistem.")
-            col_acc1, col_acc2 = st.columns(2)
-            col_acc1.metric("Rata-rata Persentase Error (MAPE)", f"{best_mape:.2f}%", help="Rata-rata persentase penyimpangan prediksi terhadap harga lapangan asli (MAPE).")
-            col_acc2.metric("Rata-rata Selisih Harga (MAE)", f"Rp {int(best_mae):,}", help="Rata-rata selisih nominal harga prediksi model dibandingkan dengan harga lapangan asli dalam Rupiah (MAE).")
-            
-            if not test_df.empty:
+        with st.expander("Detail Akurasi Validasi (Holdout 14 Hari - Laporan Pasar Riil vs Naive Baseline)", expanded=True):
+            eval_status = str(m_info.get("Eval_Status", "unknown"))
+            reported_cnt = int(m_info.get("Reported_Count", 0)) if pd.notna(m_info.get("Reported_Count", np.nan)) else 0
+
+            if eval_status == "ok_reported" and pd.notna(best_mape):
+                naive_mape = float(m_info.get("Naive_MAPE", np.nan))
+                naive_mae = float(m_info.get("Naive_MAE", np.nan))
+                smape_val = float(m_info.get("sMAPE_Validasi", np.nan))
+                skill_mae = float(m_info.get("Skill_Score_MAE", np.nan))
+
+                st.write(
+                    f"Metrik dihitung khusus pada **{reported_cnt} hari laporan pasar riil** (non-`ffill`) "
+                    f"selama jendela uji 14 hari terakhir dan dibandingkan terhadap **Naive Persistence Baseline**."
+                )
+                c_acc1, c_acc2, c_acc3, c_acc4 = st.columns(4)
+                c_acc1.metric(
+                    "XGBoost MAPE (Riil)",
+                    f"{best_mape:.2f}%",
+                    delta=f"{(best_mape - naive_mape):+.2f}% vs Naive" if pd.notna(naive_mape) else None,
+                    delta_color="inverse",
+                )
+                c_acc2.metric(
+                    "XGBoost MAE (Riil)",
+                    f"Rp {int(round(best_mae)):,}",
+                    delta=f"Rp {int(round(best_mae - naive_mae)):+,} vs Naive" if pd.notna(naive_mae) else None,
+                    delta_color="inverse",
+                )
+                c_acc3.metric(
+                    "Naive Baseline (MAPE / MAE)",
+                    f"{naive_mape:.2f}%" if pd.notna(naive_mape) else "N/A",
+                    delta=f"MAE Rp {int(round(naive_mae)):,}" if pd.notna(naive_mae) else None,
+                    delta_color="off",
+                )
+                c_acc4.metric(
+                    "sMAPE / Skill Score",
+                    f"{smape_val:.2f}%" if pd.notna(smape_val) else "N/A",
+                    delta=f"Skill MAE: {skill_mae:+.2f}" if pd.notna(skill_mae) else None,
+                    delta_color="off",
+                )
+            elif eval_status == "no_reported_test_days":
+                st.info(
+                    "Tidak ada laporan survei pasar fisik (non-`ffill`) pada 14 hari terakhir untuk pasangan ini. "
+                    "Metrik sengaja ditampilkan sebagai **N/A** agar tidak menciptakan ilusi akurasi `MAPE = 0%`."
+                )
+            else:
+                st.info("Data historis belum mencukupi untuk validasi holdout 14 hari (`insufficient_data`).")
+
+            if not val_df.empty:
                 fig_eval = go.Figure()
-                fig_eval.add_trace(go.Scatter(x=test_df["Tanggal"], y=test_df["Harga_Bersih"], mode='lines+markers', name='Harga Aktual (Lapangan)', line=dict(color='#00BFFF', width=3)))
-                fig_eval.add_trace(go.Scatter(x=pred_val["Tanggal"], y=pred_val["yhat"], mode='lines+markers', name=f'XGBoost Regressor (MAPE: {best_mape:.2f}%)', line=dict(dash='dash', color='green')))
+                fig_eval.add_trace(go.Scatter(
+                    x=val_df["Tanggal"],
+                    y=val_df["Harga_Bersih"],
+                    mode='lines+markers',
+                    name='Harga Aktual Bersih',
+                    line=dict(color='#00BFFF', width=3)
+                ))
+                if "Is_Reported" in val_df.columns:
+                    rep_pts = val_df[val_df["Is_Reported"]]
+                    if not rep_pts.empty:
+                        fig_eval.add_trace(go.Scatter(
+                            x=rep_pts["Tanggal"],
+                            y=rep_pts["Harga_Bersih"],
+                            mode='markers',
+                            name='Titik Laporan Riil (Dievaluasi)',
+                            marker=dict(color='#0055aa', size=9, symbol='circle')
+                        ))
+                fig_eval.add_trace(go.Scatter(
+                    x=val_df["Tanggal"],
+                    y=val_df["yhat"],
+                    mode='lines+markers',
+                    name='XGBoost Direct Diff',
+                    line=dict(dash='dash', color='green')
+                ))
+                if "yhat_naive" in val_df.columns:
+                    fig_eval.add_trace(go.Scatter(
+                        x=val_df["Tanggal"],
+                        y=val_df["yhat_naive"],
+                        mode='lines',
+                        name='Naive Persistence Baseline',
+                        line=dict(dash='dot', color='gray')
+                    ))
                 fig_eval.update_layout(
-                    title="Komparasi Prediksi vs Aktual (Masa Uji Coba 14 Hari)",
+                    title="Komparasi Aktual vs XGBoost Direct Differencing vs Naive Baseline (14 Hari Uji)",
                     xaxis_title="Tanggal",
-                    yaxis_title="Harga (Rp)",
+                    yaxis_title=f"Harga (Rp / {unit_label})",
                     yaxis=dict(rangemode="tozero"),
                     template="plotly_white"
                 )
                 st.plotly_chart(fig_eval, use_container_width=True)
-            else:
-                st.info("Data uji coba tidak tersedia.")
 
-        # DETAIL PENGARUH FAKTOR EKSTERNAL
-        with st.expander("Faktor Eksternal Real-Time Cirebon (Pengaruh Regresi ML)"):
-            st.write("Faktor lingkungan dan kebijakan lokal yang dibaca oleh model XGBoost saat ini:")
+        # EXPANDER 2: FAKTOR EKSTERNAL REAL-TIME CIREBON (CACHED, TANPA importlib.reload)
+        with st.expander("Faktor Eksternal Real-Time Cirebon (Cuaca Open-Meteo, Kalender & Berita)"):
+            st.write("Faktor lingkungan, kalender, dan kebijakan lokal terkini yang dibaca pipeline:")
             col_f1, col_f2, col_f3, col_f4 = st.columns(4)
-            
-            cur_rain = sub_df["Curah_Hujan"].iloc[-1] if "Curah_Hujan" in sub_df.columns else 0.0
-            cur_temp = sub_df["Suhu_Rata"].iloc[-1] if "Suhu_Rata" in sub_df.columns else 27.0
-            cur_mbg = "Aktif (Hari Sekolah)" if (sub_df["MBG_Aktif"].iloc[-1] == 1 if "MBG_Aktif" in sub_df.columns else False) else "Nonaktif (Libur)"
-            cur_news = sub_df["Sentimen_Berita"].iloc[-1] if "Sentimen_Berita" in sub_df.columns else 0.0
-            
+
+            cur_rain = float(sub_df["Curah_Hujan"].iloc[-1]) if "Curah_Hujan" in sub_df.columns else 0.0
+            cur_temp = float(sub_df["Suhu_Rata"].iloc[-1]) if "Suhu_Rata" in sub_df.columns else 27.0
+            cur_mbg = "Aktif (Hari Sekolah)" if ("MBG_Aktif" in sub_df.columns and sub_df["MBG_Aktif"].iloc[-1] == 1) else "Nonaktif (Libur)"
+            headlines, live_sent = get_cached_news_headlines()
+
             col_f1.metric("Curah Hujan Terakhir", f"{cur_rain:.1f} mm")
             col_f2.metric("Suhu Rata-Rata Cirebon", f"{cur_temp:.1f} °C")
             col_f3.metric("Status Makan Gratis (MBG)", cur_mbg)
-            
+
             news_label = "Netral"
-            if cur_news < -0.1:
+            if live_sent < -0.1:
                 news_label = "Negatif (Isu Mahal/Langka)"
-            elif cur_news > 0.1:
+            elif live_sent > 0.1:
                 news_label = "Positif (Pasokan Aman)"
-            col_f4.metric("Sentimen Berita Pangan", news_label)
-            
-            try:
-                import importlib
-                import update_harian
-                importlib.reload(update_harian)
-                headlines, _ = update_harian.fetch_news_headlines_and_sentiment()
-            except Exception as e:
-                st.error(f"Error loading headlines: {e}")
-                headlines = []
-                
+            col_f4.metric("Sentimen Berita Hari Ini", news_label, delta=f"Skor: {live_sent:+.2f}", delta_color="off")
+
             if headlines:
                 st.write("---")
-                st.write("**Berita Pangan Cirebon Terkini (Google News RSS):**")
+                st.write("**Berita Pangan Cirebon Terkini (Google News RSS, cache 30 menit):**")
                 for hl in headlines[:5]:
-                    score_indicator = "🔴 Negatif" if hl["score"] < 0 else "🟢 Positif" if hl["score"] > 0 else "⚪ Netral"
+                    score_indicator = "Negatif" if hl["score"] < 0 else "Positif" if hl["score"] > 0 else "Netral"
                     st.markdown(f"- **[{hl['title']}]({hl['link']})**")
                     st.markdown(f"  *Sentimen: {score_indicator} ({hl['score']:.1f}) | Rilis: {hl['pub_date']}*")
 
-        # EVALUASI PASCA-DEPLOYMENT
+        # EXPANDER 3: EVALUASI WALK-FORWARD BACKTEST 2026 (PRE-COMPUTED)
         st.markdown("---")
-        with st.expander("Evaluasi Akurasi Pasca-Deployment (Mulai 30 Juni 2026)"):
-            st.write("Skoring akurasi riil dari model peramalan XGBoost Regressor sejak deployment sistem pada tanggal **30 Juni 2026**.")
-            
-            post_deploy_actual = sub_df[sub_df["Tanggal"] >= '2026-06-30'].copy()
-            post_deploy_train = sub_df[sub_df["Tanggal"] < '2026-06-30'].copy()
-            features = FEATURES
-            
-            if len(post_deploy_actual) >= 1 and len(post_deploy_train) > 60:
-                n_days = len(post_deploy_actual)
-                
-                # Hitung Hari_Dalam_Tahun dan Jarak_Ke_Hari_Raya
-                post_deploy_train["Hari_Dalam_Tahun"] = post_deploy_train["Tanggal"].dt.dayofyear
-                idx_pd = np.searchsorted(HOLIDAYS, post_deploy_train["Tanggal"])
-                idx_pd = np.clip(idx_pd, 0, len(HOLIDAYS) - 1)
-                next_hols_pd = pd.to_datetime([HOLIDAYS[i] for i in idx_pd])
-                post_deploy_train["Jarak_Ke_Hari_Raya"] = (next_hols_pd - post_deploy_train["Tanggal"]).dt.days
-                
-                post_deploy_actual["Hari_Dalam_Tahun"] = post_deploy_actual["Tanggal"].dt.dayofyear
-                idx_pd_a = np.searchsorted(HOLIDAYS, post_deploy_actual["Tanggal"])
-                idx_pd_a = np.clip(idx_pd_a, 0, len(HOLIDAYS) - 1)
-                next_hols_pd_a = pd.to_datetime([HOLIDAYS[i] for i in idx_pd_a])
-                post_deploy_actual["Jarak_Ke_Hari_Raya"] = (next_hols_pd_a - post_deploy_actual["Tanggal"]).dt.days
-                
-                post_deploy_train["Lag_1"] = post_deploy_train["Harga_Bersih"].shift(1)
-                post_deploy_train["Lag_2"] = post_deploy_train["Harga_Bersih"].shift(2)
-                post_deploy_train["Lag_7"] = post_deploy_train["Harga_Bersih"].shift(7)
-                post_deploy_train_clean = post_deploy_train.dropna(subset=["Lag_1", "Lag_2", "Lag_7"])
-                
-                # Predict dengan Direct Forecasting
-                lag1_pd = post_deploy_train["Harga_Bersih"].iloc[-1]
-                lag2_pd = post_deploy_train["Harga_Bersih"].iloc[-2] if len(post_deploy_train) > 1 else lag1_pd
-                lag7_pd = post_deploy_train["Harga_Bersih"].iloc[-7] if len(post_deploy_train) > 6 else lag1_pd
-                
-                preds_pd = [0.0] * len(post_deploy_actual)
-                
-                for k in range(len(post_deploy_actual)):
-                    post_deploy_train_clean[f"Target_H_{k+1}"] = post_deploy_train_clean["Harga_Bersih"].shift(-(k+1))
-                    pd_train_h = post_deploy_train_clean.dropna(subset=[f"Target_H_{k+1}"])
-                    
-                    if len(pd_train_h) > 30:
-                        xgb_h_pd = xgb.XGBRegressor(n_estimators=30, max_depth=5, learning_rate=0.1, random_state=42, n_jobs=-1)
-                        xgb_h_pd.fit(pd_train_h[features].fillna(0), pd_train_h[f"Target_H_{k+1}"])
-                        
-                        row_act = post_deploy_actual.iloc[k]
-                        row_feat = pd.DataFrame([{
-                            "Curah_Hujan": row_act["Curah_Hujan"],
-                            "Suhu_Rata": row_act["Suhu_Rata"],
-                            "MBG_Aktif": row_act["MBG_Aktif"],
-                            "Sentimen_Berita": row_act["Sentimen_Berita"],
-                            "Lag_1": lag1_pd,
-                            "Lag_2": lag2_pd,
-                            "Lag_7": lag7_pd,
-                            "Hari_Dalam_Tahun": row_act["Hari_Dalam_Tahun"],
-                            "Jarak_Ke_Hari_Raya": row_act["Jarak_Ke_Hari_Raya"]
-                        }])
-                        preds_pd[k] = xgb_h_pd.predict(row_feat)[0]
-                    else:
-                        preds_pd[k] = lag1_pd
-                
-                pd_pred_xgb = post_deploy_actual.copy()
-                pd_pred_xgb["yhat"] = np.round(np.array(preds_pd[:len(post_deploy_actual)]) / 500.0) * 500.0
-                
-                pd_mape = np.mean(np.abs((pd_pred_xgb["Harga_Bersih"] - pd_pred_xgb["yhat"]) / pd_pred_xgb["Harga_Bersih"])) * 100
-                pd_mae = np.mean(np.abs(pd_pred_xgb["Harga_Bersih"] - pd_pred_xgb["yhat"]))
-                
-                st.write(f"Berikut hasil pelacakan performa model untuk **{n_days} hari** data riil sejak deployment:")
-                col_pd1, col_pd2 = st.columns(2)
-                col_pd1.metric("Rata-rata Persentase Error Riil (MAPE)", f"{pd_mape:.2f}%", help="Rata-rata persentase penyimpangan prediksi terhadap harga lapangan asli pasca-deployment (MAPE).")
-                col_pd2.metric("Rata-rata Selisih Harga Riil (MAE)", f"Rp {int(pd_mae):,}", help="Rata-rata selisih nominal harga prediksi model dibandingkan dengan harga lapangan asli dalam Rupiah pasca-deployment (MAE).")
-                
-                fig_pd = go.Figure()
-                fig_pd.add_trace(go.Scatter(x=post_deploy_actual["Tanggal"], y=post_deploy_actual["Harga_Bersih"], mode='lines+markers', name='Harga Aktual (Lapangan)', line=dict(color='#00BFFF', width=3)))
-                fig_pd.add_trace(go.Scatter(x=pd_pred_xgb["Tanggal"], y=pd_pred_xgb["yhat"], mode='lines+markers', name=f'XGBoost Regressor (MAPE: {pd_mape:.1f}%)', line=dict(dash='dash', color='green')))
-                fig_pd.update_layout(
-                    title="Komparasi Prediksi vs Aktual Pasca-Deployment (Mulai 30 Juni 2026)",
-                    xaxis_title="Tanggal",
-                    yaxis_title="Harga (Rp)",
-                    yaxis=dict(rangemode="tozero"),
-                    template="plotly_white"
-                )
-                st.plotly_chart(fig_pd, use_container_width=True)
+        with st.expander("Evaluasi Walk-Forward Backtest 2026 (Multi-Cutoff Pre-computed)"):
+            st.write(
+                "Evaluasi *rolling-origin* 14 hari pada 4 titik potong (*cutoff*) independen sepanjang 2026 "
+                "untuk **Semua Pasar (Gabungan)**, dihitung secara offline agar bebas beban komputasi browser."
+            )
+            if not df_walkforward_all.empty:
+                wf_sub = df_walkforward_all[df_walkforward_all["Komoditas"] == selected_commodity].copy()
+                wf_rep = wf_sub[wf_sub["Is_Reported"]] if ("Is_Reported" in wf_sub.columns) else wf_sub
+                if not wf_rep.empty:
+                    wf_rep = wf_rep.copy()
+                    wf_rep["XGB_APE_%"] = np.abs((wf_rep["Harga_Bersih"] - wf_rep["yhat"]) / wf_rep["Harga_Bersih"]) * 100
+                    wf_rep["Naive_APE_%"] = np.abs((wf_rep["Harga_Bersih"] - wf_rep["yhat_naive"]) / wf_rep["Harga_Bersih"]) * 100
+                    wf_rep["XGB_MAE"] = np.abs(wf_rep["Harga_Bersih"] - wf_rep["yhat"])
+                    wf_rep["Naive_MAE"] = np.abs(wf_rep["Harga_Bersih"] - wf_rep["yhat_naive"])
+
+                    w1, w2, w3, w4 = st.columns(4)
+                    w1.metric("Walk-Forward XGB APE", f"{wf_rep['XGB_APE_%'].mean():.2f}%")
+                    w2.metric("Walk-Forward Naive APE", f"{wf_rep['Naive_APE_%'].mean():.2f}%")
+                    w3.metric("Walk-Forward XGB MAE", f"Rp {int(round(wf_rep['XGB_MAE'].mean())):,}")
+                    w4.metric("Walk-Forward Naive MAE", f"Rp {int(round(wf_rep['Naive_MAE'].mean())):,}")
+
+                    cutoff_summary = (
+                        wf_rep.groupby("Cutoff", as_index=False)[["XGB_APE_%", "Naive_APE_%", "XGB_MAE", "Naive_MAE"]]
+                        .mean()
+                        .round(2)
+                    )
+                    st.dataframe(cutoff_summary, use_container_width=True)
+
+                    fig_wf = go.Figure()
+                    fig_wf.add_trace(go.Scatter(x=wf_sub["Tanggal"], y=wf_sub["Harga_Bersih"], mode='markers+lines', name='Aktual (Gabungan)', line=dict(color='#00BFFF')))
+                    fig_wf.add_trace(go.Scatter(x=wf_sub["Tanggal"], y=wf_sub["yhat"], mode='markers', name='XGBoost Direct Diff', marker=dict(color='green', symbol='diamond')))
+                    fig_wf.add_trace(go.Scatter(x=wf_sub["Tanggal"], y=wf_sub["yhat_naive"], mode='markers', name='Naive Baseline', marker=dict(color='gray', symbol='x')))
+                    fig_wf.update_layout(
+                        title=f"Walk-Forward Backtest 2026 - {selected_commodity} (Semua Pasar Gabungan)",
+                        xaxis_title="Tanggal",
+                        yaxis_title=f"Harga (Rp / {unit_label})",
+                        yaxis=dict(rangemode="tozero"),
+                        template="plotly_white"
+                    )
+                    st.plotly_chart(fig_wf, use_container_width=True)
+                else:
+                    st.info("Belum ada baris laporan riil pada hasil walk-forward untuk komoditas ini.")
             else:
-                st.info("Belum ada cukup data aktual pasca-deployment (sejak 30 Juni 2026) untuk diuji akurasinya. Harap tunggu scraping cron harian berjalan.")
+                st.info("Berkas `data/walkforward_backtest.csv` belum tersedia. Jalankan `python update_harian.py --forecast-only` untuk membuatnya.")
     else:
-        st.warning("Data historis terlalu sedikit untuk melakukan peramalan (minimal dibutuhkan 100 hari data).")
+        st.warning("Data peramalan belum tersedia untuk pasangan komoditas dan pasar ini.")
 
 # ==========================================
 # HALAMAN 4: DISPARITAS & KORELASI PASAR
@@ -833,210 +773,179 @@ elif page == "Disparitas & Korelasi Pasar":
         st.warning("Data tidak cukup untuk melakukan analisis disparitas.")
 
 # ==========================================
-# ==========================================
 # HALAMAN 5: KUALITAS DATA
 # ==========================================
 elif page == "Kualitas Data":
     st.title("Kualitas Data dan Audit Pipeline")
     st.info(status_data_text)
-    st.write("Ringkasan kualitas data hasil scraping, pembersihan anomali, resampling harian, dan imputasi harga.")
+    st.write("Ringkasan kualitas data hasil scraping, karantina non-pangan/anomali batch, deteksi outlier, resampling harian, dan Audit Trail.")
 
-    raw_df = pd.read_csv(DATA_FILE)
-    raw_df["Tanggal"] = pd.to_datetime(raw_df["Tanggal"])
-
-    total_raw = len(raw_df)
+    total_raw = len(df_raw_actual)
     total_clean = len(df)
+    total_reported = int(df["Is_Reported"].sum()) if "Is_Reported" in df.columns else total_raw
     total_imputed = int(df["Is_Imputed"].sum())
-    rasio_imputasi = (total_imputed / total_clean * 100) if total_clean else 0.0
-    total_resampled = max(total_clean - total_raw, 0)
+    rasio_imputasi_reported = (total_imputed / total_reported * 100) if total_reported else 0.0
+    total_gap_filled = max(total_clean - total_reported, 0)
+    quar_count = len(pd.read_csv(QUARANTINE_FILE)) if QUARANTINE_FILE.exists() else 0
 
-    col1, col2, col3, col4 = st.columns(4)
-    col1.metric("Baris Mentah", f"{total_raw:,}")
-    col2.metric("Baris Setelah Resampling", f"{total_clean:,}")
-    col3.metric("Baris Tambahan Ffill", f"{total_resampled:,}")
-    col4.metric("Rasio Imputasi", f"{rasio_imputasi:.2f}%")
+    col1, col2, col3, col4, col5 = st.columns(5)
+    col1.metric("Baris Master Mentah", f"{total_raw:,}")
+    col2.metric("Laporan Pangan Valid", f"{total_reported:,}")
+    col3.metric("Baris Resampling Celah", f"{total_gap_filled:,}")
+    col4.metric("Anomali Dikoreksi", f"{total_imputed:,}", delta=f"{rasio_imputasi_reported:.2f}% dr laporan", delta_color="off")
+    col5.metric("Dikarantina (Non-Pangan/Batch)", f"{quar_count:,}")
+
+    if "Anomaly_Reason" in df.columns:
+        st.subheader("Distribusi Penyebab Koreksi Anomali")
+        reason_df = (
+            df[df["Is_Imputed"]]["Anomaly_Reason"]
+            .value_counts()
+            .rename_axis("Anomaly_Reason")
+            .reset_index(name="Jumlah_Baris")
+        )
+        if not reason_df.empty:
+            st.dataframe(reason_df, use_container_width=True)
 
     st.subheader("Kualitas Data per Pasar")
-    
-    # Hitung kelengkapan data mentah secara teoritis per pasar
     stats_list = []
-    for market in df["Pasar"].unique():
+    for market in sorted(df["Pasar"].unique()):
         df_m = df[df["Pasar"] == market]
-        # Cari data mentah aktual yang dilaporkan untuk pasar ini
-        raw_m = df_raw_actual[df_raw_actual["Pasar"] == market]
-        
-        # Kelengkapan mentah = (jumlah baris mentah unik di komoditas & tanggal / total baris bersih) * 100
-        # Di mana total baris bersih adalah total data setelah resampling ffill
-        # Untuk menyederhanakan dan mencocokkan nilai persis di UI:
-        # Kelengkapan_Mentah_% = (Baris_Mentah / Jumlah_Baris_Clean) * 100
         baris_clean = len(df_m)
-        
-        # Hitung jumlah baris mentah unik
-        # Dapatkan irisan dari df_raw_actual yang ada di df_m untuk pasar ini
-        # Karena kita ingin membandingkan data mentah yang ada di master_historis_pangan_cirebon.csv
-        # Let's count actual raw rows for this market
-        baris_mentah = len(raw_df[raw_df["Pasar"] == market])
-        
+        baris_reported = int(df_m["Is_Reported"].sum()) if "Is_Reported" in df_m.columns else len(df_raw_actual[df_raw_actual["Pasar"] == market])
         imputed_m = int(df_m["Is_Imputed"].sum())
-        rasio_imp = (imputed_m / baris_clean * 100) if baris_clean else 0.0
-        kelengkapan = (baris_mentah / baris_clean * 100) if baris_clean else 0.0
-        
-        # Mendapatkan Tanggal Awal dan Akhir
+        rasio_imp = (imputed_m / baris_reported * 100) if baris_reported else 0.0
+        kelengkapan = (baris_reported / baris_clean * 100) if baris_clean else 0.0
         tgl_awal = df_m["Tanggal"].min()
         tgl_akhir = df_m["Tanggal"].max()
-        
+
         stats_list.append({
             "Pasar": market,
-            "Baris_Mentah": baris_mentah,
+            "Laporan_Riil": baris_reported,
             "Jumlah_Baris_Clean": baris_clean,
-            "Kelengkapan_Mentah_%": f"{kelengkapan:.2f}%",
+            "Kelengkapan_Riil_%": f"{kelengkapan:.2f}%",
             "Tanggal_Awal": tgl_awal.strftime("%Y-%m-%d") if not pd.isnull(tgl_awal) else "N/A",
             "Tanggal_Akhir": tgl_akhir.strftime("%Y-%m-%d") if not pd.isnull(tgl_akhir) else "N/A",
             "Jumlah_Komoditas": df_m["Komoditas"].nunique(),
-            "Jumlah_Imputasi": imputed_m,
-            "Rasio_Imputasi_%": f"{rasio_imp:.2f}%",
+            "Jumlah_Koreksi": imputed_m,
+            "Rasio_Koreksi_%": f"{rasio_imp:.2f}%",
             "val_imputation": imputed_m
         })
-        
+
     df_stats = pd.DataFrame(stats_list)
-    st.dataframe(df_stats.drop(columns=["val_imputation"]))
-    
-    st.subheader("Jumlah Imputasi Harga per Pasar")
+    st.dataframe(df_stats.drop(columns=["val_imputation"]), use_container_width=True)
+
+    st.subheader("Jumlah Koreksi Anomali Harga per Pasar")
     fig_imp = go.Figure(data=go.Bar(
         x=df_stats["Pasar"],
         y=df_stats["val_imputation"],
-        marker=dict(color='#1f77b4') # Warna biru sesuai screenshot lama
+        marker=dict(color='#1f77b4')
     ))
     fig_imp.update_layout(
         xaxis_title="Pasar",
-        yaxis_title="Jumlah Imputasi"
+        yaxis_title="Jumlah Koreksi Anomali"
     )
     st.plotly_chart(fig_imp, use_container_width=True)
-    
+
     st.subheader("Komoditas dengan Anomali Terbanyak")
-    # Kelompokkan komoditas dengan jumlah anomali terbanyak
     anomaly_comm = []
     for comm in df["Komoditas"].unique():
         df_c = df[df["Komoditas"] == comm]
         total_imp = int(df_c["Is_Imputed"].sum())
         if total_imp > 0:
-            # Cari pasar terdampak (jumlah pasar unik yang memiliki imputasi)
-            markets_affected = df_c[df_c["Is_Imputed"] == True]["Pasar"].nunique()
-            # Tanggal terakhir terdeteksi
-            last_date = df_c[df_c["Is_Imputed"] == True]["Tanggal"].max()
-            
+            markets_affected = df_c[df_c["Is_Imputed"]]["Pasar"].nunique()
+            last_date = df_c[df_c["Is_Imputed"]]["Tanggal"].max()
             anomaly_comm.append({
                 "Komoditas": comm,
-                "Jumlah_Imputasi": total_imp,
+                "Unit": str(df_c["Unit"].iloc[0]) if "Unit" in df_c.columns else "per_kg",
+                "Jumlah_Koreksi": total_imp,
                 "Pasar_Terdampak": markets_affected,
                 "Tanggal_Terakhir": last_date.strftime("%Y-%m-%d") if not pd.isnull(last_date) else "N/A"
             })
     if anomaly_comm:
-        df_anomaly = pd.DataFrame(anomaly_comm).sort_values("Jumlah_Imputasi", ascending=False).head(10)
-        st.dataframe(df_anomaly)
+        df_anomaly = pd.DataFrame(anomaly_comm).sort_values("Jumlah_Koreksi", ascending=False).head(10)
+        st.dataframe(df_anomaly, use_container_width=True)
     else:
         st.info("Tidak ada data anomali terdeteksi.")
-        
+
     st.subheader("Catatan Audit Trail Imputasi Terbaru")
-    st.write("Daftar data harga pasar terbaru yang diidentifikasi sebagai anomali (outlier) dan diperbaiki secara otomatis oleh sistem:")
-    
-    # Hanya ambil baris data terimputasi yang memiliki Harga_Original (bukan hasil resampling harian kosong)
-    # ATAU jika Harga_Bersih bernilai valid (bukan NaN/None)
-    df_imputed = df[(df["Is_Imputed"] == True) & (df["Harga_Bersih"].notnull())].copy()
+    st.write("Daftar 50 anomali (outlier) terbaru beserta nilai asli sebelum pembersihan dan alasan koreksinya:")
+
+    df_imputed = df[(df["Is_Imputed"]) & (df["Harga_Bersih"].notnull())].copy()
     if not df_imputed.empty:
         df_imputed_sorted = df_imputed.sort_values("Tanggal", ascending=False).head(50)
-        
-        # Merge dengan data mentah aktual untuk mengambil Harga_Original fisik jika dilaporkan
-        df_audit = pd.merge(
-            df_imputed_sorted,
-            df_raw_actual,
-            on=["Tanggal", "Pasar", "Komoditas"],
-            how="left"
-        )
-        
-        # Kolom 'Harga' berasal dari df_raw_actual (data mentah asli).
-        # Kolom 'Harga_Original' berasal dari df (data bersih, yang mungkin sudah di-resample).
-        # Jika data mentah asli ada, tampilkan itu. Jika kosong (karena resampling), gunakan nilai baseline Harga_Original.
-        # Karena df_raw_actual dan df sama-sama memiliki kolom 'Harga' sebelum digabungkan (yaitu df_raw_actual['Harga'] dan df['Harga']),
-        # hasil merge mengganti namanya menjadi 'Harga_y' (dari df_raw_actual) dan 'Harga_x' (dari df).
-        harga_mentah_key = "Harga_y" if "Harga_y" in df_audit.columns else "Harga"
-        df_audit["Harga_Original_Display"] = df_audit[harga_mentah_key].fillna(df_audit["Harga_Original"])
-        
-        # Format harga
         df_audit_display = pd.DataFrame({
-            "Tanggal": df_audit["Tanggal"].dt.strftime("%Y-%m-%d"),
-            "Pasar": df_audit["Pasar"],
-            "Komoditas": df_audit["Komoditas"],
-            "Harga_Original": df_audit["Harga_Original_Display"],
-            "Harga_Bersih": df_audit["Harga_Bersih"]
-        })
-        
-        # Drop rows where Harga_Original is NaN/None agar tidak merusak log visualisasi
-        df_audit_display = df_audit_display.dropna(subset=["Harga_Original", "Harga_Bersih"])
-        
-        st.dataframe(df_audit_display)
+            "Tanggal": df_imputed_sorted["Tanggal"].dt.strftime("%Y-%m-%d"),
+            "Pasar": df_imputed_sorted["Pasar"],
+            "Komoditas": df_imputed_sorted["Komoditas"],
+            "Unit": df_imputed_sorted["Unit"] if "Unit" in df_imputed_sorted.columns else "per_kg",
+            "Harga_Original": df_imputed_sorted["Harga_Original"],
+            "Harga_Bersih": df_imputed_sorted["Harga_Bersih"],
+            "Anomaly_Reason": df_imputed_sorted["Anomaly_Reason"] if "Anomaly_Reason" in df_imputed_sorted.columns else "outlier",
+        }).dropna(subset=["Harga_Original", "Harga_Bersih"])
+        st.dataframe(df_audit_display, use_container_width=True)
     else:
         st.success("Tidak ada tindakan imputasi terdeteksi.")
 
-    # Bagian Baru: Kelengkapan Update Tanggal Terakhir per Pasar
     st.subheader("Kelengkapan Update Tanggal Terakhir per Pasar")
     max_date_all = df["Tanggal"].max()
     stats_dates = []
-    for market in df["Pasar"].unique():
+    for market in sorted(df["Pasar"].unique()):
         df_m = df[df["Pasar"] == market]
-        last_date = df_m["Tanggal"].max()
-        rows_last_date = len(df_m[df_m["Tanggal"] == last_date])
+        df_m_rep = df_m[df_m["Is_Reported"]] if "Is_Reported" in df_m.columns else df_m
+        last_date_clean = df_m["Tanggal"].max()
+        last_date_rep = df_m_rep["Tanggal"].max() if not df_m_rep.empty else pd.NaT
+        rows_last_date = len(df_m[df_m["Tanggal"] == last_date_clean])
         comm_total = df_m["Komoditas"].nunique()
-        status = "Terkini" if last_date == max_date_all else "Terlambat"
+        status = "Terkini" if last_date_clean == max_date_all else "Terlambat"
         stats_dates.append({
             "Pasar": market,
-            "Tanggal_Terakhir_Clean": last_date.strftime("%Y-%m-%d") if not pd.isnull(last_date) else "N/A",
+            "Laporan_Riil_Terakhir": last_date_rep.strftime("%Y-%m-%d") if not pd.isnull(last_date_rep) else "N/A",
+            "Tanggal_Terakhir_Clean": last_date_clean.strftime("%Y-%m-%d") if not pd.isnull(last_date_clean) else "N/A",
             "Baris_Tanggal_Terakhir": rows_last_date,
             "Komoditas_Total": comm_total,
             "Status": status
         })
     df_dates = pd.DataFrame(stats_dates)
-    st.dataframe(df_dates)
-    
-    # Tampilkan banner kesamaan update tanggal jika seluruh pasar sudah sinkron
+    st.dataframe(df_dates, use_container_width=True)
+
     if all(d["Status"] == "Terkini" for d in stats_dates):
-        st.success("Seluruh pasar memiliki tanggal pembaruan terbaru yang sama (setelah ffill).")
+        st.success("Seluruh pasar memiliki tanggal pembaruan terbaru yang sama pada seri aktif.")
     else:
         st.warning("Terdapat perbedaan tanggal pembaruan terakhir antarpasar.")
 
 
-elif page == "Tanya Jawab AI (Chatbot)":
-    st.title("💬 Tanya Jawab AI (Chatbot Data Pangan)")
+elif page == "Tanya Jawab AI (NLQ)":
+    st.title("💬 Tanya Jawab AI (Natural Language Query)")
     st.markdown(f"**Oleh Badar Rahman** (GitHub: [@DarRahman](https://github.com/DarRahman))")
-    st.write("Analisis data pangan Kabupaten Cirebon menggunakan model kecerdasan buatan berbasis natural language query.")
+    st.write("Analisis data pangan Kabupaten Cirebon menggunakan model kecerdasan buatan berbasis Natural Language Query (NLQ) ke Pandas.")
 
-    # Deteksi API Keys
-    env_openai_key = os.environ.get("OPENAI_API_KEY", "")
-    if not env_openai_key:
-        try:
-            with open(r"C:\Users\Pongo\.hermes\.env") as f:
-                for line in f:
-                    if "OPENAI_API_KEY" in line:
-                        env_openai_key = line.split("=")[1].strip().strip('"').strip("'")
-        except:
-            pass
-            
+    # Deteksi API Keys secara aman dari environment atau st.secrets
+    def _get_api_key(key_name: str) -> str:
+        val = os.environ.get(key_name, "").strip()
+        if not val:
+            try:
+                val = str(st.secrets.get(key_name, "")).strip()
+            except Exception:
+                val = ""
+        return val
+
+    env_openai_key = _get_api_key("OPENAI_API_KEY")
     if "sk_9router" in env_openai_key:
         env_openai_key = ""
 
-    env_groq_key = os.environ.get("GROQ_API_KEY", "")
-    env_gemini_key = os.environ.get("GEMINI_API_KEY", "")
+    env_groq_key = _get_api_key("GROQ_API_KEY")
+    env_gemini_key = _get_api_key("GEMINI_API_KEY")
 
     # Sidebar LLM Config
-    st.sidebar.subheader("Konfigurasi Chatbot")
+    st.sidebar.subheader("Konfigurasi NLQ")
     llm_provider = st.sidebar.selectbox(
-        "Pilih Provider LLM:", 
-        ["Gemini (Google)", "Groq (Llama 3.3)", "OpenAI (GPT-4o)"]
+        "Pilih Provider LLM:",
+        ["Gemini (Google)", "Groq (Llama 3.3)", "OpenAI (GPT-4o-mini)"]
     )
 
     # Pilih key default
     default_key = ""
-    if llm_provider == "OpenAI (GPT-4o)":
+    if llm_provider == "OpenAI (GPT-4o-mini)":
         default_key = env_openai_key
     elif llm_provider == "Groq (Llama 3.3)":
         default_key = env_groq_key
@@ -1044,52 +953,55 @@ elif page == "Tanya Jawab AI (Chatbot)":
         default_key = env_gemini_key
 
     api_key_input = st.sidebar.text_input(
-        "Masukkan API Key:", 
-        value=default_key, 
-        type="password", 
+        "Masukkan API Key:",
+        value=default_key,
+        type="password",
         help="Silakan masukkan API Key Anda jika tidak terdeteksi otomatis dari environment."
     )
 
-    sys_prompt = """
+    max_date_iso = tanggal_terakhir.strftime("%Y-%m-%d")
+    max_date_id = format_tanggal_indonesia(tanggal_terakhir)
+    next_day_iso = (tanggal_terakhir + pd.Timedelta(days=1)).strftime("%Y-%m-%d")
+    forecast_end_iso = (tanggal_terakhir + pd.Timedelta(days=14)).strftime("%Y-%m-%d")
+
+    sys_prompt = f"""
 Anda adalah asisten AI yang menganalisis dataset pangan Kabupaten Cirebon.
 Dataset historis disimpan dalam DataFrame pandas bernama `df`.
 Kolom yang tersedia:
 - 'Tanggal': tanggal data (format datetime64)
 - 'Pasar': nama pasar
 - 'Komoditas': nama komoditas
-- 'Harga_Bersih': harga bersih dalam rupiah (integer kelipatan 500)
+- 'Unit': satuan komoditas (per_kg, per_butir, per_liter, per_bungkus, per_kaleng, per_kotak)
+- 'Harga_Bersih': harga bersih dalam rupiah
 - 'Is_Imputed': boolean penanda data koreksi anomali
+- 'Is_Reported': boolean penanda hari laporan survei pasar riil (True) vs resampling (False)
 
 Batas Akhir Data Historis:
-- Data historis di `df` hanya tersedia sampai tanggal 2 Juli 2026.
-- PENTING: Untuk pertanyaan mengenai perkiraan harga, ramalan, atau nilai pada tanggal setelah 2 Juli 2026 (seperti 3 Juli, 4 Juli, dst.), Anda harus menggunakan fungsi peramalan `get_forecast` di bawah. Jangan memfilter df langsung karena hasilnya akan kosong (NaN).
+- Data historis di `df` tersedia sampai tanggal {max_date_id} ({max_date_iso}).
+- PENTING: Untuk pertanyaan mengenai perkiraan harga, ramalan, atau nilai pada tanggal setelah {max_date_iso} ({next_day_iso} s.d. {forecast_end_iso}), gunakan fungsi peramalan `get_forecast` di bawah. Jangan memfilter `df` langsung karena hasilnya akan kosong.
 
 Anda memiliki akses ke fungsi peramalan (forecasting) 14 hari ke depan:
-- `get_forecast(komoditas, pasar)`: melakukan peramalan Random Forest 14 hari ke depan. Mengembalikan tuple (future_pred_df, mape, mae, test_df, pred_val_df).
-  - future_pred_df adalah DataFrame dengan kolom ['Tanggal', 'Harga_Prediksi'].
-  - champion_name adalah nama model terbaik (string).
-  - best_mape adalah nilai MAPE terkecil (float).
+- `get_forecast(komoditas, pasar)`: mengembalikan hasil peramalan pre-computed **XGBoost Direct Differencing (L1)** 14 hari ke depan dalam bentuk tuple `(future_pred_df, mape, mae, val_detail_df, metrics_dict)`.
+  - `get_forecast(k, p)[0]` adalah DataFrame dengan kolom `['Tanggal', 'Harga_Prediksi']`.
+  - `get_forecast(k, p)[1]` adalah nilai MAPE validasi pada hari laporan riil (float atau NaN).
+  - `get_forecast(k, p)[2]` adalah nilai MAE validasi dalam Rupiah (float atau NaN).
 
 Tugas Anda:
-1. Jika pertanyaan membutuhkan analisis data kuantitatif dari `df` ATAU membutuhkan peramalan/prediksi harga masa depan setelah 2 Juli 2026, kembalikan HANYA satu baris kode Python yang valid dan dapat langsung dijalankan oleh `eval()` untuk mendapatkan jawaban tersebut.
+1. Jika pertanyaan membutuhkan analisis data kuantitatif dari `df` ATAU peramalan harga setelah {max_date_iso}, kembalikan HANYA satu baris ekspresi Python read-only yang valid untuk dijalankan di AST sandbox.
 Contoh:
 - Tanya: "Berapa rata-rata harga Bawang Bombay di Pasar Sumber?"
   Kembalikan: [PANDAS] df[(df['Pasar']=='Pasar Sumber') & (df['Komoditas']=='Bawang Bombay')]['Harga_Bersih'].mean()
-- Tanya: "Pasar mana yang paling murah untuk komoditas Daging Ayam Broiler pada 1 Juli 2026?"
-  Kembalikan: [PANDAS] df[(df['Komoditas']=='Daging Ayam Broiler') & (df['Tanggal']=='2026-07-01')].sort_values('Harga_Bersih').iloc[0]['Pasar']
+- Tanya: "Pasar mana yang paling murah untuk Daging Ayam Broiler pada {max_date_iso}?"
+  Kembalikan: [PANDAS] df[(df['Komoditas']=='Daging Ayam Broiler') & (df['Tanggal']=='{max_date_iso}')].sort_values('Harga_Bersih').iloc[0]['Pasar']
 - Tanya: "Bagaimana peramalan harga Beras Medium di Pasar Sumber 14 hari ke depan?"
   Kembalikan: [PANDAS] get_forecast('Beras Medium', 'Pasar Sumber')[0]
-- Tanya: "harga daging ayam broiler tanggal 4 july kira2 berapa? untuk semua pasar"
-  Kembalikan: [PANDAS] get_forecast('Daging Ayam Broiler', 'Semua Pasar (Gabungan)')[0].loc[get_forecast('Daging Ayam Broiler', 'Semua Pasar (Gabungan)')[0]['Tanggal'] == '2026-07-04', 'Harga_Prediksi'].values[0]
-- Tanya: "Apa model forecasting terbaik untuk Bawang Merah di Pasar Pasalaran?"
+- Tanya: "Perkiraan harga Daging Ayam Broiler pada {next_day_iso} untuk semua pasar berapa?"
+  Kembalikan: [PANDAS] get_forecast('Daging Ayam Broiler', 'Semua Pasar (Gabungan)')[0].loc[get_forecast('Daging Ayam Broiler', 'Semua Pasar (Gabungan)')[0]['Tanggal'] == '{next_day_iso}', 'Harga_Prediksi'].values[0]
+- Tanya: "Berapa MAPE validasi peramalan Bawang Merah di Pasar Pasalaran?"
   Kembalikan: [PANDAS] get_forecast('Bawang Merah', 'Pasar Pasalaran')[1]
 
-2. Jika pertanyaan tidak dapat dijawab dengan satu baris kode pandas/get_forecast atau merupakan obrolan biasa (seperti menyapa atau menjelaskan teori data science), kembalikan penjelasan teks biasa.
-Contoh:
-- Tanya: "Apa itu RAG?"
-  Kembalikan: [TEXT] RAG adalah metode ujian buka buku untuk AI...
-
-Format Output wajib dimulai dengan [PANDAS] diikuti baris kode tunggal, atau [TEXT] diikuti penjelasan teks biasa. Jangan menyertakan penjelasan tambahan jika menggunakan format [PANDAS].
+2. Jika pertanyaan tidak dapat dijawab dengan satu baris kode pandas/get_forecast atau merupakan obrolan biasa, kembalikan penjelasan teks biasa.
+Format Output wajib dimulai dengan [PANDAS] diikuti satu baris ekspresi tunggal, atau [TEXT] diikuti penjelasan teks biasa.
 """
 
     def call_llm(provider, api_key, prompt):
@@ -1106,7 +1018,7 @@ Format Output wajib dimulai dengan [PANDAS] diikuti baris kode tunggal, atau [TE
                 return res['candidates'][0]['content']['parts'][0]['text']
             else:
                 raise Exception(f"Gemini API Error {r.status_code}: {r.text}")
-                
+
         elif provider == "Groq (Llama 3.3)":
             url = "https://api.groq.com/openai/v1/chat/completions"
             headers = {
@@ -1124,8 +1036,8 @@ Format Output wajib dimulai dengan [PANDAS] diikuti baris kode tunggal, atau [TE
                 return res['choices'][0]['message']['content']
             else:
                 raise Exception(f"Groq API Error {r.status_code}: {r.text}")
-                
-        elif provider == "OpenAI (GPT-4o)":
+
+        elif provider == "OpenAI (GPT-4o-mini)":
             url = "https://api.openai.com/v1/chat/completions"
             headers = {
                 "Authorization": f"Bearer {api_key}",
@@ -1148,15 +1060,15 @@ Format Output wajib dimulai dengan [PANDAS] diikuti baris kode tunggal, atau [TE
     else:
         st.info("API Key terdeteksi. AI siap menjawab pertanyaan Anda.")
         user_query = st.text_input("Ketik pertanyaan Anda tentang data pangan Cirebon:")
-        
+
         if st.button("Kirim"):
             if user_query:
                 with st.spinner("AI sedang memproses pertanyaan..."):
                     try:
-                        markets_str = ", ".join(list(df["Pasar"].unique()))
-                        commodities_str = ", ".join(list(df["Komoditas"].unique()[:10]))
-                        
-                        prompt_full = f"{sys_prompt}\n\nKonteks:\n- Pasar yang tersedia: {markets_str}\n- Contoh komoditas: {commodities_str}\n\nPertanyaan User: {user_query}"
+                        markets_str = ", ".join(sorted(df["Pasar"].unique().tolist()) + ["Semua Pasar (Gabungan)"])
+                        commodities_str = ", ".join(sorted(df["Komoditas"].unique().tolist()))
+
+                        prompt_full = f"{sys_prompt}\n\nKonteks:\n- Pasar yang tersedia: {markets_str}\n- Daftar lengkap komoditas ({df['Komoditas'].nunique()} item): {commodities_str}\n\nPertanyaan User: {user_query}"
                         
                         raw_response = call_llm(llm_provider, api_key_input, prompt_full)
                         raw_response = raw_response.strip()
@@ -1164,8 +1076,14 @@ Format Output wajib dimulai dengan [PANDAS] diikuti baris kode tunggal, atau [TE
                         # Parsing response
                         if raw_response.startswith("[PANDAS]"):
                             code_to_eval = raw_response.replace("[PANDAS]", "").strip()
-                            # Eksekusi kode
-                            result = eval(code_to_eval, {"df": df, "pd": pd, "np": np, "get_forecast": lambda c, m: get_forecast_precalculated(c, m, df)})
+
+                            # Eksekusi kode di dalam AST sandbox read-only (nlq_sandbox.py)
+                            result = validate_and_eval(code_to_eval, {
+                                "df": df,
+                                "pd": pd,
+                                "np": np,
+                                "get_forecast": lambda c, m: get_forecast_precalculated(c, m, df)
+                            })
                             
                             st.success("Query Data Sukses!")
                             st.write("**Kode Pandas yang Dijalankan AI:**")
