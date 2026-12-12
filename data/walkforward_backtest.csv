@@ -41,20 +41,20 @@ Cutoff,Tanggal,Pasar,Komoditas,Harga_Bersih,yhat,yhat_naive,Is_Reported
 2026-10-15,2026-10-27,Semua Pasar (Gabungan),Bawang Bombay,34285.71428571428,35000.0,35000.0,True
 2026-10-15,2026-10-28,Semua Pasar (Gabungan),Bawang Bombay,34714.28571428572,35000.0,35000.0,True
 2026-10-15,2026-10-29,Semua Pasar (Gabungan),Bawang Bombay,35142.857142857145,35000.0,35000.0,True
-2026-11-27,2026-11-28,Semua Pasar (Gabungan),Bawang Bombay,35428.57142857143,35000.0,35500.0,True
-2026-11-27,2026-11-29,Semua Pasar (Gabungan),Bawang Bombay,35428.57142857143,35000.0,35500.0,True
-2026-11-27,2026-11-30,Semua Pasar (Gabungan),Bawang Bombay,35428.57142857143,35000.0,35500.0,True
-2026-11-27,2026-12-01,Semua Pasar (Gabungan),Bawang Bombay,35500.0,35000.0,35500.0,True
-2026-11-27,2026-12-02,Semua Pasar (Gabungan),Bawang Bombay,35642.857142857145,35000.0,35500.0,True
-2026-11-27,2026-12-03,Semua Pasar (Gabungan),Bawang Bombay,35714.28571428572,35000.0,35500.0,True
-2026-11-27,2026-12-04,Semua Pasar (Gabungan),Bawang Bombay,35714.28571428572,35000.0,35500.0,True
-2026-11-27,2026-12-05,Semua Pasar (Gabungan),Bawang Bombay,35714.28571428572,35000.0,35500.0,True
-2026-11-27,2026-12-06,Semua Pasar (Gabungan),Bawang Bombay,35714.28571428572,35000.0,35500.0,True
-2026-11-27,2026-12-07,Semua Pasar (Gabungan),Bawang Bombay,35428.57142857143,35000.0,35500.0,True
-2026-11-27,2026-12-08,Semua Pasar (Gabungan),Bawang Bombay,35428.57142857143,35000.0,35500.0,True
-2026-11-27,2026-12-09,Semua Pasar (Gabungan),Bawang Bombay,35428.57142857143,35000.0,35500.0,True
-2026-11-27,2026-12-10,Semua Pasar (Gabungan),Bawang Bombay,35428.57142857143,35000.0,35500.0,True
-2026-11-27,2026-12-11,Semua Pasar (Gabungan),Bawang Bombay,35428.57142857143,35000.0,35500.0,True
+2026-11-27,2026-11-28,Semua Pasar (Gabungan),Bawang Bombay,35428.57142857143,35500.0,35500.0,True
+2026-11-27,2026-11-29,Semua Pasar (Gabungan),Bawang Bombay,35428.57142857143,35500.0,35500.0,True
+2026-11-27,2026-11-30,Semua Pasar (Gabungan),Bawang Bombay,35428.57142857143,35500.0,35500.0,True
+2026-11-27,2026-12-01,Semua Pasar (Gabungan),Bawang Bombay,35500.0,35500.0,35500.0,True
+2026-11-27,2026-12-02,Semua Pasar (Gabungan),Bawang Bombay,35642.857142857145,35500.0,35500.0,True
+2026-11-27,2026-12-03,Semua Pasar (Gabungan),Bawang Bombay,35714.28571428572,35500.0,35500.0,True
+2026-11-27,2026-12-04,Semua Pasar (Gabungan),Bawang Bombay,35714.28571428572,35500.0,35500.0,True
+2026-11-27,2026-12-05,Semua Pasar (Gabungan),Bawang Bombay,35714.28571428572,35500.0,35500.0,True
+2026-11-27,2026-12-06,Semua Pasar (Gabungan),Bawang Bombay,35714.28571428572,35500.0,35500.0,True
+2026-11-27,2026-12-07,Semua Pasar (Gabungan),Bawang Bombay,35428.57142857143,35500.0,35500.0,True
+2026-11-27,2026-12-08,Semua Pasar (Gabungan),Bawang Bombay,35428.57142857143,35500.0,35500.0,True
+2026-11-27,2026-12-09,Semua Pasar (Gabungan),Bawang Bombay,35428.57142857143,35500.0,35500.0,True
+2026-11-27,2026-12-10,Semua Pasar (Gabungan),Bawang Bombay,35428.57142857143,35500.0,35500.0,True
+2026-11-27,2026-12-11,Semua Pasar (Gabungan),Bawang Bombay,35428.57142857143,35500.0,35500.0,True
 2026-07-15,2026-07-16,Semua Pasar (Gabungan),Bawang Merah,36714.28571428572,35000.0,36000.0,True
 2026-07-15,2026-07-17,Semua Pasar (Gabungan),Bawang Merah,36500.0,35000.0,36000.0,True
 2026-07-15,2026-07-18,Semua Pasar (Gabungan),Bawang Merah,36357.142857142855,35000.0,36000.0,True
@@ -73,15 +73,15 @@ Cutoff,Tanggal,Pasar,Komoditas,Harga_Bersih,yhat,yhat_naive,Is_Reported
 2026-08-30,2026-09-01,Semua Pasar (Gabungan),Bawang Merah,26071.428571428572,26000.0,26500.0,True
 2026-08-30,2026-09-02,Semua Pasar (Gabungan),Bawang Merah,25571.428571428572,26000.0,26500.0,True
 2026-08-30,2026-09-03,Semua Pasar (Gabungan),Bawang Merah,26428.571428571428,26000.0,26500.0,True
-2026-08-30,2026-09-04,Semua Pasar (Gabungan),Bawang Merah,26857.14285714286,26000.0,26500.0,True
-2026-08-30,2026-09-05,Semua Pasar (Gabungan),Bawang Merah,26571.428571428572,26000.0,26500.0,True
-2026-08-30,2026-09-06,Semua Pasar (Gabungan),Bawang Merah,26571.428571428572,26000.0,26500.0,True
-2026-08-30,2026-09-07,Semua Pasar (Gabungan),Bawang Merah,27000.0,26000.0,26500.0,True
+2026-08-30,2026-09-04,Semua Pasar (Gabungan),Bawang Merah,26857.14285714286,25500.0,26500.0,True
+2026-08-30,2026-09-05,Semua Pasar (Gabungan),Bawang Merah,26571.428571428572,25500.0,26500.0,True
+2026-08-30,2026-09-06,Semua Pasar (Gabungan),Bawang Merah,26571.428571428572,25500.0,26500.0,True
+2026-08-30,2026-09-07,Semua Pasar (Gabungan),Bawang Merah,27000.0,25500.0,26500.0,True
 2026-08-30,2026-09-08,Semua Pasar (Gabungan),Bawang Merah,27000.0,26000.0,26500.0,True
-2026-08-30,2026-09-09,Semua Pasar (Gabungan),Bawang Merah,26142.85714285714,26000.0,26500.0,True
+2026-08-30,2026-09-09,Semua Pasar (Gabungan),Bawang Merah,26142.85714285714,25500.0,26500.0,True
 2026-08-30,2026-09-10,Semua Pasar (Gabungan),Bawang Merah,27571.428571428572,26000.0,26500.0,True
-2026-08-30,2026-09-11,Semua Pasar (Gabungan),Bawang Merah,27000.0,26000.0,26500.0,True
-2026-08-30,2026-09-12,Semua Pasar (Gabungan),Bawang Merah,27285.714285714286,26000.0,26500.0,True
+2026-08-30,2026-09-11,Semua Pasar (Gabungan),Bawang Merah,27000.0,25500.0,26500.0,True
+2026-08-30,2026-09-12,Semua Pasar (Gabungan),Bawang Merah,27285.714285714286,25500.0,26500.0,True
 2026-08-30,2026-09-13,Semua Pasar (Gabungan),Bawang Merah,27285.714285714286,26000.0,26500.0,True
 2026-10-15,2026-10-16,Semua Pasar (Gabungan),Bawang Merah,29714.285714285714,30000.0,29500.0,True
 2026-10-15,2026-10-17,Semua Pasar (Gabungan),Bawang Merah,29714.285714285714,30000.0,29500.0,True
@@ -97,20 +97,20 @@ Cutoff,Tanggal,Pasar,Komoditas,Harga_Bersih,yhat,yhat_naive,Is_Reported
 2026-10-15,2026-10-27,Semua Pasar (Gabungan),Bawang Merah,29714.285714285714,30000.0,29500.0,True
 2026-10-15,2026-10-28,Semua Pasar (Gabungan),Bawang Merah,29714.285714285714,30000.0,29500.0,True
 2026-10-15,2026-10-29,Semua Pasar (Gabungan),Bawang Merah,29714.285714285714,30000.0,29500.0,True
-2026-11-27,2026-11-28,Semua Pasar (Gabungan),Bawang Merah,32000.0,32000.0,31500.0,True
-2026-11-27,2026-11-29,Semua Pasar (Gabungan),Bawang Merah,32000.0,32000.0,31500.0,True
-2026-11-27,2026-11-30,Semua Pasar (Gabungan),Bawang Merah,31428.571428571428,32000.0,31500.0,True
-2026-11-27,2026-12-01,Semua Pasar (Gabungan),Bawang Merah,32285.714285714286,32000.0,31500.0,True
-2026-11-27,2026-12-02,Semua Pasar (Gabungan),Bawang Merah,32285.714285714286,32000.0,31500.0,True
-2026-11-27,2026-12-03,Semua Pasar (Gabungan),Bawang Merah,32428.571428571428,32000.0,31500.0,True
-2026-11-27,2026-12-04,Semua Pasar (Gabungan),Bawang Merah,33000.0,32000.0,31500.0,True
-2026-11-27,2026-12-05,Semua Pasar (Gabungan),Bawang Merah,33000.0,32000.0,31500.0,True
-2026-11-27,2026-12-06,Semua Pasar (Gabungan),Bawang Merah,33000.0,32000.0,31500.0,True
-2026-11-27,2026-12-07,Semua Pasar (Gabungan),Bawang Merah,33000.0,32000.0,31500.0,True
-2026-11-27,2026-12-08,Semua Pasar (Gabungan),Bawang Merah,33000.0,32000.0,31500.0,True
-2026-11-27,2026-12-09,Semua Pasar (Gabungan),Bawang Merah,33714.28571428572,32000.0,31500.0,True
-2026-11-27,2026-12-10,Semua Pasar (Gabungan),Bawang Merah,32714.285714285714,32000.0,31500.0,True
-2026-11-27,2026-12-11,Semua Pasar (Gabungan),Bawang Merah,32714.285714285714,32000.0,31500.0,True
+2026-11-27,2026-11-28,Semua Pasar (Gabungan),Bawang Merah,32000.0,31500.0,31500.0,True
+2026-11-27,2026-11-29,Semua Pasar (Gabungan),Bawang Merah,32000.0,31500.0,31500.0,True
+2026-11-27,2026-11-30,Semua Pasar (Gabungan),Bawang Merah,31428.571428571428,31500.0,31500.0,True
+2026-11-27,2026-12-01,Semua Pasar (Gabungan),Bawang Merah,32285.714285714286,31500.0,31500.0,True
+2026-11-27,2026-12-02,Semua Pasar (Gabungan),Bawang Merah,32285.714285714286,31500.0,31500.0,True
+2026-11-27,2026-12-03,Semua Pasar (Gabungan),Bawang Merah,32428.571428571428,31500.0,31500.0,True
+2026-11-27,2026-12-04,Semua Pasar (Gabungan),Bawang Merah,33000.0,31500.0,31500.0,True
+2026-11-27,2026-12-05,Semua Pasar (Gabungan),Bawang Merah,33000.0,31500.0,31500.0,True
+2026-11-27,2026-12-06,Semua Pasar (Gabungan),Bawang Merah,33000.0,31500.0,31500.0,True
+2026-11-27,2026-12-07,Semua Pasar (Gabungan),Bawang Merah,33000.0,31500.0,31500.0,True
+2026-11-27,2026-12-08,Semua Pasar (Gabungan),Bawang Merah,33000.0,31500.0,31500.0,True
+2026-11-27,2026-12-09,Semua Pasar (Gabungan),Bawang Merah,33714.28571428572,31500.0,31500.0,True
+2026-11-27,2026-12-10,Semua Pasar (Gabungan),Bawang Merah,32714.285714285714,31500.0,31500.0,True
+2026-11-27,2026-12-11,Semua Pasar (Gabungan),Bawang Merah,32714.285714285714,31500.0,31500.0,True
 2026-07-15,2026-07-16,Semua Pasar (Gabungan),Bawang Putih,39714.28571428572,39500.0,39500.0,True
 2026-07-15,2026-07-17,Semua Pasar (Gabungan),Bawang Putih,39500.0,39500.0,39500.0,True
 2026-07-15,2026-07-18,Semua Pasar (Gabungan),Bawang Putih,39500.0,39500.0,39500.0,True
@@ -559,76 +559,76 @@ Cutoff,Tanggal,Pasar,Komoditas,Harga_Bersih,yhat,yhat_naive,Is_Reported
 2026-11-27,2026-12-09,Semua Pasar (Gabungan),Buncis,20000.0,19500.0,19500.0,True
 2026-11-27,2026-12-10,Semua Pasar (Gabungan),Buncis,20000.0,19500.0,19500.0,True
 2026-11-27,2026-12-11,Semua Pasar (Gabungan),Buncis,20000.0,19500.0,19500.0,True
-2026-07-15,2026-07-16,Semua Pasar (Gabungan),Cabe Hijau,23300.0,23000.0,23500.0,True
-2026-07-15,2026-07-17,Semua Pasar (Gabungan),Cabe Hijau,23300.0,23000.0,23500.0,True
-2026-07-15,2026-07-18,Semua Pasar (Gabungan),Cabe Hijau,23300.0,23000.0,23500.0,True
+2026-07-15,2026-07-16,Semua Pasar (Gabungan),Cabe Hijau,23300.0,23500.0,23500.0,True
+2026-07-15,2026-07-17,Semua Pasar (Gabungan),Cabe Hijau,23300.0,23500.0,23500.0,True
+2026-07-15,2026-07-18,Semua Pasar (Gabungan),Cabe Hijau,23300.0,23500.0,23500.0,True
 2026-07-15,2026-07-19,Semua Pasar (Gabungan),Cabe Hijau,23300.0,23000.0,23500.0,True
-2026-07-15,2026-07-20,Semua Pasar (Gabungan),Cabe Hijau,23300.0,23000.0,23500.0,True
-2026-07-15,2026-07-21,Semua Pasar (Gabungan),Cabe Hijau,23400.0,23000.0,23500.0,True
-2026-07-15,2026-07-22,Semua Pasar (Gabungan),Cabe Hijau,23400.0,23000.0,23500.0,True
-2026-07-15,2026-07-23,Semua Pasar (Gabungan),Cabe Hijau,23400.0,23000.0,23500.0,True
-2026-07-15,2026-07-24,Semua Pasar (Gabungan),Cabe Hijau,23400.0,23000.0,23500.0,True
-2026-07-15,2026-07-25,Semua Pasar (Gabungan),Cabe Hijau,22600.0,23000.0,23500.0,True
+2026-07-15,2026-07-20,Semua Pasar (Gabungan),Cabe Hijau,23300.0,23500.0,23500.0,True
+2026-07-15,2026-07-21,Semua Pasar (Gabungan),Cabe Hijau,23400.0,23500.0,23500.0,True
+2026-07-15,2026-07-22,Semua Pasar (Gabungan),Cabe Hijau,23400.0,23500.0,23500.0,True
+2026-07-15,2026-07-23,Semua Pasar (Gabungan),Cabe Hijau,23400.0,23500.0,23500.0,True
+2026-07-15,2026-07-24,Semua Pasar (Gabungan),Cabe Hijau,23400.0,23500.0,23500.0,True
+2026-07-15,2026-07-25,Semua Pasar (Gabungan),Cabe Hijau,22600.0,23500.0,23500.0,True
 2026-07-15,2026-07-26,Semua Pasar (Gabungan),Cabe Hijau,22600.0,23000.0,23500.0,True
-2026-07-15,2026-07-27,Semua Pasar (Gabungan),Cabe Hijau,22600.0,23000.0,23500.0,True
-2026-07-15,2026-07-28,Semua Pasar (Gabungan),Cabe Hijau,22600.0,23000.0,23500.0,True
-2026-07-15,2026-07-29,Semua Pasar (Gabungan),Cabe Hijau,22600.0,23000.0,23500.0,True
-2026-08-30,2026-08-31,Semua Pasar (Gabungan),Cabe Hijau,24400.0,24000.0,24500.0,True
-2026-08-30,2026-09-01,Semua Pasar (Gabungan),Cabe Hijau,24400.0,24000.0,24500.0,True
-2026-08-30,2026-09-02,Semua Pasar (Gabungan),Cabe Hijau,24300.0,24000.0,24500.0,True
-2026-08-30,2026-09-03,Semua Pasar (Gabungan),Cabe Hijau,23800.0,24000.0,24500.0,True
-2026-08-30,2026-09-04,Semua Pasar (Gabungan),Cabe Hijau,23800.0,24000.0,24500.0,True
-2026-08-30,2026-09-05,Semua Pasar (Gabungan),Cabe Hijau,23600.0,24000.0,24500.0,True
+2026-07-15,2026-07-27,Semua Pasar (Gabungan),Cabe Hijau,22600.0,23500.0,23500.0,True
+2026-07-15,2026-07-28,Semua Pasar (Gabungan),Cabe Hijau,22600.0,23500.0,23500.0,True
+2026-07-15,2026-07-29,Semua Pasar (Gabungan),Cabe Hijau,22600.0,23500.0,23500.0,True
+2026-08-30,2026-08-31,Semua Pasar (Gabungan),Cabe Hijau,24400.0,24500.0,24500.0,True
+2026-08-30,2026-09-01,Semua Pasar (Gabungan),Cabe Hijau,24400.0,24500.0,24500.0,True
+2026-08-30,2026-09-02,Semua Pasar (Gabungan),Cabe Hijau,24300.0,24500.0,24500.0,True
+2026-08-30,2026-09-03,Semua Pasar (Gabungan),Cabe Hijau,23800.0,24500.0,24500.0,True
+2026-08-30,2026-09-04,Semua Pasar (Gabungan),Cabe Hijau,23800.0,24500.0,24500.0,True
+2026-08-30,2026-09-05,Semua Pasar (Gabungan),Cabe Hijau,23600.0,24500.0,24500.0,True
 2026-08-30,2026-09-06,Semua Pasar (Gabungan),Cabe Hijau,23600.0,24000.0,24500.0,True
-2026-08-30,2026-09-07,Semua Pasar (Gabungan),Cabe Hijau,24200.0,24000.0,24500.0,True
-2026-08-30,2026-09-08,Semua Pasar (Gabungan),Cabe Hijau,23400.0,24000.0,24500.0,True
-2026-08-30,2026-09-09,Semua Pasar (Gabungan),Cabe Hijau,23800.0,24000.0,24500.0,True
-2026-08-30,2026-09-10,Semua Pasar (Gabungan),Cabe Hijau,25000.0,24000.0,24500.0,True
-2026-08-30,2026-09-11,Semua Pasar (Gabungan),Cabe Hijau,24600.0,24000.0,24500.0,True
-2026-08-30,2026-09-12,Semua Pasar (Gabungan),Cabe Hijau,24600.0,24000.0,24500.0,True
+2026-08-30,2026-09-07,Semua Pasar (Gabungan),Cabe Hijau,24200.0,24500.0,24500.0,True
+2026-08-30,2026-09-08,Semua Pasar (Gabungan),Cabe Hijau,23400.0,24500.0,24500.0,True
+2026-08-30,2026-09-09,Semua Pasar (Gabungan),Cabe Hijau,23800.0,24500.0,24500.0,True
+2026-08-30,2026-09-10,Semua Pasar (Gabungan),Cabe Hijau,25000.0,24500.0,24500.0,True
+2026-08-30,2026-09-11,Semua Pasar (Gabungan),Cabe Hijau,24600.0,24500.0,24500.0,True
+2026-08-30,2026-09-12,Semua Pasar (Gabungan),Cabe Hijau,24600.0,24500.0,24500.0,True
 2026-08-30,2026-09-13,Semua Pasar (Gabungan),Cabe Hijau,24600.0,24000.0,24500.0,True
 2026-10-15,2026-10-16,Semua Pasar (Gabungan),Cabe Hijau,20600.0,21500.0,21000.0,True
 2026-10-15,2026-10-17,Semua Pasar (Gabungan),Cabe Hijau,21000.0,21500.0,21000.0,True
-2026-10-15,2026-10-18,Semua Pasar (Gabungan),Cabe Hijau,21000.0,21500.0,21000.0,True
+2026-10-15,2026-10-18,Semua Pasar (Gabungan),Cabe Hijau,21000.0,21000.0,21000.0,True
 2026-10-15,2026-10-19,Semua Pasar (Gabungan),Cabe Hijau,21800.0,21500.0,21000.0,True
 2026-10-15,2026-10-20,Semua Pasar (Gabungan),Cabe Hijau,25200.0,21500.0,21000.0,True
 2026-10-15,2026-10-21,Semua Pasar (Gabungan),Cabe Hijau,24800.0,21500.0,21000.0,True
 2026-10-15,2026-10-22,Semua Pasar (Gabungan),Cabe Hijau,27600.0,21500.0,21000.0,True
 2026-10-15,2026-10-23,Semua Pasar (Gabungan),Cabe Hijau,28800.0,21500.0,21000.0,True
 2026-10-15,2026-10-24,Semua Pasar (Gabungan),Cabe Hijau,28000.0,21500.0,21000.0,True
-2026-10-15,2026-10-25,Semua Pasar (Gabungan),Cabe Hijau,27600.0,21500.0,21000.0,True
+2026-10-15,2026-10-25,Semua Pasar (Gabungan),Cabe Hijau,27600.0,21000.0,21000.0,True
 2026-10-15,2026-10-26,Semua Pasar (Gabungan),Cabe Hijau,27600.0,21500.0,21000.0,True
 2026-10-15,2026-10-27,Semua Pasar (Gabungan),Cabe Hijau,28000.0,21500.0,21000.0,True
 2026-10-15,2026-10-28,Semua Pasar (Gabungan),Cabe Hijau,27600.0,21500.0,21000.0,True
 2026-10-15,2026-10-29,Semua Pasar (Gabungan),Cabe Hijau,28400.0,21500.0,21000.0,True
-2026-11-27,2026-11-28,Semua Pasar (Gabungan),Cabe Hijau,32000.0,31500.0,31500.0,True
+2026-11-27,2026-11-28,Semua Pasar (Gabungan),Cabe Hijau,32000.0,32000.0,31500.0,True
 2026-11-27,2026-11-29,Semua Pasar (Gabungan),Cabe Hijau,32100.0,31500.0,31500.0,True
-2026-11-27,2026-11-30,Semua Pasar (Gabungan),Cabe Hijau,33000.0,31500.0,31500.0,True
-2026-11-27,2026-12-01,Semua Pasar (Gabungan),Cabe Hijau,32900.0,31500.0,31500.0,True
-2026-11-27,2026-12-02,Semua Pasar (Gabungan),Cabe Hijau,32400.0,31500.0,31500.0,True
-2026-11-27,2026-12-03,Semua Pasar (Gabungan),Cabe Hijau,31400.0,31500.0,31500.0,True
-2026-11-27,2026-12-04,Semua Pasar (Gabungan),Cabe Hijau,31700.0,31500.0,31500.0,True
-2026-11-27,2026-12-05,Semua Pasar (Gabungan),Cabe Hijau,31600.0,31500.0,31500.0,True
+2026-11-27,2026-11-30,Semua Pasar (Gabungan),Cabe Hijau,33000.0,32000.0,31500.0,True
+2026-11-27,2026-12-01,Semua Pasar (Gabungan),Cabe Hijau,32900.0,32000.0,31500.0,True
+2026-11-27,2026-12-02,Semua Pasar (Gabungan),Cabe Hijau,32400.0,32000.0,31500.0,True
+2026-11-27,2026-12-03,Semua Pasar (Gabungan),Cabe Hijau,31400.0,32000.0,31500.0,True
+2026-11-27,2026-12-04,Semua Pasar (Gabungan),Cabe Hijau,31700.0,32000.0,31500.0,True
+2026-11-27,2026-12-05,Semua Pasar (Gabungan),Cabe Hijau,31600.0,32000.0,31500.0,True
 2026-11-27,2026-12-06,Semua Pasar (Gabungan),Cabe Hijau,31400.0,31500.0,31500.0,True
-2026-11-27,2026-12-07,Semua Pasar (Gabungan),Cabe Hijau,32100.0,31500.0,31500.0,True
-2026-11-27,2026-12-08,Semua Pasar (Gabungan),Cabe Hijau,32000.0,31500.0,31500.0,True
-2026-11-27,2026-12-09,Semua Pasar (Gabungan),Cabe Hijau,32000.0,31500.0,31500.0,True
-2026-11-27,2026-12-10,Semua Pasar (Gabungan),Cabe Hijau,30400.0,31500.0,31500.0,True
-2026-11-27,2026-12-11,Semua Pasar (Gabungan),Cabe Hijau,30800.0,31500.0,31500.0,True
-2026-07-15,2026-07-16,Semua Pasar (Gabungan),Cabe Merah Biasa,32142.85714285714,32500.0,32000.0,True
-2026-07-15,2026-07-17,Semua Pasar (Gabungan),Cabe Merah Biasa,31857.14285714286,32500.0,32000.0,True
-2026-07-15,2026-07-18,Semua Pasar (Gabungan),Cabe Merah Biasa,31571.428571428572,32500.0,32000.0,True
+2026-11-27,2026-12-07,Semua Pasar (Gabungan),Cabe Hijau,32100.0,32000.0,31500.0,True
+2026-11-27,2026-12-08,Semua Pasar (Gabungan),Cabe Hijau,32000.0,32000.0,31500.0,True
+2026-11-27,2026-12-09,Semua Pasar (Gabungan),Cabe Hijau,32000.0,32000.0,31500.0,True
+2026-11-27,2026-12-10,Semua Pasar (Gabungan),Cabe Hijau,30400.0,32000.0,31500.0,True
+2026-11-27,2026-12-11,Semua Pasar (Gabungan),Cabe Hijau,30800.0,32000.0,31500.0,True
+2026-07-15,2026-07-16,Semua Pasar (Gabungan),Cabe Merah Biasa,32142.85714285714,33000.0,32000.0,True
+2026-07-15,2026-07-17,Semua Pasar (Gabungan),Cabe Merah Biasa,31857.14285714286,33000.0,32000.0,True
+2026-07-15,2026-07-18,Semua Pasar (Gabungan),Cabe Merah Biasa,31571.428571428572,33000.0,32000.0,True
 2026-07-15,2026-07-19,Semua Pasar (Gabungan),Cabe Merah Biasa,31571.428571428572,32500.0,32000.0,True
-2026-07-15,2026-07-20,Semua Pasar (Gabungan),Cabe Merah Biasa,31571.428571428572,32500.0,32000.0,True
-2026-07-15,2026-07-21,Semua Pasar (Gabungan),Cabe Merah Biasa,31285.714285714286,32500.0,32000.0,True
-2026-07-15,2026-07-22,Semua Pasar (Gabungan),Cabe Merah Biasa,31285.714285714286,32500.0,32000.0,True
-2026-07-15,2026-07-23,Semua Pasar (Gabungan),Cabe Merah Biasa,30428.571428571428,32500.0,32000.0,True
-2026-07-15,2026-07-24,Semua Pasar (Gabungan),Cabe Merah Biasa,30428.571428571428,32500.0,32000.0,True
-2026-07-15,2026-07-25,Semua Pasar (Gabungan),Cabe Merah Biasa,30428.571428571428,32500.0,32000.0,True
+2026-07-15,2026-07-20,Semua Pasar (Gabungan),Cabe Merah Biasa,31571.428571428572,33000.0,32000.0,True
+2026-07-15,2026-07-21,Semua Pasar (Gabungan),Cabe Merah Biasa,31285.714285714286,33000.0,32000.0,True
+2026-07-15,2026-07-22,Semua Pasar (Gabungan),Cabe Merah Biasa,31285.714285714286,33000.0,32000.0,True
+2026-07-15,2026-07-23,Semua Pasar (Gabungan),Cabe Merah Biasa,30428.571428571428,33000.0,32000.0,True
+2026-07-15,2026-07-24,Semua Pasar (Gabungan),Cabe Merah Biasa,30428.571428571428,33000.0,32000.0,True
+2026-07-15,2026-07-25,Semua Pasar (Gabungan),Cabe Merah Biasa,30428.571428571428,33000.0,32000.0,True
 2026-07-15,2026-07-26,Semua Pasar (Gabungan),Cabe Merah Biasa,31142.85714285714,32500.0,32000.0,True
-2026-07-15,2026-07-27,Semua Pasar (Gabungan),Cabe Merah Biasa,31142.85714285714,32500.0,32000.0,True
-2026-07-15,2026-07-28,Semua Pasar (Gabungan),Cabe Merah Biasa,32571.428571428572,32500.0,32000.0,True
-2026-07-15,2026-07-29,Semua Pasar (Gabungan),Cabe Merah Biasa,33285.71428571428,32500.0,32000.0,True
+2026-07-15,2026-07-27,Semua Pasar (Gabungan),Cabe Merah Biasa,31142.85714285714,33000.0,32000.0,True
+2026-07-15,2026-07-28,Semua Pasar (Gabungan),Cabe Merah Biasa,32571.428571428572,33000.0,32000.0,True
+2026-07-15,2026-07-29,Semua Pasar (Gabungan),Cabe Merah Biasa,33285.71428571428,33000.0,32000.0,True
 2026-08-30,2026-08-31,Semua Pasar (Gabungan),Cabe Merah Biasa,21642.85714285714,22500.0,23500.0,True
 2026-08-30,2026-09-01,Semua Pasar (Gabungan),Cabe Merah Biasa,21428.571428571428,22500.0,23500.0,True
 2026-08-30,2026-09-02,Semua Pasar (Gabungan),Cabe Merah Biasa,21571.428571428572,22500.0,23500.0,True
@@ -645,32 +645,32 @@ Cutoff,Tanggal,Pasar,Komoditas,Harga_Bersih,yhat,yhat_naive,Is_Reported
 2026-08-30,2026-09-13,Semua Pasar (Gabungan),Cabe Merah Biasa,24357.14285714286,22500.0,23500.0,True
 2026-10-15,2026-10-16,Semua Pasar (Gabungan),Cabe Merah Biasa,49000.0,49000.0,48500.0,True
 2026-10-15,2026-10-17,Semua Pasar (Gabungan),Cabe Merah Biasa,49571.42857142857,49000.0,48500.0,True
-2026-10-15,2026-10-18,Semua Pasar (Gabungan),Cabe Merah Biasa,49000.0,49000.0,48500.0,True
+2026-10-15,2026-10-18,Semua Pasar (Gabungan),Cabe Merah Biasa,49000.0,48500.0,48500.0,True
 2026-10-15,2026-10-19,Semua Pasar (Gabungan),Cabe Merah Biasa,49857.142857142855,49000.0,48500.0,True
 2026-10-15,2026-10-20,Semua Pasar (Gabungan),Cabe Merah Biasa,51000.0,49000.0,48500.0,True
 2026-10-15,2026-10-21,Semua Pasar (Gabungan),Cabe Merah Biasa,51285.71428571428,49000.0,48500.0,True
 2026-10-15,2026-10-22,Semua Pasar (Gabungan),Cabe Merah Biasa,50714.28571428572,49000.0,48500.0,True
 2026-10-15,2026-10-23,Semua Pasar (Gabungan),Cabe Merah Biasa,47714.28571428572,49000.0,48500.0,True
 2026-10-15,2026-10-24,Semua Pasar (Gabungan),Cabe Merah Biasa,46285.71428571428,49000.0,48500.0,True
-2026-10-15,2026-10-25,Semua Pasar (Gabungan),Cabe Merah Biasa,45000.0,49000.0,48500.0,True
+2026-10-15,2026-10-25,Semua Pasar (Gabungan),Cabe Merah Biasa,45000.0,48500.0,48500.0,True
 2026-10-15,2026-10-26,Semua Pasar (Gabungan),Cabe Merah Biasa,41571.42857142857,49000.0,48500.0,True
 2026-10-15,2026-10-27,Semua Pasar (Gabungan),Cabe Merah Biasa,41571.42857142857,49000.0,48500.0,True
 2026-10-15,2026-10-28,Semua Pasar (Gabungan),Cabe Merah Biasa,40857.142857142855,49000.0,48500.0,True
 2026-10-15,2026-10-29,Semua Pasar (Gabungan),Cabe Merah Biasa,39142.857142857145,49000.0,48500.0,True
 2026-11-27,2026-11-28,Semua Pasar (Gabungan),Cabe Merah Biasa,36000.0,37500.0,36500.0,True
-2026-11-27,2026-11-29,Semua Pasar (Gabungan),Cabe Merah Biasa,35500.0,37500.0,36500.0,True
+2026-11-27,2026-11-29,Semua Pasar (Gabungan),Cabe Merah Biasa,35500.0,37000.0,36500.0,True
 2026-11-27,2026-11-30,Semua Pasar (Gabungan),Cabe Merah Biasa,34857.142857142855,37500.0,36500.0,True
-2026-11-27,2026-12-01,Semua Pasar (Gabungan),Cabe Merah Biasa,35928.57142857143,38000.0,36500.0,True
-2026-11-27,2026-12-02,Semua Pasar (Gabungan),Cabe Merah Biasa,36642.857142857145,38000.0,36500.0,True
-2026-11-27,2026-12-03,Semua Pasar (Gabungan),Cabe Merah Biasa,35428.57142857143,38000.0,36500.0,True
-2026-11-27,2026-12-04,Semua Pasar (Gabungan),Cabe Merah Biasa,36642.857142857145,38000.0,36500.0,True
-2026-11-27,2026-12-05,Semua Pasar (Gabungan),Cabe Merah Biasa,37357.142857142855,38000.0,36500.0,True
+2026-11-27,2026-12-01,Semua Pasar (Gabungan),Cabe Merah Biasa,35928.57142857143,37500.0,36500.0,True
+2026-11-27,2026-12-02,Semua Pasar (Gabungan),Cabe Merah Biasa,36642.857142857145,37500.0,36500.0,True
+2026-11-27,2026-12-03,Semua Pasar (Gabungan),Cabe Merah Biasa,35428.57142857143,37500.0,36500.0,True
+2026-11-27,2026-12-04,Semua Pasar (Gabungan),Cabe Merah Biasa,36642.857142857145,37500.0,36500.0,True
+2026-11-27,2026-12-05,Semua Pasar (Gabungan),Cabe Merah Biasa,37357.142857142855,37500.0,36500.0,True
 2026-11-27,2026-12-06,Semua Pasar (Gabungan),Cabe Merah Biasa,38142.857142857145,37500.0,36500.0,True
-2026-11-27,2026-12-07,Semua Pasar (Gabungan),Cabe Merah Biasa,44357.142857142855,38000.0,36500.0,True
-2026-11-27,2026-12-08,Semua Pasar (Gabungan),Cabe Merah Biasa,45857.142857142855,38000.0,36500.0,True
+2026-11-27,2026-12-07,Semua Pasar (Gabungan),Cabe Merah Biasa,44357.142857142855,37500.0,36500.0,True
+2026-11-27,2026-12-08,Semua Pasar (Gabungan),Cabe Merah Biasa,45857.142857142855,37500.0,36500.0,True
 2026-11-27,2026-12-09,Semua Pasar (Gabungan),Cabe Merah Biasa,46428.57142857143,38000.0,36500.0,True
-2026-11-27,2026-12-10,Semua Pasar (Gabungan),Cabe Merah Biasa,45714.28571428572,38500.0,36500.0,True
-2026-11-27,2026-12-11,Semua Pasar (Gabungan),Cabe Merah Biasa,46000.0,38500.0,36500.0,True
+2026-11-27,2026-12-10,Semua Pasar (Gabungan),Cabe Merah Biasa,45714.28571428572,38000.0,36500.0,True
+2026-11-27,2026-12-11,Semua Pasar (Gabungan),Cabe Merah Biasa,46000.0,38000.0,36500.0,True
 2026-07-15,2026-07-16,Semua Pasar (Gabungan),Cabe Merah Keriting,34571.42857142857,36000.0,35500.0,True
 2026-07-15,2026-07-17,Semua Pasar (Gabungan),Cabe Merah Keriting,35285.71428571428,36000.0,35500.0,True
 2026-07-15,2026-07-18,Semua Pasar (Gabungan),Cabe Merah Keriting,35285.71428571428,36000.0,35500.0,True
@@ -701,7 +701,7 @@ Cutoff,Tanggal,Pasar,Komoditas,Harga_Bersih,yhat,yhat_naive,Is_Reported
 2026-08-30,2026-09-13,Semua Pasar (Gabungan),Cabe Merah Keriting,43142.857142857145,37500.0,37500.0,True
 2026-10-15,2026-10-16,Semua Pasar (Gabungan),Cabe Merah Keriting,67714.28571428571,66000.0,64500.0,True
 2026-10-15,2026-10-17,Semua Pasar (Gabungan),Cabe Merah Keriting,67428.57142857143,66000.0,64500.0,True
-2026-10-15,2026-10-18,Semua Pasar (Gabungan),Cabe Merah Keriting,67428.57142857143,65500.0,64500.0,True
+2026-10-15,2026-10-18,Semua Pasar (Gabungan),Cabe Merah Keriting,67428.57142857143,66000.0,64500.0,True
 2026-10-15,2026-10-19,Semua Pasar (Gabungan),Cabe Merah Keriting,67857.14285714286,66000.0,64500.0,True
 2026-10-15,2026-10-20,Semua Pasar (Gabungan),Cabe Merah Keriting,68428.57142857143,66000.0,64500.0,True
 2026-10-15,2026-10-21,Semua Pasar (Gabungan),Cabe Merah Keriting,67428.57142857143,66000.0,64500.0,True
@@ -710,21 +710,21 @@ Cutoff,Tanggal,Pasar,Komoditas,Harga_Bersih,yhat,yhat_naive,Is_Reported
 2026-10-15,2026-10-24,Semua Pasar (Gabungan),Cabe Merah Keriting,64285.71428571428,66000.0,64500.0,True
 2026-10-15,2026-10-25,Semua Pasar (Gabungan),Cabe Merah Keriting,64285.71428571428,66000.0,64500.0,True
 2026-10-15,2026-10-26,Semua Pasar (Gabungan),Cabe Merah Keriting,62857.142857142855,66000.0,64500.0,True
-2026-10-15,2026-10-27,Semua Pasar (Gabungan),Cabe Merah Keriting,59428.57142857143,65000.0,64500.0,True
+2026-10-15,2026-10-27,Semua Pasar (Gabungan),Cabe Merah Keriting,59428.57142857143,65500.0,64500.0,True
 2026-10-15,2026-10-28,Semua Pasar (Gabungan),Cabe Merah Keriting,60500.0,65500.0,64500.0,True
 2026-10-15,2026-10-29,Semua Pasar (Gabungan),Cabe Merah Keriting,59500.0,66000.0,64500.0,True
-2026-11-27,2026-11-28,Semua Pasar (Gabungan),Cabe Merah Keriting,66428.57142857143,67500.0,66500.0,True
+2026-11-27,2026-11-28,Semua Pasar (Gabungan),Cabe Merah Keriting,66428.57142857143,67000.0,66500.0,True
 2026-11-27,2026-11-29,Semua Pasar (Gabungan),Cabe Merah Keriting,66428.57142857143,67000.0,66500.0,True
-2026-11-27,2026-11-30,Semua Pasar (Gabungan),Cabe Merah Keriting,66428.57142857143,67500.0,66500.0,True
-2026-11-27,2026-12-01,Semua Pasar (Gabungan),Cabe Merah Keriting,66642.85714285714,67500.0,66500.0,True
-2026-11-27,2026-12-02,Semua Pasar (Gabungan),Cabe Merah Keriting,66928.57142857143,67500.0,66500.0,True
-2026-11-27,2026-12-03,Semua Pasar (Gabungan),Cabe Merah Keriting,67142.85714285714,67500.0,66500.0,True
-2026-11-27,2026-12-04,Semua Pasar (Gabungan),Cabe Merah Keriting,67142.85714285714,67500.0,66500.0,True
-2026-11-27,2026-12-05,Semua Pasar (Gabungan),Cabe Merah Keriting,67142.85714285714,67500.0,66500.0,True
-2026-11-27,2026-12-06,Semua Pasar (Gabungan),Cabe Merah Keriting,67142.85714285714,67500.0,66500.0,True
-2026-11-27,2026-12-07,Semua Pasar (Gabungan),Cabe Merah Keriting,70285.71428571429,67500.0,66500.0,True
-2026-11-27,2026-12-08,Semua Pasar (Gabungan),Cabe Merah Keriting,70000.0,67500.0,66500.0,True
-2026-11-27,2026-12-09,Semua Pasar (Gabungan),Cabe Merah Keriting,70714.28571428571,67500.0,66500.0,True
+2026-11-27,2026-11-30,Semua Pasar (Gabungan),Cabe Merah Keriting,66428.57142857143,68000.0,66500.0,True
+2026-11-27,2026-12-01,Semua Pasar (Gabungan),Cabe Merah Keriting,66642.85714285714,68000.0,66500.0,True
+2026-11-27,2026-12-02,Semua Pasar (Gabungan),Cabe Merah Keriting,66928.57142857143,68000.0,66500.0,True
+2026-11-27,2026-12-03,Semua Pasar (Gabungan),Cabe Merah Keriting,67142.85714285714,68000.0,66500.0,True
+2026-11-27,2026-12-04,Semua Pasar (Gabungan),Cabe Merah Keriting,67142.85714285714,68000.0,66500.0,True
+2026-11-27,2026-12-05,Semua Pasar (Gabungan),Cabe Merah Keriting,67142.85714285714,68000.0,66500.0,True
+2026-11-27,2026-12-06,Semua Pasar (Gabungan),Cabe Merah Keriting,67142.85714285714,68000.0,66500.0,True
+2026-11-27,2026-12-07,Semua Pasar (Gabungan),Cabe Merah Keriting,70285.71428571429,68000.0,66500.0,True
+2026-11-27,2026-12-08,Semua Pasar (Gabungan),Cabe Merah Keriting,70000.0,68000.0,66500.0,True
+2026-11-27,2026-12-09,Semua Pasar (Gabungan),Cabe Merah Keriting,70714.28571428571,68000.0,66500.0,True
 2026-11-27,2026-12-10,Semua Pasar (Gabungan),Cabe Merah Keriting,70000.0,68000.0,66500.0,True
 2026-11-27,2026-12-11,Semua Pasar (Gabungan),Cabe Merah Keriting,70285.71428571429,68000.0,66500.0,True
 2026-07-15,2026-07-16,Semua Pasar (Gabungan),Cabe Rawit Hijau,55428.57142857143,55500.0,55000.0,True
@@ -755,20 +755,20 @@ Cutoff,Tanggal,Pasar,Komoditas,Harga_Bersih,yhat,yhat_naive,Is_Reported
 2026-08-30,2026-09-11,Semua Pasar (Gabungan),Cabe Rawit Hijau,43285.71428571428,42500.0,42500.0,True
 2026-08-30,2026-09-12,Semua Pasar (Gabungan),Cabe Rawit Hijau,42714.28571428572,42500.0,42500.0,True
 2026-08-30,2026-09-13,Semua Pasar (Gabungan),Cabe Rawit Hijau,43000.0,42500.0,42500.0,True
-2026-10-15,2026-10-16,Semua Pasar (Gabungan),Cabe Rawit Hijau,49285.71428571428,49500.0,49500.0,True
-2026-10-15,2026-10-17,Semua Pasar (Gabungan),Cabe Rawit Hijau,50642.857142857145,49500.0,49500.0,True
-2026-10-15,2026-10-18,Semua Pasar (Gabungan),Cabe Rawit Hijau,50500.0,49500.0,49500.0,True
-2026-10-15,2026-10-19,Semua Pasar (Gabungan),Cabe Rawit Hijau,52857.142857142855,49500.0,49500.0,True
-2026-10-15,2026-10-20,Semua Pasar (Gabungan),Cabe Rawit Hijau,57142.857142857145,49500.0,49500.0,True
-2026-10-15,2026-10-21,Semua Pasar (Gabungan),Cabe Rawit Hijau,55714.28571428572,49500.0,49500.0,True
-2026-10-15,2026-10-22,Semua Pasar (Gabungan),Cabe Rawit Hijau,56428.57142857143,49500.0,49500.0,True
-2026-10-15,2026-10-23,Semua Pasar (Gabungan),Cabe Rawit Hijau,58571.42857142857,49500.0,49500.0,True
-2026-10-15,2026-10-24,Semua Pasar (Gabungan),Cabe Rawit Hijau,58857.142857142855,49500.0,49500.0,True
-2026-10-15,2026-10-25,Semua Pasar (Gabungan),Cabe Rawit Hijau,57571.42857142857,49500.0,49500.0,True
-2026-10-15,2026-10-26,Semua Pasar (Gabungan),Cabe Rawit Hijau,58714.28571428572,49500.0,49500.0,True
-2026-10-15,2026-10-27,Semua Pasar (Gabungan),Cabe Rawit Hijau,58571.42857142857,49500.0,49500.0,True
-2026-10-15,2026-10-28,Semua Pasar (Gabungan),Cabe Rawit Hijau,58714.28571428572,49500.0,49500.0,True
-2026-10-15,2026-10-29,Semua Pasar (Gabungan),Cabe Rawit Hijau,57857.142857142855,49500.0,49500.0,True
+2026-10-15,2026-10-16,Semua Pasar (Gabungan),Cabe Rawit Hijau,49285.71428571428,50000.0,49500.0,True
+2026-10-15,2026-10-17,Semua Pasar (Gabungan),Cabe Rawit Hijau,50642.857142857145,50000.0,49500.0,True
+2026-10-15,2026-10-18,Semua Pasar (Gabungan),Cabe Rawit Hijau,50500.0,50000.0,49500.0,True
+2026-10-15,2026-10-19,Semua Pasar (Gabungan),Cabe Rawit Hijau,52857.142857142855,50000.0,49500.0,True
+2026-10-15,2026-10-20,Semua Pasar (Gabungan),Cabe Rawit Hijau,57142.857142857145,50000.0,49500.0,True
+2026-10-15,2026-10-21,Semua Pasar (Gabungan),Cabe Rawit Hijau,55714.28571428572,50000.0,49500.0,True
+2026-10-15,2026-10-22,Semua Pasar (Gabungan),Cabe Rawit Hijau,56428.57142857143,50000.0,49500.0,True
+2026-10-15,2026-10-23,Semua Pasar (Gabungan),Cabe Rawit Hijau,58571.42857142857,50000.0,49500.0,True
+2026-10-15,2026-10-24,Semua Pasar (Gabungan),Cabe Rawit Hijau,58857.142857142855,50000.0,49500.0,True
+2026-10-15,2026-10-25,Semua Pasar (Gabungan),Cabe Rawit Hijau,57571.42857142857,50000.0,49500.0,True
+2026-10-15,2026-10-26,Semua Pasar (Gabungan),Cabe Rawit Hijau,58714.28571428572,50000.0,49500.0,True
+2026-10-15,2026-10-27,Semua Pasar (Gabungan),Cabe Rawit Hijau,58571.42857142857,50000.0,49500.0,True
+2026-10-15,2026-10-28,Semua Pasar (Gabungan),Cabe Rawit Hijau,58714.28571428572,50000.0,49500.0,True
+2026-10-15,2026-10-29,Semua Pasar (Gabungan),Cabe Rawit Hijau,57857.142857142855,50000.0,49500.0,True
 2026-11-27,2026-11-28,Semua Pasar (Gabungan),Cabe Rawit Hijau,48428.57142857143,48000.0,48500.0,True
 2026-11-27,2026-11-29,Semua Pasar (Gabungan),Cabe Rawit Hijau,48428.57142857143,48000.0,48500.0,True
 2026-11-27,2026-11-30,Semua Pasar (Gabungan),Cabe Rawit Hijau,48642.857142857145,48000.0,48500.0,True
@@ -783,9 +783,9 @@ Cutoff,Tanggal,Pasar,Komoditas,Harga_Bersih,yhat,yhat_naive,Is_Reported
 2026-11-27,2026-12-09,Semua Pasar (Gabungan),Cabe Rawit Hijau,47000.0,48000.0,48500.0,True
 2026-11-27,2026-12-10,Semua Pasar (Gabungan),Cabe Rawit Hijau,47000.0,48000.0,48500.0,True
 2026-11-27,2026-12-11,Semua Pasar (Gabungan),Cabe Rawit Hijau,46000.0,48000.0,48500.0,True
-2026-07-15,2026-07-16,Semua Pasar (Gabungan),Cabe Rawit Merah,51571.42857142857,53500.0,53500.0,True
-2026-07-15,2026-07-17,Semua Pasar (Gabungan),Cabe Rawit Merah,52142.857142857145,53500.0,53500.0,True
-2026-07-15,2026-07-18,Semua Pasar (Gabungan),Cabe Rawit Merah,52142.857142857145,53500.0,53500.0,True
+2026-07-15,2026-07-16,Semua Pasar (Gabungan),Cabe Rawit Merah,51571.42857142857,53000.0,53500.0,True
+2026-07-15,2026-07-17,Semua Pasar (Gabungan),Cabe Rawit Merah,52142.857142857145,53000.0,53500.0,True
+2026-07-15,2026-07-18,Semua Pasar (Gabungan),Cabe Rawit Merah,52142.857142857145,53000.0,53500.0,True
 2026-07-15,2026-07-19,Semua Pasar (Gabungan),Cabe Rawit Merah,52142.857142857145,53000.0,53500.0,True
 2026-07-15,2026-07-20,Semua Pasar (Gabungan),Cabe Rawit Merah,50571.42857142857,53000.0,53500.0,True
 2026-07-15,2026-07-21,Semua Pasar (Gabungan),Cabe Rawit Merah,50142.857142857145,53000.0,53500.0,True
@@ -800,17 +800,17 @@ Cutoff,Tanggal,Pasar,Komoditas,Harga_Bersih,yhat,yhat_naive,Is_Reported
 2026-08-30,2026-08-31,Semua Pasar (Gabungan),Cabe Rawit Merah,63142.857142857145,66500.0,64500.0,True
 2026-08-30,2026-09-01,Semua Pasar (Gabungan),Cabe Rawit Merah,63071.42857142857,66500.0,64500.0,True
 2026-08-30,2026-09-02,Semua Pasar (Gabungan),Cabe Rawit Merah,65214.28571428572,66500.0,64500.0,True
-2026-08-30,2026-09-03,Semua Pasar (Gabungan),Cabe Rawit Merah,68785.71428571429,67000.0,64500.0,True
-2026-08-30,2026-09-04,Semua Pasar (Gabungan),Cabe Rawit Merah,66428.57142857143,67000.0,64500.0,True
-2026-08-30,2026-09-05,Semua Pasar (Gabungan),Cabe Rawit Merah,68357.14285714286,67000.0,64500.0,True
-2026-08-30,2026-09-06,Semua Pasar (Gabungan),Cabe Rawit Merah,70214.28571428571,67000.0,64500.0,True
-2026-08-30,2026-09-07,Semua Pasar (Gabungan),Cabe Rawit Merah,73571.42857142857,67000.0,64500.0,True
-2026-08-30,2026-09-08,Semua Pasar (Gabungan),Cabe Rawit Merah,73928.57142857143,67000.0,64500.0,True
-2026-08-30,2026-09-09,Semua Pasar (Gabungan),Cabe Rawit Merah,75857.14285714286,67000.0,64500.0,True
-2026-08-30,2026-09-10,Semua Pasar (Gabungan),Cabe Rawit Merah,77142.85714285714,67000.0,64500.0,True
-2026-08-30,2026-09-11,Semua Pasar (Gabungan),Cabe Rawit Merah,77000.0,67000.0,64500.0,True
-2026-08-30,2026-09-12,Semua Pasar (Gabungan),Cabe Rawit Merah,74142.85714285714,67000.0,64500.0,True
-2026-08-30,2026-09-13,Semua Pasar (Gabungan),Cabe Rawit Merah,75571.42857142857,67000.0,64500.0,True
+2026-08-30,2026-09-03,Semua Pasar (Gabungan),Cabe Rawit Merah,68785.71428571429,66500.0,64500.0,True
+2026-08-30,2026-09-04,Semua Pasar (Gabungan),Cabe Rawit Merah,66428.57142857143,66500.0,64500.0,True
+2026-08-30,2026-09-05,Semua Pasar (Gabungan),Cabe Rawit Merah,68357.14285714286,66500.0,64500.0,True
+2026-08-30,2026-09-06,Semua Pasar (Gabungan),Cabe Rawit Merah,70214.28571428571,66500.0,64500.0,True
+2026-08-30,2026-09-07,Semua Pasar (Gabungan),Cabe Rawit Merah,73571.42857142857,66500.0,64500.0,True
+2026-08-30,2026-09-08,Semua Pasar (Gabungan),Cabe Rawit Merah,73928.57142857143,66500.0,64500.0,True
+2026-08-30,2026-09-09,Semua Pasar (Gabungan),Cabe Rawit Merah,75857.14285714286,66500.0,64500.0,True
+2026-08-30,2026-09-10,Semua Pasar (Gabungan),Cabe Rawit Merah,77142.85714285714,66500.0,64500.0,True
+2026-08-30,2026-09-11,Semua Pasar (Gabungan),Cabe Rawit Merah,77000.0,66500.0,64500.0,True
+2026-08-30,2026-09-12,Semua Pasar (Gabungan),Cabe Rawit Merah,74142.85714285714,66500.0,64500.0,True
+2026-08-30,2026-09-13,Semua Pasar (Gabungan),Cabe Rawit Merah,75571.42857142857,66500.0,64500.0,True
 2026-10-15,2026-10-16,Semua Pasar (Gabungan),Cabe Rawit Merah,86857.14285714286,86000.0,86000.0,True
 2026-10-15,2026-10-17,Semua Pasar (Gabungan),Cabe Rawit Merah,86857.14285714286,86000.0,86000.0,True
 2026-10-15,2026-10-18,Semua Pasar (Gabungan),Cabe Rawit Merah,86857.14285714286,86000.0,86000.0,True
@@ -1011,10 +1011,10 @@ Cutoff,Tanggal,Pasar,Komoditas,Harga_Bersih,yhat,yhat_naive,Is_Reported
 2026-07-15,2026-07-17,Semua Pasar (Gabungan),Daging Kambing,166166.66666666666,166000.0,166000.0,True
 2026-07-15,2026-07-18,Semua Pasar (Gabungan),Daging Kambing,166333.33333333334,166000.0,166000.0,True
 2026-07-15,2026-07-19,Semua Pasar (Gabungan),Daging Kambing,166333.33333333334,166000.0,166000.0,True
-2026-07-15,2026-07-20,Semua Pasar (Gabungan),Daging Kambing,166333.33333333334,166500.0,166000.0,True
-2026-07-15,2026-07-21,Semua Pasar (Gabungan),Daging Kambing,166333.33333333334,166500.0,166000.0,True
-2026-07-15,2026-07-22,Semua Pasar (Gabungan),Daging Kambing,166333.33333333334,166500.0,166000.0,True
-2026-07-15,2026-07-23,Semua Pasar (Gabungan),Daging Kambing,166333.33333333334,166500.0,166000.0,True
+2026-07-15,2026-07-20,Semua Pasar (Gabungan),Daging Kambing,166333.33333333334,166000.0,166000.0,True
+2026-07-15,2026-07-21,Semua Pasar (Gabungan),Daging Kambing,166333.33333333334,166000.0,166000.0,True
+2026-07-15,2026-07-22,Semua Pasar (Gabungan),Daging Kambing,166333.33333333334,166000.0,166000.0,True
+2026-07-15,2026-07-23,Semua Pasar (Gabungan),Daging Kambing,166333.33333333334,166000.0,166000.0,True
 2026-07-15,2026-07-24,Semua Pasar (Gabungan),Daging Kambing,166333.33333333334,166500.0,166000.0,True
 2026-07-15,2026-07-25,Semua Pasar (Gabungan),Daging Kambing,166333.33333333334,166500.0,166000.0,True
 2026-07-15,2026-07-26,Semua Pasar (Gabungan),Daging Kambing,166333.33333333334,166500.0,166000.0,True
@@ -1054,15 +1054,15 @@ Cutoff,Tanggal,Pasar,Komoditas,Harga_Bersih,yhat,yhat_naive,Is_Reported
 2026-11-27,2026-11-30,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,166500.0,166500.0,True
 2026-11-27,2026-12-01,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,166500.0,166500.0,True
 2026-11-27,2026-12-02,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,166500.0,166500.0,True
-2026-11-27,2026-12-03,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,167000.0,166500.0,True
-2026-11-27,2026-12-04,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,167000.0,166500.0,True
-2026-11-27,2026-12-05,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,167000.0,166500.0,True
-2026-11-27,2026-12-06,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,167000.0,166500.0,True
-2026-11-27,2026-12-07,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,167000.0,166500.0,True
-2026-11-27,2026-12-08,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,167000.0,166500.0,True
-2026-11-27,2026-12-09,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,167000.0,166500.0,True
-2026-11-27,2026-12-10,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,167000.0,166500.0,True
-2026-11-27,2026-12-11,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,167000.0,166500.0,True
+2026-11-27,2026-12-03,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,166500.0,166500.0,True
+2026-11-27,2026-12-04,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,166500.0,166500.0,True
+2026-11-27,2026-12-05,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,166500.0,166500.0,True
+2026-11-27,2026-12-06,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,166500.0,166500.0,True
+2026-11-27,2026-12-07,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,166500.0,166500.0,True
+2026-11-27,2026-12-08,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,166500.0,166500.0,True
+2026-11-27,2026-12-09,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,166500.0,166500.0,True
+2026-11-27,2026-12-10,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,166500.0,166500.0,True
+2026-11-27,2026-12-11,Semua Pasar (Gabungan),Daging Kambing,166666.66666666666,166500.0,166500.0,True
 2026-07-15,2026-07-16,Semua Pasar (Gabungan),Daging Sapi Kw 2,113333.33333333333,113500.0,113500.0,True
 2026-07-15,2026-07-17,Semua Pasar (Gabungan),Daging Sapi Kw 2,113333.33333333333,113500.0,113500.0,True
 2026-07-15,2026-07-18,Semua Pasar (Gabungan),Daging Sapi Kw 2,113333.33333333333,113500.0,113500.0,True
@@ -1643,14 +1643,14 @@ Cutoff,Tanggal,Pasar,Komoditas,Harga_Bersih,yhat,yhat_naive,Is_Reported
 2026-08-30,2026-09-03,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31500.0,31000.0,True
 2026-08-30,2026-09-04,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31500.0,31000.0,True
 2026-08-30,2026-09-05,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31500.0,31000.0,True
-2026-08-30,2026-09-06,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31000.0,31000.0,True
+2026-08-30,2026-09-06,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31500.0,31000.0,True
 2026-08-30,2026-09-07,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31500.0,31000.0,True
 2026-08-30,2026-09-08,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31500.0,31000.0,True
 2026-08-30,2026-09-09,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31500.0,31000.0,True
 2026-08-30,2026-09-10,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31500.0,31000.0,True
 2026-08-30,2026-09-11,Semua Pasar (Gabungan),Ikan Tongkol,30625.0,31500.0,31000.0,True
 2026-08-30,2026-09-12,Semua Pasar (Gabungan),Ikan Tongkol,30000.0,31500.0,31000.0,True
-2026-08-30,2026-09-13,Semua Pasar (Gabungan),Ikan Tongkol,30000.0,31000.0,31000.0,True
+2026-08-30,2026-09-13,Semua Pasar (Gabungan),Ikan Tongkol,30000.0,31500.0,31000.0,True
 2026-10-15,2026-10-16,Semua Pasar (Gabungan),Ikan Tongkol,31125.0,31000.0,31000.0,True
 2026-10-15,2026-10-17,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31000.0,31000.0,True
 2026-10-15,2026-10-18,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31000.0,31000.0,True
@@ -1666,14 +1666,14 @@ Cutoff,Tanggal,Pasar,Komoditas,Harga_Bersih,yhat,yhat_naive,Is_Reported
 2026-10-15,2026-10-28,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31000.0,31000.0,True
 2026-10-15,2026-10-29,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31000.0,31000.0,True
 2026-11-27,2026-11-28,Semua Pasar (Gabungan),Ikan Tongkol,31500.0,31000.0,31000.0,True
-2026-11-27,2026-11-29,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31500.0,31000.0,True
+2026-11-27,2026-11-29,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31000.0,31000.0,True
 2026-11-27,2026-11-30,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31500.0,31000.0,True
 2026-11-27,2026-12-01,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31500.0,31000.0,True
 2026-11-27,2026-12-02,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31500.0,31000.0,True
 2026-11-27,2026-12-03,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31500.0,31000.0,True
 2026-11-27,2026-12-04,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31500.0,31000.0,True
 2026-11-27,2026-12-05,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31500.0,31000.0,True
-2026-11-27,2026-12-06,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31000.0,31000.0,True
+2026-11-27,2026-12-06,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31500.0,31000.0,True
 2026-11-27,2026-12-07,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31500.0,31000.0,True
 2026-11-27,2026-12-08,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31500.0,31000.0,True
 2026-11-27,2026-12-09,Semua Pasar (Gabungan),Ikan Tongkol,31250.0,31500.0,31000.0,True
@@ -2023,10 +2023,10 @@ Cutoff,Tanggal,Pasar,Komoditas,Harga_Bersih,yhat,yhat_naive,Is_Reported
 2026-07-15,2026-07-21,Semua Pasar (Gabungan),Kacang Tanah/Suuk,33750.0,34000.0,34000.0,True
 2026-07-15,2026-07-22,Semua Pasar (Gabungan),Kacang Tanah/Suuk,33250.0,34000.0,34000.0,True
 2026-07-15,2026-07-23,Semua Pasar (Gabungan),Kacang Tanah/Suuk,33750.0,34000.0,34000.0,True
-2026-07-15,2026-07-24,Semua Pasar (Gabungan),Kacang Tanah/Suuk,33750.0,34000.0,34000.0,True
-2026-07-15,2026-07-25,Semua Pasar (Gabungan),Kacang Tanah/Suuk,33750.0,34000.0,34000.0,True
+2026-07-15,2026-07-24,Semua Pasar (Gabungan),Kacang Tanah/Suuk,33750.0,33500.0,34000.0,True
+2026-07-15,2026-07-25,Semua Pasar (Gabungan),Kacang Tanah/Suuk,33750.0,33500.0,34000.0,True
 2026-07-15,2026-07-26,Semua Pasar (Gabungan),Kacang Tanah/Suuk,33750.0,34000.0,34000.0,True
-2026-07-15,2026-07-27,Semua Pasar (Gabungan),Kacang Tanah/Suuk,33750.0,34000.0,34000.0,True
+2026-07-15,2026-07-27,Semua Pasar (Gabungan),Kacang Tanah/Suuk,33750.0,33500.0,34000.0,True
 2026-07-15,2026-07-28,Semua Pasar (Gabungan),Kacang Tanah/Suuk,33750.0,34000.0,34000.0,True
 2026-07-15,2026-07-29,Semua Pasar (Gabungan),Kacang Tanah/Suuk,33750.0,34000.0,34000.0,True
 2026-08-30,2026-08-31,Semua Pasar (Gabungan),Kacang Tanah/Suuk,38375.0,37000.0,37000.0,True
@@ -2295,34 +2295,34 @@ Cutoff,Tanggal,Pasar,Komoditas,Harga_Bersih,yhat,yhat_naive,Is_Reported
 2026-11-27,2026-12-09,Semua Pasar (Gabungan),Margarine Simas,7166.666666666667,7200.0,7200.0,True
 2026-11-27,2026-12-10,Semua Pasar (Gabungan),Margarine Simas,7166.666666666667,7200.0,7200.0,True
 2026-11-27,2026-12-11,Semua Pasar (Gabungan),Margarine Simas,7166.666666666667,7200.0,7200.0,True
-2026-07-15,2026-07-16,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
+2026-07-15,2026-07-16,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
 2026-07-15,2026-07-17,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
 2026-07-15,2026-07-18,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
 2026-07-15,2026-07-19,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
 2026-07-15,2026-07-20,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
 2026-07-15,2026-07-21,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
-2026-07-15,2026-07-22,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
-2026-07-15,2026-07-23,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
+2026-07-15,2026-07-22,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
+2026-07-15,2026-07-23,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
 2026-07-15,2026-07-24,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
-2026-07-15,2026-07-25,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
-2026-07-15,2026-07-26,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
+2026-07-15,2026-07-25,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
+2026-07-15,2026-07-26,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
 2026-07-15,2026-07-27,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
-2026-07-15,2026-07-28,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
-2026-07-15,2026-07-29,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
-2026-08-30,2026-08-31,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
-2026-08-30,2026-09-01,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
-2026-08-30,2026-09-02,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
-2026-08-30,2026-09-03,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
-2026-08-30,2026-09-04,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
-2026-08-30,2026-09-05,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
-2026-08-30,2026-09-06,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
-2026-08-30,2026-09-07,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
-2026-08-30,2026-09-08,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
-2026-08-30,2026-09-09,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
-2026-08-30,2026-09-10,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
-2026-08-30,2026-09-11,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
-2026-08-30,2026-09-12,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
-2026-08-30,2026-09-13,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
+2026-07-15,2026-07-28,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
+2026-07-15,2026-07-29,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
+2026-08-30,2026-08-31,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
+2026-08-30,2026-09-01,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
+2026-08-30,2026-09-02,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
+2026-08-30,2026-09-03,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
+2026-08-30,2026-09-04,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
+2026-08-30,2026-09-05,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
+2026-08-30,2026-09-06,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
+2026-08-30,2026-09-07,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
+2026-08-30,2026-09-08,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
+2026-08-30,2026-09-09,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
+2026-08-30,2026-09-10,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
+2026-08-30,2026-09-11,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
+2026-08-30,2026-09-12,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
+2026-08-30,2026-09-13,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,20500.0,21000.0,False
 2026-10-15,2026-10-16,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
 2026-10-15,2026-10-17,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
 2026-10-15,2026-10-18,Semua Pasar (Gabungan),Minyak Goreng Bimoli,20750.0,21000.0,21000.0,False
@@ -3628,17 +3628,17 @@ Cutoff,Tanggal,Pasar,Komoditas,Harga_Bersih,yhat,yhat_naive,Is_Reported
 2026-11-27,2026-11-28,Semua Pasar (Gabungan),Udang,72500.0,72500.0,72500.0,True
 2026-11-27,2026-11-29,Semua Pasar (Gabungan),Udang,72500.0,72500.0,72500.0,True
 2026-11-27,2026-11-30,Semua Pasar (Gabungan),Udang,72500.0,72500.0,72500.0,True
-2026-11-27,2026-12-01,Semua Pasar (Gabungan),Udang,72500.0,72500.0,72500.0,True
-2026-11-27,2026-12-02,Semua Pasar (Gabungan),Udang,72500.0,72500.0,72500.0,True
-2026-11-27,2026-12-03,Semua Pasar (Gabungan),Udang,72500.0,72500.0,72500.0,True
-2026-11-27,2026-12-04,Semua Pasar (Gabungan),Udang,72500.0,72500.0,72500.0,True
-2026-11-27,2026-12-05,Semua Pasar (Gabungan),Udang,72500.0,72500.0,72500.0,True
-2026-11-27,2026-12-06,Semua Pasar (Gabungan),Udang,72500.0,72500.0,72500.0,True
-2026-11-27,2026-12-07,Semua Pasar (Gabungan),Udang,72500.0,72500.0,72500.0,True
-2026-11-27,2026-12-08,Semua Pasar (Gabungan),Udang,71250.0,72500.0,72500.0,True
-2026-11-27,2026-12-09,Semua Pasar (Gabungan),Udang,70000.0,72500.0,72500.0,True
-2026-11-27,2026-12-10,Semua Pasar (Gabungan),Udang,70000.0,72500.0,72500.0,True
-2026-11-27,2026-12-11,Semua Pasar (Gabungan),Udang,70000.0,72500.0,72500.0,True
+2026-11-27,2026-12-01,Semua Pasar (Gabungan),Udang,72500.0,72000.0,72500.0,True
+2026-11-27,2026-12-02,Semua Pasar (Gabungan),Udang,72500.0,72000.0,72500.0,True
+2026-11-27,2026-12-03,Semua Pasar (Gabungan),Udang,72500.0,72000.0,72500.0,True
+2026-11-27,2026-12-04,Semua Pasar (Gabungan),Udang,72500.0,72000.0,72500.0,True
+2026-11-27,2026-12-05,Semua Pasar (Gabungan),Udang,72500.0,72000.0,72500.0,True
+2026-11-27,2026-12-06,Semua Pasar (Gabungan),Udang,72500.0,72000.0,72500.0,True
+2026-11-27,2026-12-07,Semua Pasar (Gabungan),Udang,72500.0,72000.0,72500.0,True
+2026-11-27,2026-12-08,Semua Pasar (Gabungan),Udang,71250.0,72000.0,72500.0,True
+2026-11-27,2026-12-09,Semua Pasar (Gabungan),Udang,70000.0,72000.0,72500.0,True
+2026-11-27,2026-12-10,Semua Pasar (Gabungan),Udang,70000.0,72000.0,72500.0,True
+2026-11-27,2026-12-11,Semua Pasar (Gabungan),Udang,70000.0,72000.0,72500.0,True
 2026-07-15,2026-07-16,Semua Pasar (Gabungan),Wortel,16357.142857142857,16500.0,16500.0,True
 2026-07-15,2026-07-17,Semua Pasar (Gabungan),Wortel,16214.285714285714,16500.0,16500.0,True
 2026-07-15,2026-07-18,Semua Pasar (Gabungan),Wortel,16642.85714285714,16500.0,16500.0,True
