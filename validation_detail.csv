@@ -417,7 +417,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-12,10000.0,10000.0,10000.0,True,Pasar Babakan,Sawi Hijau,per_kg
 2026-12-13,10000.0,10000.0,10000.0,True,Pasar Babakan,Sawi Hijau,per_kg
 2026-12-14,10000.0,10000.0,10000.0,True,Pasar Babakan,Sawi Hijau,per_kg
-2026-12-15,10000.0,10000.0,10000.0,False,Pasar Babakan,Sawi Hijau,per_kg
+2026-12-15,10000.0,10000.0,10000.0,True,Pasar Babakan,Sawi Hijau,per_kg
 2026-12-16,10000.0,10000.0,10000.0,False,Pasar Babakan,Sawi Hijau,per_kg
 2026-12-03,12000.0,12000.0,12000.0,True,Pasar Babakan,Sawi Petsay,per_kg
 2026-12-04,11000.0,12000.0,12000.0,True,Pasar Babakan,Sawi Petsay,per_kg
@@ -428,10 +428,10 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-09,10000.0,12000.0,12000.0,True,Pasar Babakan,Sawi Petsay,per_kg
 2026-12-10,10000.0,12000.0,12000.0,True,Pasar Babakan,Sawi Petsay,per_kg
 2026-12-11,10000.0,12000.0,12000.0,True,Pasar Babakan,Sawi Petsay,per_kg
-2026-12-12,10000.0,12000.0,12000.0,False,Pasar Babakan,Sawi Petsay,per_kg
-2026-12-13,10000.0,12000.0,12000.0,False,Pasar Babakan,Sawi Petsay,per_kg
+2026-12-12,10000.0,12000.0,12000.0,True,Pasar Babakan,Sawi Petsay,per_kg
+2026-12-13,10000.0,12000.0,12000.0,True,Pasar Babakan,Sawi Petsay,per_kg
 2026-12-14,10000.0,12000.0,12000.0,True,Pasar Babakan,Sawi Petsay,per_kg
-2026-12-15,10000.0,12000.0,12000.0,False,Pasar Babakan,Sawi Petsay,per_kg
+2026-12-15,10000.0,12000.0,12000.0,True,Pasar Babakan,Sawi Petsay,per_kg
 2026-12-16,10000.0,12000.0,12000.0,False,Pasar Babakan,Sawi Petsay,per_kg
 2026-12-03,12500.0,12000.0,12000.0,True,Pasar Babakan,Susu Kental Manis Bendera Putih,per_kaleng
 2026-12-04,12500.0,12000.0,12000.0,True,Pasar Babakan,Susu Kental Manis Bendera Putih,per_kaleng
@@ -540,11 +540,11 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-09,14000.0,14000.0,14000.0,True,Pasar Babakan,Tomat Sayur,per_kg
 2026-12-10,14000.0,14000.0,14000.0,True,Pasar Babakan,Tomat Sayur,per_kg
 2026-12-11,14000.0,14000.0,14000.0,True,Pasar Babakan,Tomat Sayur,per_kg
-2026-12-12,13500.0,14000.0,14000.0,False,Pasar Babakan,Tomat Sayur,per_kg
-2026-12-13,12500.0,14000.0,14000.0,False,Pasar Babakan,Tomat Sayur,per_kg
+2026-12-12,14000.0,14000.0,14000.0,True,Pasar Babakan,Tomat Sayur,per_kg
+2026-12-13,14000.0,14000.0,14000.0,True,Pasar Babakan,Tomat Sayur,per_kg
 2026-12-14,12000.0,14000.0,14000.0,True,Pasar Babakan,Tomat Sayur,per_kg
-2026-12-15,12000.0,14000.0,14000.0,False,Pasar Babakan,Tomat Sayur,per_kg
-2026-12-16,12000.0,14000.0,14000.0,False,Pasar Babakan,Tomat Sayur,per_kg
+2026-12-15,14000.0,14000.0,14000.0,True,Pasar Babakan,Tomat Sayur,per_kg
+2026-12-16,14000.0,14000.0,14000.0,False,Pasar Babakan,Tomat Sayur,per_kg
 2026-12-03,8000.0,8000.0,8000.0,True,Pasar Babakan,Ubi Jalar,per_kg
 2026-12-04,8000.0,8000.0,8000.0,True,Pasar Babakan,Ubi Jalar,per_kg
 2026-12-05,8000.0,8000.0,8000.0,True,Pasar Babakan,Ubi Jalar,per_kg
@@ -2682,8 +2682,8 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-09,16000.0,12000.0,12000.0,True,Pasar Palimanan,Sawi Petsay,per_kg
 2026-12-10,16000.0,12000.0,12000.0,True,Pasar Palimanan,Sawi Petsay,per_kg
 2026-12-11,16000.0,12000.0,12000.0,True,Pasar Palimanan,Sawi Petsay,per_kg
-2026-12-12,14500.0,12000.0,12000.0,True,Pasar Palimanan,Sawi Petsay,per_kg
-2026-12-13,13500.0,12000.0,12000.0,True,Pasar Palimanan,Sawi Petsay,per_kg
+2026-12-12,12000.0,12000.0,12000.0,True,Pasar Palimanan,Sawi Petsay,per_kg
+2026-12-13,14000.0,12000.0,12000.0,True,Pasar Palimanan,Sawi Petsay,per_kg
 2026-12-14,12000.0,12000.0,12000.0,True,Pasar Palimanan,Sawi Petsay,per_kg
 2026-12-15,12000.0,12000.0,12000.0,True,Pasar Palimanan,Sawi Petsay,per_kg
 2026-12-16,16000.0,12000.0,12000.0,True,Pasar Palimanan,Sawi Petsay,per_kg
@@ -4684,8 +4684,8 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-09,14000.0,13500.0,13500.0,True,Semua Pasar (Gabungan),Sawi Petsay,per_kg
 2026-12-10,14000.0,13500.0,13500.0,True,Semua Pasar (Gabungan),Sawi Petsay,per_kg
 2026-12-11,14000.0,13500.0,13500.0,True,Semua Pasar (Gabungan),Sawi Petsay,per_kg
-2026-12-12,13625.0,13500.0,13500.0,True,Semua Pasar (Gabungan),Sawi Petsay,per_kg
-2026-12-13,13375.0,13500.0,13500.0,True,Semua Pasar (Gabungan),Sawi Petsay,per_kg
+2026-12-12,13000.0,13500.0,13500.0,True,Semua Pasar (Gabungan),Sawi Petsay,per_kg
+2026-12-13,13500.0,13500.0,13500.0,True,Semua Pasar (Gabungan),Sawi Petsay,per_kg
 2026-12-14,13000.0,13500.0,13500.0,True,Semua Pasar (Gabungan),Sawi Petsay,per_kg
 2026-12-15,13000.0,13500.0,13500.0,True,Semua Pasar (Gabungan),Sawi Petsay,per_kg
 2026-12-16,14000.0,13500.0,13500.0,True,Semua Pasar (Gabungan),Sawi Petsay,per_kg
@@ -4894,11 +4894,11 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-09,16333.333333333334,16500.0,16500.0,True,Semua Pasar (Gabungan),Tomat Sayur,per_kg
 2026-12-10,16333.333333333334,16500.0,16500.0,True,Semua Pasar (Gabungan),Tomat Sayur,per_kg
 2026-12-11,16333.333333333334,16500.0,16500.0,True,Semua Pasar (Gabungan),Tomat Sayur,per_kg
-2026-12-12,16083.333333333334,16500.0,16500.0,True,Semua Pasar (Gabungan),Tomat Sayur,per_kg
-2026-12-13,15916.666666666666,16500.0,16500.0,True,Semua Pasar (Gabungan),Tomat Sayur,per_kg
+2026-12-12,16166.666666666666,16500.0,16500.0,True,Semua Pasar (Gabungan),Tomat Sayur,per_kg
+2026-12-13,16166.666666666666,16500.0,16500.0,True,Semua Pasar (Gabungan),Tomat Sayur,per_kg
 2026-12-14,15833.333333333334,16500.0,16500.0,True,Semua Pasar (Gabungan),Tomat Sayur,per_kg
-2026-12-15,16000.0,16500.0,16500.0,True,Semua Pasar (Gabungan),Tomat Sayur,per_kg
-2026-12-16,16000.0,16500.0,16500.0,True,Semua Pasar (Gabungan),Tomat Sayur,per_kg
+2026-12-15,16333.333333333334,16500.0,16500.0,True,Semua Pasar (Gabungan),Tomat Sayur,per_kg
+2026-12-16,16333.333333333334,16500.0,16500.0,True,Semua Pasar (Gabungan),Tomat Sayur,per_kg
 2026-12-03,6800.0,7000.0,7000.0,True,Semua Pasar (Gabungan),Ubi Jalar,per_kg
 2026-12-04,6800.0,7000.0,7000.0,True,Semua Pasar (Gabungan),Ubi Jalar,per_kg
 2026-12-05,6900.0,7000.0,7000.0,True,Semua Pasar (Gabungan),Ubi Jalar,per_kg
