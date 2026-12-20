@@ -600,7 +600,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,35000.0,35000.0,35000.0,True,Pasar Ciledug,Bawang Bombay,per_kg
 2026-12-18,35000.0,35000.0,35000.0,True,Pasar Ciledug,Bawang Bombay,per_kg
 2026-12-19,35000.0,35000.0,35000.0,False,Pasar Ciledug,Bawang Bombay,per_kg
-2026-12-20,35000.0,35000.0,35000.0,False,Pasar Ciledug,Bawang Bombay,per_kg
+2026-12-20,35000.0,35000.0,35000.0,True,Pasar Ciledug,Bawang Bombay,per_kg
 2026-12-07,35000.0,35000.0,35000.0,True,Pasar Ciledug,Bawang Merah,per_kg
 2026-12-08,35000.0,35000.0,35000.0,True,Pasar Ciledug,Bawang Merah,per_kg
 2026-12-09,35000.0,35000.0,35000.0,True,Pasar Ciledug,Bawang Merah,per_kg
@@ -614,7 +614,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,36000.0,35000.0,35000.0,True,Pasar Ciledug,Bawang Merah,per_kg
 2026-12-18,35000.0,35000.0,35000.0,True,Pasar Ciledug,Bawang Merah,per_kg
 2026-12-19,35000.0,35000.0,35000.0,False,Pasar Ciledug,Bawang Merah,per_kg
-2026-12-20,35000.0,35000.0,35000.0,False,Pasar Ciledug,Bawang Merah,per_kg
+2026-12-20,35000.0,35000.0,35000.0,True,Pasar Ciledug,Bawang Merah,per_kg
 2026-12-07,32000.0,32000.0,32000.0,True,Pasar Ciledug,Bawang Putih,per_kg
 2026-12-08,32000.0,32000.0,32000.0,True,Pasar Ciledug,Bawang Putih,per_kg
 2026-12-09,34000.0,32000.0,32000.0,True,Pasar Ciledug,Bawang Putih,per_kg
@@ -628,7 +628,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,32000.0,32000.0,32000.0,True,Pasar Ciledug,Bawang Putih,per_kg
 2026-12-18,32000.0,32000.0,32000.0,True,Pasar Ciledug,Bawang Putih,per_kg
 2026-12-19,32000.0,32000.0,32000.0,False,Pasar Ciledug,Bawang Putih,per_kg
-2026-12-20,32000.0,32000.0,32000.0,False,Pasar Ciledug,Bawang Putih,per_kg
+2026-12-20,32000.0,32000.0,32000.0,True,Pasar Ciledug,Bawang Putih,per_kg
 2026-12-07,42000.0,40000.0,40000.0,True,Pasar Ciledug,Bawang Putih Katingan,per_kg
 2026-12-08,42000.0,40000.0,40000.0,True,Pasar Ciledug,Bawang Putih Katingan,per_kg
 2026-12-09,42000.0,40000.0,40000.0,True,Pasar Ciledug,Bawang Putih Katingan,per_kg
@@ -642,7 +642,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,42000.0,40000.0,40000.0,True,Pasar Ciledug,Bawang Putih Katingan,per_kg
 2026-12-18,42000.0,40000.0,40000.0,True,Pasar Ciledug,Bawang Putih Katingan,per_kg
 2026-12-19,42000.0,40000.0,40000.0,False,Pasar Ciledug,Bawang Putih Katingan,per_kg
-2026-12-20,42000.0,40000.0,40000.0,False,Pasar Ciledug,Bawang Putih Katingan,per_kg
+2026-12-20,42000.0,40000.0,40000.0,True,Pasar Ciledug,Bawang Putih Katingan,per_kg
 2026-12-07,14000.0,14000.0,14000.0,True,Pasar Ciledug,Beras Medium,per_kg
 2026-12-08,14000.0,14000.0,14000.0,True,Pasar Ciledug,Beras Medium,per_kg
 2026-12-09,14000.0,14000.0,14000.0,True,Pasar Ciledug,Beras Medium,per_kg
@@ -656,7 +656,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,14000.0,14000.0,14000.0,True,Pasar Ciledug,Beras Medium,per_kg
 2026-12-18,14000.0,14000.0,14000.0,True,Pasar Ciledug,Beras Medium,per_kg
 2026-12-19,14000.0,14000.0,14000.0,False,Pasar Ciledug,Beras Medium,per_kg
-2026-12-20,14000.0,14000.0,14000.0,False,Pasar Ciledug,Beras Medium,per_kg
+2026-12-20,14000.0,14000.0,14000.0,True,Pasar Ciledug,Beras Medium,per_kg
 2026-12-07,15000.0,15000.0,15000.0,True,Pasar Ciledug,Beras Premium I,per_kg
 2026-12-08,15000.0,15000.0,15000.0,True,Pasar Ciledug,Beras Premium I,per_kg
 2026-12-09,15000.0,15000.0,15000.0,True,Pasar Ciledug,Beras Premium I,per_kg
@@ -670,7 +670,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,15000.0,15000.0,15000.0,True,Pasar Ciledug,Beras Premium I,per_kg
 2026-12-18,15000.0,15000.0,15000.0,True,Pasar Ciledug,Beras Premium I,per_kg
 2026-12-19,15000.0,15000.0,15000.0,False,Pasar Ciledug,Beras Premium I,per_kg
-2026-12-20,15000.0,15000.0,15000.0,False,Pasar Ciledug,Beras Premium I,per_kg
+2026-12-20,15000.0,15000.0,15000.0,True,Pasar Ciledug,Beras Premium I,per_kg
 2026-12-07,16000.0,16000.0,16000.0,True,Pasar Ciledug,Beras Premium Super,per_kg
 2026-12-08,16000.0,16000.0,16000.0,True,Pasar Ciledug,Beras Premium Super,per_kg
 2026-12-09,16000.0,16000.0,16000.0,True,Pasar Ciledug,Beras Premium Super,per_kg
@@ -684,7 +684,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,16000.0,16000.0,16000.0,True,Pasar Ciledug,Beras Premium Super,per_kg
 2026-12-18,16000.0,16000.0,16000.0,True,Pasar Ciledug,Beras Premium Super,per_kg
 2026-12-19,16000.0,16000.0,16000.0,False,Pasar Ciledug,Beras Premium Super,per_kg
-2026-12-20,16000.0,16000.0,16000.0,False,Pasar Ciledug,Beras Premium Super,per_kg
+2026-12-20,16000.0,16000.0,16000.0,True,Pasar Ciledug,Beras Premium Super,per_kg
 2026-12-07,20000.0,20000.0,20000.0,True,Pasar Ciledug,Buncis,per_kg
 2026-12-08,20000.0,20000.0,20000.0,True,Pasar Ciledug,Buncis,per_kg
 2026-12-09,20000.0,20000.0,20000.0,True,Pasar Ciledug,Buncis,per_kg
@@ -698,7 +698,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,20000.0,20000.0,20000.0,True,Pasar Ciledug,Buncis,per_kg
 2026-12-18,20000.0,20000.0,20000.0,True,Pasar Ciledug,Buncis,per_kg
 2026-12-19,20000.0,20000.0,20000.0,False,Pasar Ciledug,Buncis,per_kg
-2026-12-20,20000.0,20000.0,20000.0,False,Pasar Ciledug,Buncis,per_kg
+2026-12-20,20000.0,20000.0,20000.0,True,Pasar Ciledug,Buncis,per_kg
 2026-12-07,34000.0,34500.0,34000.0,True,Pasar Ciledug,Cabe Hijau,per_kg
 2026-12-08,34000.0,34000.0,34000.0,True,Pasar Ciledug,Cabe Hijau,per_kg
 2026-12-09,34000.0,34000.0,34000.0,True,Pasar Ciledug,Cabe Hijau,per_kg
@@ -711,8 +711,8 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-16,35000.0,34500.0,34000.0,True,Pasar Ciledug,Cabe Hijau,per_kg
 2026-12-17,35000.0,34500.0,34000.0,True,Pasar Ciledug,Cabe Hijau,per_kg
 2026-12-18,35000.0,34000.0,34000.0,True,Pasar Ciledug,Cabe Hijau,per_kg
-2026-12-19,35000.0,34000.0,34000.0,False,Pasar Ciledug,Cabe Hijau,per_kg
-2026-12-20,35000.0,34000.0,34000.0,False,Pasar Ciledug,Cabe Hijau,per_kg
+2026-12-19,33500.0,34000.0,34000.0,False,Pasar Ciledug,Cabe Hijau,per_kg
+2026-12-20,32000.0,34000.0,34000.0,True,Pasar Ciledug,Cabe Hijau,per_kg
 2026-12-07,40000.0,36000.0,36000.0,True,Pasar Ciledug,Cabe Merah Biasa,per_kg
 2026-12-08,40000.0,36000.0,36000.0,True,Pasar Ciledug,Cabe Merah Biasa,per_kg
 2026-12-09,50000.0,36500.0,36000.0,True,Pasar Ciledug,Cabe Merah Biasa,per_kg
@@ -726,7 +726,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,60000.0,36500.0,36000.0,True,Pasar Ciledug,Cabe Merah Biasa,per_kg
 2026-12-18,70000.0,36500.0,36000.0,True,Pasar Ciledug,Cabe Merah Biasa,per_kg
 2026-12-19,90000.0,36000.0,36000.0,True,Pasar Ciledug,Cabe Merah Biasa,per_kg
-2026-12-20,90000.0,35500.0,36000.0,False,Pasar Ciledug,Cabe Merah Biasa,per_kg
+2026-12-20,80000.0,35500.0,36000.0,True,Pasar Ciledug,Cabe Merah Biasa,per_kg
 2026-12-07,75000.0,70500.0,70000.0,True,Pasar Ciledug,Cabe Merah Keriting,per_kg
 2026-12-08,75000.0,70500.0,70000.0,True,Pasar Ciledug,Cabe Merah Keriting,per_kg
 2026-12-09,75000.0,70500.0,70000.0,True,Pasar Ciledug,Cabe Merah Keriting,per_kg
@@ -740,7 +740,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,75000.0,70500.0,70000.0,True,Pasar Ciledug,Cabe Merah Keriting,per_kg
 2026-12-18,75000.0,70500.0,70000.0,True,Pasar Ciledug,Cabe Merah Keriting,per_kg
 2026-12-19,75000.0,70500.0,70000.0,True,Pasar Ciledug,Cabe Merah Keriting,per_kg
-2026-12-20,75000.0,70000.0,70000.0,False,Pasar Ciledug,Cabe Merah Keriting,per_kg
+2026-12-20,90000.0,70000.0,70000.0,True,Pasar Ciledug,Cabe Merah Keriting,per_kg
 2026-12-07,50000.0,50500.0,50000.0,True,Pasar Ciledug,Cabe Rawit Hijau,per_kg
 2026-12-08,50000.0,50500.0,50000.0,True,Pasar Ciledug,Cabe Rawit Hijau,per_kg
 2026-12-09,50000.0,50500.0,50000.0,True,Pasar Ciledug,Cabe Rawit Hijau,per_kg
@@ -754,7 +754,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,50000.0,51000.0,50000.0,True,Pasar Ciledug,Cabe Rawit Hijau,per_kg
 2026-12-18,50000.0,51000.0,50000.0,True,Pasar Ciledug,Cabe Rawit Hijau,per_kg
 2026-12-19,50000.0,51000.0,50000.0,True,Pasar Ciledug,Cabe Rawit Hijau,per_kg
-2026-12-20,50000.0,51000.0,50000.0,False,Pasar Ciledug,Cabe Rawit Hijau,per_kg
+2026-12-20,50000.0,51000.0,50000.0,True,Pasar Ciledug,Cabe Rawit Hijau,per_kg
 2026-12-07,85000.0,79500.0,82000.0,True,Pasar Ciledug,Cabe Rawit Merah,per_kg
 2026-12-08,85000.0,79500.0,82000.0,True,Pasar Ciledug,Cabe Rawit Merah,per_kg
 2026-12-09,85000.0,79500.0,82000.0,True,Pasar Ciledug,Cabe Rawit Merah,per_kg
@@ -768,7 +768,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,90000.0,79500.0,82000.0,True,Pasar Ciledug,Cabe Rawit Merah,per_kg
 2026-12-18,90000.0,79500.0,82000.0,True,Pasar Ciledug,Cabe Rawit Merah,per_kg
 2026-12-19,90000.0,79500.0,82000.0,True,Pasar Ciledug,Cabe Rawit Merah,per_kg
-2026-12-20,90000.0,79500.0,82000.0,False,Pasar Ciledug,Cabe Rawit Merah,per_kg
+2026-12-20,80000.0,79500.0,82000.0,True,Pasar Ciledug,Cabe Rawit Merah,per_kg
 2026-12-07,80000.0,80000.0,80000.0,True,Pasar Ciledug,Cumi Asin,per_kg
 2026-12-08,80000.0,80000.0,80000.0,True,Pasar Ciledug,Cumi Asin,per_kg
 2026-12-09,80000.0,80000.0,80000.0,True,Pasar Ciledug,Cumi Asin,per_kg
@@ -782,7 +782,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,80000.0,80000.0,80000.0,True,Pasar Ciledug,Cumi Asin,per_kg
 2026-12-18,80000.0,80000.0,80000.0,True,Pasar Ciledug,Cumi Asin,per_kg
 2026-12-19,80000.0,80000.0,80000.0,False,Pasar Ciledug,Cumi Asin,per_kg
-2026-12-20,80000.0,80000.0,80000.0,False,Pasar Ciledug,Cumi Asin,per_kg
+2026-12-20,80000.0,80000.0,80000.0,True,Pasar Ciledug,Cumi Asin,per_kg
 2026-12-07,38000.0,38000.0,38000.0,True,Pasar Ciledug,Daging Ayam Broiler,per_kg
 2026-12-08,38000.0,38000.0,38000.0,True,Pasar Ciledug,Daging Ayam Broiler,per_kg
 2026-12-09,38000.0,38000.0,38000.0,True,Pasar Ciledug,Daging Ayam Broiler,per_kg
@@ -796,7 +796,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,40000.0,38000.0,38000.0,True,Pasar Ciledug,Daging Ayam Broiler,per_kg
 2026-12-18,40000.0,38000.0,38000.0,True,Pasar Ciledug,Daging Ayam Broiler,per_kg
 2026-12-19,40000.0,38000.0,38000.0,True,Pasar Ciledug,Daging Ayam Broiler,per_kg
-2026-12-20,40000.0,38000.0,38000.0,False,Pasar Ciledug,Daging Ayam Broiler,per_kg
+2026-12-20,40000.0,38000.0,38000.0,True,Pasar Ciledug,Daging Ayam Broiler,per_kg
 2026-12-07,170000.0,170000.0,170000.0,True,Pasar Ciledug,Daging Kambing,per_kg
 2026-12-08,170000.0,170000.0,170000.0,True,Pasar Ciledug,Daging Kambing,per_kg
 2026-12-09,170000.0,170000.0,170000.0,True,Pasar Ciledug,Daging Kambing,per_kg
@@ -810,7 +810,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,170000.0,170000.0,170000.0,True,Pasar Ciledug,Daging Kambing,per_kg
 2026-12-18,170000.0,170000.0,170000.0,True,Pasar Ciledug,Daging Kambing,per_kg
 2026-12-19,170000.0,170000.0,170000.0,False,Pasar Ciledug,Daging Kambing,per_kg
-2026-12-20,170000.0,170000.0,170000.0,False,Pasar Ciledug,Daging Kambing,per_kg
+2026-12-20,170000.0,170000.0,170000.0,True,Pasar Ciledug,Daging Kambing,per_kg
 2026-12-07,110000.0,110000.0,110000.0,True,Pasar Ciledug,Daging Sapi Kw 2,per_kg
 2026-12-08,110000.0,110000.0,110000.0,True,Pasar Ciledug,Daging Sapi Kw 2,per_kg
 2026-12-09,110000.0,110000.0,110000.0,True,Pasar Ciledug,Daging Sapi Kw 2,per_kg
@@ -824,7 +824,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,110000.0,110000.0,110000.0,True,Pasar Ciledug,Daging Sapi Kw 2,per_kg
 2026-12-18,110000.0,110000.0,110000.0,True,Pasar Ciledug,Daging Sapi Kw 2,per_kg
 2026-12-19,110000.0,110000.0,110000.0,False,Pasar Ciledug,Daging Sapi Kw 2,per_kg
-2026-12-20,110000.0,110000.0,110000.0,False,Pasar Ciledug,Daging Sapi Kw 2,per_kg
+2026-12-20,110000.0,110000.0,110000.0,True,Pasar Ciledug,Daging Sapi Kw 2,per_kg
 2026-12-07,160000.0,160000.0,160000.0,True,Pasar Ciledug,Daging Sapi Murni,per_kg
 2026-12-08,160000.0,160000.0,160000.0,True,Pasar Ciledug,Daging Sapi Murni,per_kg
 2026-12-09,160000.0,160000.0,160000.0,True,Pasar Ciledug,Daging Sapi Murni,per_kg
@@ -838,7 +838,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,160000.0,160000.0,160000.0,True,Pasar Ciledug,Daging Sapi Murni,per_kg
 2026-12-18,160000.0,160000.0,160000.0,True,Pasar Ciledug,Daging Sapi Murni,per_kg
 2026-12-19,160000.0,160000.0,160000.0,True,Pasar Ciledug,Daging Sapi Murni,per_kg
-2026-12-20,160000.0,160000.0,160000.0,False,Pasar Ciledug,Daging Sapi Murni,per_kg
+2026-12-20,160000.0,160000.0,160000.0,True,Pasar Ciledug,Daging Sapi Murni,per_kg
 2026-12-07,2500.0,2500.0,2500.0,True,Pasar Ciledug,Garam Beryodium,per_bungkus
 2026-12-08,2500.0,2500.0,2500.0,True,Pasar Ciledug,Garam Beryodium,per_bungkus
 2026-12-09,2500.0,2500.0,2500.0,True,Pasar Ciledug,Garam Beryodium,per_bungkus
@@ -852,7 +852,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,2500.0,2500.0,2500.0,True,Pasar Ciledug,Garam Beryodium,per_bungkus
 2026-12-18,2500.0,2500.0,2500.0,True,Pasar Ciledug,Garam Beryodium,per_bungkus
 2026-12-19,2500.0,2500.0,2500.0,True,Pasar Ciledug,Garam Beryodium,per_bungkus
-2026-12-20,2500.0,2500.0,2500.0,False,Pasar Ciledug,Garam Beryodium,per_bungkus
+2026-12-20,2500.0,2500.0,2500.0,True,Pasar Ciledug,Garam Beryodium,per_bungkus
 2026-12-07,19000.0,19000.0,19000.0,True,Pasar Ciledug,Gula Batu,per_kg
 2026-12-08,19000.0,19000.0,19000.0,True,Pasar Ciledug,Gula Batu,per_kg
 2026-12-09,19000.0,19000.0,19000.0,True,Pasar Ciledug,Gula Batu,per_kg
@@ -866,7 +866,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,19000.0,19000.0,19000.0,True,Pasar Ciledug,Gula Batu,per_kg
 2026-12-18,19000.0,19000.0,19000.0,True,Pasar Ciledug,Gula Batu,per_kg
 2026-12-19,19000.0,19000.0,19000.0,True,Pasar Ciledug,Gula Batu,per_kg
-2026-12-20,19000.0,19000.0,19000.0,False,Pasar Ciledug,Gula Batu,per_kg
+2026-12-20,19000.0,19000.0,19000.0,True,Pasar Ciledug,Gula Batu,per_kg
 2026-12-07,18000.0,18000.0,18000.0,True,Pasar Ciledug,Gula Merah,per_kg
 2026-12-08,18000.0,18000.0,18000.0,True,Pasar Ciledug,Gula Merah,per_kg
 2026-12-09,18000.0,18000.0,18000.0,True,Pasar Ciledug,Gula Merah,per_kg
@@ -880,7 +880,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,18000.0,18000.0,18000.0,True,Pasar Ciledug,Gula Merah,per_kg
 2026-12-18,18000.0,18000.0,18000.0,True,Pasar Ciledug,Gula Merah,per_kg
 2026-12-19,18000.0,18000.0,18000.0,True,Pasar Ciledug,Gula Merah,per_kg
-2026-12-20,18000.0,18000.0,18000.0,False,Pasar Ciledug,Gula Merah,per_kg
+2026-12-20,18000.0,18000.0,18000.0,True,Pasar Ciledug,Gula Merah,per_kg
 2026-12-07,19000.0,19000.0,19000.0,True,Pasar Ciledug,Gula Pasir Lokal,per_kg
 2026-12-08,19000.0,19000.0,19000.0,True,Pasar Ciledug,Gula Pasir Lokal,per_kg
 2026-12-09,21000.0,19000.0,19000.0,True,Pasar Ciledug,Gula Pasir Lokal,per_kg
@@ -894,7 +894,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,19000.0,19000.0,19000.0,True,Pasar Ciledug,Gula Pasir Lokal,per_kg
 2026-12-18,19000.0,19000.0,19000.0,True,Pasar Ciledug,Gula Pasir Lokal,per_kg
 2026-12-19,19000.0,19000.0,19000.0,True,Pasar Ciledug,Gula Pasir Lokal,per_kg
-2026-12-20,19000.0,19000.0,19000.0,False,Pasar Ciledug,Gula Pasir Lokal,per_kg
+2026-12-20,19000.0,19000.0,19000.0,True,Pasar Ciledug,Gula Pasir Lokal,per_kg
 2026-12-07,40000.0,40000.0,40000.0,True,Pasar Ciledug,Ikan Asin Tiga Wajan,per_kg
 2026-12-08,40000.0,40000.0,40000.0,True,Pasar Ciledug,Ikan Asin Tiga Wajan,per_kg
 2026-12-09,40000.0,40000.0,40000.0,True,Pasar Ciledug,Ikan Asin Tiga Wajan,per_kg
@@ -908,7 +908,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,40000.0,40000.0,40000.0,True,Pasar Ciledug,Ikan Asin Tiga Wajan,per_kg
 2026-12-18,40000.0,40000.0,40000.0,True,Pasar Ciledug,Ikan Asin Tiga Wajan,per_kg
 2026-12-19,40000.0,40000.0,40000.0,False,Pasar Ciledug,Ikan Asin Tiga Wajan,per_kg
-2026-12-20,40000.0,40000.0,40000.0,False,Pasar Ciledug,Ikan Asin Tiga Wajan,per_kg
+2026-12-20,40000.0,40000.0,40000.0,True,Pasar Ciledug,Ikan Asin Tiga Wajan,per_kg
 2026-12-07,38000.0,38000.0,38000.0,True,Pasar Ciledug,Ikan Bandeng,per_kg
 2026-12-08,38000.0,38000.0,38000.0,True,Pasar Ciledug,Ikan Bandeng,per_kg
 2026-12-09,38000.0,38000.0,38000.0,True,Pasar Ciledug,Ikan Bandeng,per_kg
@@ -922,7 +922,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,38000.0,38000.0,38000.0,True,Pasar Ciledug,Ikan Bandeng,per_kg
 2026-12-18,38000.0,38000.0,38000.0,True,Pasar Ciledug,Ikan Bandeng,per_kg
 2026-12-19,38000.0,38000.0,38000.0,False,Pasar Ciledug,Ikan Bandeng,per_kg
-2026-12-20,38000.0,38000.0,38000.0,False,Pasar Ciledug,Ikan Bandeng,per_kg
+2026-12-20,38000.0,38000.0,38000.0,True,Pasar Ciledug,Ikan Bandeng,per_kg
 2026-12-07,50000.0,50000.0,50000.0,True,Pasar Ciledug,Ikan Kembung,per_kg
 2026-12-08,50000.0,50000.0,50000.0,True,Pasar Ciledug,Ikan Kembung,per_kg
 2026-12-09,50000.0,50000.0,50000.0,True,Pasar Ciledug,Ikan Kembung,per_kg
@@ -936,7 +936,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,50000.0,50000.0,50000.0,True,Pasar Ciledug,Ikan Kembung,per_kg
 2026-12-18,50000.0,50000.0,50000.0,True,Pasar Ciledug,Ikan Kembung,per_kg
 2026-12-19,50000.0,50000.0,50000.0,True,Pasar Ciledug,Ikan Kembung,per_kg
-2026-12-20,50000.0,50000.0,50000.0,False,Pasar Ciledug,Ikan Kembung,per_kg
+2026-12-20,45000.0,50000.0,50000.0,True,Pasar Ciledug,Ikan Kembung,per_kg
 2026-12-07,32000.0,32000.0,32000.0,True,Pasar Ciledug,Ikan Mas,per_kg
 2026-12-08,32000.0,32000.0,32000.0,True,Pasar Ciledug,Ikan Mas,per_kg
 2026-12-09,32000.0,32000.0,32000.0,True,Pasar Ciledug,Ikan Mas,per_kg
@@ -950,7 +950,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,32000.0,32000.0,32000.0,True,Pasar Ciledug,Ikan Mas,per_kg
 2026-12-18,32000.0,32000.0,32000.0,True,Pasar Ciledug,Ikan Mas,per_kg
 2026-12-19,32000.0,32000.0,32000.0,False,Pasar Ciledug,Ikan Mas,per_kg
-2026-12-20,32000.0,32000.0,32000.0,False,Pasar Ciledug,Ikan Mas,per_kg
+2026-12-20,32000.0,32000.0,32000.0,True,Pasar Ciledug,Ikan Mas,per_kg
 2026-12-07,30000.0,30000.0,30000.0,True,Pasar Ciledug,Ikan Tongkol,per_kg
 2026-12-08,30000.0,30000.0,30000.0,True,Pasar Ciledug,Ikan Tongkol,per_kg
 2026-12-09,30000.0,30000.0,30000.0,True,Pasar Ciledug,Ikan Tongkol,per_kg
@@ -964,7 +964,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,30000.0,30000.0,30000.0,True,Pasar Ciledug,Ikan Tongkol,per_kg
 2026-12-18,30000.0,30000.0,30000.0,True,Pasar Ciledug,Ikan Tongkol,per_kg
 2026-12-19,30000.0,30000.0,30000.0,False,Pasar Ciledug,Ikan Tongkol,per_kg
-2026-12-20,30000.0,30000.0,30000.0,False,Pasar Ciledug,Ikan Tongkol,per_kg
+2026-12-20,30000.0,30000.0,30000.0,True,Pasar Ciledug,Ikan Tongkol,per_kg
 2026-12-07,3000.0,3000.0,3000.0,True,Pasar Ciledug,Indomie Kari Ayam,per_bungkus
 2026-12-08,3000.0,3000.0,3000.0,True,Pasar Ciledug,Indomie Kari Ayam,per_bungkus
 2026-12-09,3000.0,3000.0,3000.0,True,Pasar Ciledug,Indomie Kari Ayam,per_bungkus
@@ -978,7 +978,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,3000.0,3000.0,3000.0,True,Pasar Ciledug,Indomie Kari Ayam,per_bungkus
 2026-12-18,3000.0,3000.0,3000.0,True,Pasar Ciledug,Indomie Kari Ayam,per_bungkus
 2026-12-19,3000.0,3000.0,3000.0,True,Pasar Ciledug,Indomie Kari Ayam,per_bungkus
-2026-12-20,3000.0,3000.0,3000.0,False,Pasar Ciledug,Indomie Kari Ayam,per_bungkus
+2026-12-20,3000.0,3000.0,3000.0,True,Pasar Ciledug,Indomie Kari Ayam,per_bungkus
 2026-12-07,10000.0,10000.0,10000.0,True,Pasar Ciledug,Jagung Pipilan,per_kg
 2026-12-08,10000.0,10000.0,10000.0,True,Pasar Ciledug,Jagung Pipilan,per_kg
 2026-12-09,10000.0,10000.0,10000.0,True,Pasar Ciledug,Jagung Pipilan,per_kg
@@ -992,7 +992,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,10000.0,10000.0,10000.0,True,Pasar Ciledug,Jagung Pipilan,per_kg
 2026-12-18,10000.0,10000.0,10000.0,True,Pasar Ciledug,Jagung Pipilan,per_kg
 2026-12-19,10000.0,10000.0,10000.0,True,Pasar Ciledug,Jagung Pipilan,per_kg
-2026-12-20,10000.0,10000.0,10000.0,False,Pasar Ciledug,Jagung Pipilan,per_kg
+2026-12-20,10000.0,10000.0,10000.0,True,Pasar Ciledug,Jagung Pipilan,per_kg
 2026-12-07,28000.0,28000.0,28000.0,True,Pasar Ciledug,Kacang Hijau,per_kg
 2026-12-08,28000.0,28000.0,28000.0,True,Pasar Ciledug,Kacang Hijau,per_kg
 2026-12-09,28000.0,28000.0,28000.0,True,Pasar Ciledug,Kacang Hijau,per_kg
@@ -1006,7 +1006,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,28000.0,28000.0,28000.0,True,Pasar Ciledug,Kacang Hijau,per_kg
 2026-12-18,28000.0,28000.0,28000.0,True,Pasar Ciledug,Kacang Hijau,per_kg
 2026-12-19,28000.0,28000.0,28000.0,True,Pasar Ciledug,Kacang Hijau,per_kg
-2026-12-20,28000.0,28000.0,28000.0,False,Pasar Ciledug,Kacang Hijau,per_kg
+2026-12-20,28000.0,28000.0,28000.0,True,Pasar Ciledug,Kacang Hijau,per_kg
 2026-12-07,14000.0,14000.0,14000.0,True,Pasar Ciledug,Kacang Kedelai Impor,per_kg
 2026-12-08,14000.0,14000.0,14000.0,True,Pasar Ciledug,Kacang Kedelai Impor,per_kg
 2026-12-09,14000.0,14000.0,14000.0,True,Pasar Ciledug,Kacang Kedelai Impor,per_kg
@@ -1019,8 +1019,8 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-16,16000.0,14000.0,14000.0,True,Pasar Ciledug,Kacang Kedelai Impor,per_kg
 2026-12-17,16000.0,14000.0,14000.0,True,Pasar Ciledug,Kacang Kedelai Impor,per_kg
 2026-12-18,16000.0,14000.0,14000.0,True,Pasar Ciledug,Kacang Kedelai Impor,per_kg
-2026-12-19,16000.0,14000.0,14000.0,False,Pasar Ciledug,Kacang Kedelai Impor,per_kg
-2026-12-20,16000.0,14000.0,14000.0,False,Pasar Ciledug,Kacang Kedelai Impor,per_kg
+2026-12-19,14500.0,14000.0,14000.0,False,Pasar Ciledug,Kacang Kedelai Impor,per_kg
+2026-12-20,13000.0,14000.0,14000.0,True,Pasar Ciledug,Kacang Kedelai Impor,per_kg
 2026-12-07,13000.0,13000.0,13000.0,True,Pasar Ciledug,Kacang Kedelai Lokal,per_kg
 2026-12-08,13000.0,13000.0,13000.0,True,Pasar Ciledug,Kacang Kedelai Lokal,per_kg
 2026-12-09,13000.0,13000.0,13000.0,True,Pasar Ciledug,Kacang Kedelai Lokal,per_kg
@@ -1033,8 +1033,8 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-16,15000.0,13000.0,13000.0,True,Pasar Ciledug,Kacang Kedelai Lokal,per_kg
 2026-12-17,15000.0,13000.0,13000.0,True,Pasar Ciledug,Kacang Kedelai Lokal,per_kg
 2026-12-18,15000.0,13000.0,13000.0,True,Pasar Ciledug,Kacang Kedelai Lokal,per_kg
-2026-12-19,15000.0,13000.0,13000.0,False,Pasar Ciledug,Kacang Kedelai Lokal,per_kg
-2026-12-20,15000.0,13000.0,13000.0,False,Pasar Ciledug,Kacang Kedelai Lokal,per_kg
+2026-12-19,13500.0,13000.0,13000.0,False,Pasar Ciledug,Kacang Kedelai Lokal,per_kg
+2026-12-20,12000.0,13000.0,13000.0,True,Pasar Ciledug,Kacang Kedelai Lokal,per_kg
 2026-12-07,42000.0,42000.0,42000.0,True,Pasar Ciledug,Kacang Tanah/Suuk,per_kg
 2026-12-08,42000.0,42000.0,42000.0,True,Pasar Ciledug,Kacang Tanah/Suuk,per_kg
 2026-12-09,42000.0,42000.0,42000.0,True,Pasar Ciledug,Kacang Tanah/Suuk,per_kg
@@ -1048,7 +1048,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,42000.0,42000.0,42000.0,True,Pasar Ciledug,Kacang Tanah/Suuk,per_kg
 2026-12-18,42000.0,42000.0,42000.0,True,Pasar Ciledug,Kacang Tanah/Suuk,per_kg
 2026-12-19,42000.0,42000.0,42000.0,True,Pasar Ciledug,Kacang Tanah/Suuk,per_kg
-2026-12-20,42000.0,42000.0,42000.0,False,Pasar Ciledug,Kacang Tanah/Suuk,per_kg
+2026-12-20,42000.0,42000.0,42000.0,True,Pasar Ciledug,Kacang Tanah/Suuk,per_kg
 2026-12-07,18000.0,18000.0,18000.0,True,Pasar Ciledug,Kentang,per_kg
 2026-12-08,18000.0,18000.0,18000.0,True,Pasar Ciledug,Kentang,per_kg
 2026-12-09,18000.0,18000.0,18000.0,True,Pasar Ciledug,Kentang,per_kg
@@ -1062,7 +1062,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,20000.0,18000.0,18000.0,True,Pasar Ciledug,Kentang,per_kg
 2026-12-18,20000.0,18000.0,18000.0,True,Pasar Ciledug,Kentang,per_kg
 2026-12-19,20000.0,18000.0,18000.0,False,Pasar Ciledug,Kentang,per_kg
-2026-12-20,20000.0,18000.0,18000.0,False,Pasar Ciledug,Kentang,per_kg
+2026-12-20,20000.0,18000.0,18000.0,True,Pasar Ciledug,Kentang,per_kg
 2026-12-07,14000.0,12000.0,12000.0,True,Pasar Ciledug,Kol,per_kg
 2026-12-08,14000.0,12000.0,12000.0,True,Pasar Ciledug,Kol,per_kg
 2026-12-09,14000.0,12000.0,12000.0,True,Pasar Ciledug,Kol,per_kg
@@ -1076,7 +1076,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,14000.0,12000.0,12000.0,True,Pasar Ciledug,Kol,per_kg
 2026-12-18,14000.0,12000.0,12000.0,True,Pasar Ciledug,Kol,per_kg
 2026-12-19,14000.0,12000.0,12000.0,False,Pasar Ciledug,Kol,per_kg
-2026-12-20,14000.0,12000.0,12000.0,False,Pasar Ciledug,Kol,per_kg
+2026-12-20,14000.0,12000.0,12000.0,True,Pasar Ciledug,Kol,per_kg
 2026-12-07,9500.0,9500.0,9500.0,True,Pasar Ciledug,Margarine Blue Band,per_bungkus
 2026-12-08,9500.0,9500.0,9500.0,True,Pasar Ciledug,Margarine Blue Band,per_bungkus
 2026-12-09,9500.0,9500.0,9500.0,True,Pasar Ciledug,Margarine Blue Band,per_bungkus
@@ -1090,7 +1090,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,9500.0,9500.0,9500.0,True,Pasar Ciledug,Margarine Blue Band,per_bungkus
 2026-12-18,9500.0,9500.0,9500.0,True,Pasar Ciledug,Margarine Blue Band,per_bungkus
 2026-12-19,9500.0,9500.0,9500.0,False,Pasar Ciledug,Margarine Blue Band,per_bungkus
-2026-12-20,9500.0,9500.0,9500.0,False,Pasar Ciledug,Margarine Blue Band,per_bungkus
+2026-12-20,9500.0,9500.0,9500.0,True,Pasar Ciledug,Margarine Blue Band,per_bungkus
 2026-12-07,7000.0,7000.0,7000.0,True,Pasar Ciledug,Margarine Simas,per_bungkus
 2026-12-08,7000.0,7000.0,7000.0,True,Pasar Ciledug,Margarine Simas,per_bungkus
 2026-12-09,7000.0,7000.0,7000.0,True,Pasar Ciledug,Margarine Simas,per_bungkus
@@ -1104,7 +1104,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,7000.0,7000.0,7000.0,True,Pasar Ciledug,Margarine Simas,per_bungkus
 2026-12-18,7000.0,7000.0,7000.0,True,Pasar Ciledug,Margarine Simas,per_bungkus
 2026-12-19,7000.0,7000.0,7000.0,False,Pasar Ciledug,Margarine Simas,per_bungkus
-2026-12-20,7000.0,7000.0,7000.0,False,Pasar Ciledug,Margarine Simas,per_bungkus
+2026-12-20,7000.0,7000.0,7000.0,True,Pasar Ciledug,Margarine Simas,per_bungkus
 2026-12-07,21000.0,21000.0,21000.0,True,Pasar Ciledug,Minyak Goreng Curah,per_liter
 2026-12-08,21000.0,21000.0,21000.0,True,Pasar Ciledug,Minyak Goreng Curah,per_liter
 2026-12-09,21000.0,21000.0,21000.0,True,Pasar Ciledug,Minyak Goreng Curah,per_liter
@@ -1118,7 +1118,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,21000.0,21000.0,21000.0,True,Pasar Ciledug,Minyak Goreng Curah,per_liter
 2026-12-18,21000.0,21000.0,21000.0,True,Pasar Ciledug,Minyak Goreng Curah,per_liter
 2026-12-19,21000.0,21000.0,21000.0,True,Pasar Ciledug,Minyak Goreng Curah,per_liter
-2026-12-20,21000.0,21000.0,21000.0,False,Pasar Ciledug,Minyak Goreng Curah,per_liter
+2026-12-20,21000.0,21000.0,21000.0,True,Pasar Ciledug,Minyak Goreng Curah,per_liter
 2026-12-07,22000.0,22000.0,22000.0,True,Pasar Ciledug,Minyak Goreng Tropical,per_liter
 2026-12-08,22000.0,22000.0,22000.0,True,Pasar Ciledug,Minyak Goreng Tropical,per_liter
 2026-12-09,22000.0,22000.0,22000.0,True,Pasar Ciledug,Minyak Goreng Tropical,per_liter
@@ -1132,7 +1132,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,22000.0,22000.0,22000.0,True,Pasar Ciledug,Minyak Goreng Tropical,per_liter
 2026-12-18,22000.0,22000.0,22000.0,True,Pasar Ciledug,Minyak Goreng Tropical,per_liter
 2026-12-19,22000.0,22000.0,22000.0,False,Pasar Ciledug,Minyak Goreng Tropical,per_liter
-2026-12-20,22000.0,22000.0,22000.0,False,Pasar Ciledug,Minyak Goreng Tropical,per_liter
+2026-12-20,22000.0,22000.0,22000.0,True,Pasar Ciledug,Minyak Goreng Tropical,per_liter
 2026-12-07,12000.0,12000.0,12000.0,True,Pasar Ciledug,Sawi Hijau,per_kg
 2026-12-08,12000.0,12000.0,12000.0,True,Pasar Ciledug,Sawi Hijau,per_kg
 2026-12-09,12000.0,12000.0,12000.0,True,Pasar Ciledug,Sawi Hijau,per_kg
@@ -1146,7 +1146,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,12000.0,12000.0,12000.0,True,Pasar Ciledug,Sawi Hijau,per_kg
 2026-12-18,12000.0,12000.0,12000.0,True,Pasar Ciledug,Sawi Hijau,per_kg
 2026-12-19,12000.0,12000.0,12000.0,False,Pasar Ciledug,Sawi Hijau,per_kg
-2026-12-20,12000.0,12000.0,12000.0,False,Pasar Ciledug,Sawi Hijau,per_kg
+2026-12-20,12000.0,12000.0,12000.0,True,Pasar Ciledug,Sawi Hijau,per_kg
 2026-12-07,14000.0,14000.0,14000.0,True,Pasar Ciledug,Sawi Petsay,per_kg
 2026-12-08,14000.0,14000.0,14000.0,True,Pasar Ciledug,Sawi Petsay,per_kg
 2026-12-09,14000.0,14000.0,14000.0,True,Pasar Ciledug,Sawi Petsay,per_kg
@@ -1160,7 +1160,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,14000.0,14000.0,14000.0,True,Pasar Ciledug,Sawi Petsay,per_kg
 2026-12-18,14000.0,14000.0,14000.0,True,Pasar Ciledug,Sawi Petsay,per_kg
 2026-12-19,14000.0,14000.0,14000.0,False,Pasar Ciledug,Sawi Petsay,per_kg
-2026-12-20,14000.0,14000.0,14000.0,False,Pasar Ciledug,Sawi Petsay,per_kg
+2026-12-20,14000.0,14000.0,14000.0,True,Pasar Ciledug,Sawi Petsay,per_kg
 2026-12-07,6000.0,7000.0,7000.0,True,Pasar Ciledug,Singkong,per_kg
 2026-12-08,6000.0,7000.0,7000.0,True,Pasar Ciledug,Singkong,per_kg
 2026-12-09,6000.0,7000.0,7000.0,True,Pasar Ciledug,Singkong,per_kg
@@ -1174,7 +1174,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,6000.0,7000.0,7000.0,True,Pasar Ciledug,Singkong,per_kg
 2026-12-18,6000.0,7000.0,7000.0,True,Pasar Ciledug,Singkong,per_kg
 2026-12-19,6000.0,7000.0,7000.0,True,Pasar Ciledug,Singkong,per_kg
-2026-12-20,6000.0,7000.0,7000.0,False,Pasar Ciledug,Singkong,per_kg
+2026-12-20,6000.0,7000.0,7000.0,True,Pasar Ciledug,Singkong,per_kg
 2026-12-07,30000.0,30000.0,30000.0,False,Pasar Ciledug,Susu Bubuk Putih Indomilk,per_kotak
 2026-12-08,30000.0,30000.0,30000.0,False,Pasar Ciledug,Susu Bubuk Putih Indomilk,per_kotak
 2026-12-09,30000.0,30000.0,30000.0,False,Pasar Ciledug,Susu Bubuk Putih Indomilk,per_kotak
@@ -1202,7 +1202,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,12500.0,12500.0,12500.0,True,Pasar Ciledug,Susu Kental Manis Bendera Cokelat,per_kaleng
 2026-12-18,12500.0,12500.0,12500.0,True,Pasar Ciledug,Susu Kental Manis Bendera Cokelat,per_kaleng
 2026-12-19,12500.0,12500.0,12500.0,False,Pasar Ciledug,Susu Kental Manis Bendera Cokelat,per_kaleng
-2026-12-20,12500.0,12500.0,12500.0,False,Pasar Ciledug,Susu Kental Manis Bendera Cokelat,per_kaleng
+2026-12-20,12500.0,12500.0,12500.0,True,Pasar Ciledug,Susu Kental Manis Bendera Cokelat,per_kaleng
 2026-12-07,12500.0,12500.0,12500.0,True,Pasar Ciledug,Susu Kental Manis Bendera Putih,per_kaleng
 2026-12-08,12500.0,12500.0,12500.0,True,Pasar Ciledug,Susu Kental Manis Bendera Putih,per_kaleng
 2026-12-09,12500.0,12500.0,12500.0,True,Pasar Ciledug,Susu Kental Manis Bendera Putih,per_kaleng
@@ -1216,7 +1216,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,12500.0,12500.0,12500.0,True,Pasar Ciledug,Susu Kental Manis Bendera Putih,per_kaleng
 2026-12-18,12500.0,12500.0,12500.0,True,Pasar Ciledug,Susu Kental Manis Bendera Putih,per_kaleng
 2026-12-19,12500.0,12500.0,12500.0,True,Pasar Ciledug,Susu Kental Manis Bendera Putih,per_kaleng
-2026-12-20,12500.0,12500.0,12500.0,False,Pasar Ciledug,Susu Kental Manis Bendera Putih,per_kaleng
+2026-12-20,12500.0,12500.0,12500.0,True,Pasar Ciledug,Susu Kental Manis Bendera Putih,per_kaleng
 2026-12-07,11000.0,11000.0,11000.0,True,Pasar Ciledug,Susu Kental Manis Indomilk,per_kaleng
 2026-12-08,11000.0,11000.0,11000.0,True,Pasar Ciledug,Susu Kental Manis Indomilk,per_kaleng
 2026-12-09,11000.0,11000.0,11000.0,True,Pasar Ciledug,Susu Kental Manis Indomilk,per_kaleng
@@ -1230,7 +1230,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,11000.0,11000.0,11000.0,True,Pasar Ciledug,Susu Kental Manis Indomilk,per_kaleng
 2026-12-18,11000.0,11000.0,11000.0,True,Pasar Ciledug,Susu Kental Manis Indomilk,per_kaleng
 2026-12-19,11000.0,11000.0,11000.0,True,Pasar Ciledug,Susu Kental Manis Indomilk,per_kaleng
-2026-12-20,11000.0,11000.0,11000.0,False,Pasar Ciledug,Susu Kental Manis Indomilk,per_kaleng
+2026-12-20,11000.0,11000.0,11000.0,True,Pasar Ciledug,Susu Kental Manis Indomilk,per_kaleng
 2026-12-07,11000.0,11000.0,11000.0,True,Pasar Ciledug,Susu Kental Manis Indomilk Cokelat,per_kaleng
 2026-12-08,11000.0,11000.0,11000.0,True,Pasar Ciledug,Susu Kental Manis Indomilk Cokelat,per_kaleng
 2026-12-09,11000.0,11000.0,11000.0,True,Pasar Ciledug,Susu Kental Manis Indomilk Cokelat,per_kaleng
@@ -1244,7 +1244,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,11000.0,11000.0,11000.0,True,Pasar Ciledug,Susu Kental Manis Indomilk Cokelat,per_kaleng
 2026-12-18,11000.0,11000.0,11000.0,True,Pasar Ciledug,Susu Kental Manis Indomilk Cokelat,per_kaleng
 2026-12-19,11000.0,11000.0,11000.0,False,Pasar Ciledug,Susu Kental Manis Indomilk Cokelat,per_kaleng
-2026-12-20,11000.0,11000.0,11000.0,False,Pasar Ciledug,Susu Kental Manis Indomilk Cokelat,per_kaleng
+2026-12-20,11000.0,11000.0,11000.0,True,Pasar Ciledug,Susu Kental Manis Indomilk Cokelat,per_kaleng
 2026-12-07,28000.0,27000.0,27000.0,True,Pasar Ciledug,Telur Ayam Broiler,per_kg
 2026-12-08,28000.0,27000.0,27000.0,True,Pasar Ciledug,Telur Ayam Broiler,per_kg
 2026-12-09,28000.0,27000.0,27000.0,True,Pasar Ciledug,Telur Ayam Broiler,per_kg
@@ -1258,7 +1258,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,29000.0,27000.0,27000.0,True,Pasar Ciledug,Telur Ayam Broiler,per_kg
 2026-12-18,29000.0,27000.0,27000.0,True,Pasar Ciledug,Telur Ayam Broiler,per_kg
 2026-12-19,29000.0,27000.0,27000.0,True,Pasar Ciledug,Telur Ayam Broiler,per_kg
-2026-12-20,29000.0,27000.0,27000.0,False,Pasar Ciledug,Telur Ayam Broiler,per_kg
+2026-12-20,29000.0,27000.0,27000.0,True,Pasar Ciledug,Telur Ayam Broiler,per_kg
 2026-12-07,3500.0,3500.0,3500.0,True,Pasar Ciledug,Telur Ayam Kampung,per_butir
 2026-12-08,3500.0,3500.0,3500.0,True,Pasar Ciledug,Telur Ayam Kampung,per_butir
 2026-12-09,3500.0,3500.0,3500.0,True,Pasar Ciledug,Telur Ayam Kampung,per_butir
@@ -1272,7 +1272,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,3500.0,3500.0,3500.0,True,Pasar Ciledug,Telur Ayam Kampung,per_butir
 2026-12-18,3500.0,3500.0,3500.0,True,Pasar Ciledug,Telur Ayam Kampung,per_butir
 2026-12-19,3500.0,3500.0,3500.0,True,Pasar Ciledug,Telur Ayam Kampung,per_butir
-2026-12-20,3500.0,3500.0,3500.0,False,Pasar Ciledug,Telur Ayam Kampung,per_butir
+2026-12-20,3500.0,3500.0,3500.0,True,Pasar Ciledug,Telur Ayam Kampung,per_butir
 2026-12-07,4000.0,4000.0,4000.0,True,Pasar Ciledug,Telur Bebek Asin,per_butir
 2026-12-08,4000.0,4000.0,4000.0,True,Pasar Ciledug,Telur Bebek Asin,per_butir
 2026-12-09,4000.0,4000.0,4000.0,True,Pasar Ciledug,Telur Bebek Asin,per_butir
@@ -1286,7 +1286,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,4000.0,4000.0,4000.0,True,Pasar Ciledug,Telur Bebek Asin,per_butir
 2026-12-18,4000.0,4000.0,4000.0,True,Pasar Ciledug,Telur Bebek Asin,per_butir
 2026-12-19,4000.0,4000.0,4000.0,False,Pasar Ciledug,Telur Bebek Asin,per_butir
-2026-12-20,4000.0,4000.0,4000.0,False,Pasar Ciledug,Telur Bebek Asin,per_butir
+2026-12-20,4000.0,4000.0,4000.0,True,Pasar Ciledug,Telur Bebek Asin,per_butir
 2026-12-07,3500.0,3500.0,3500.0,True,Pasar Ciledug,Telur Bebek Mentah,per_butir
 2026-12-08,3500.0,3500.0,3500.0,True,Pasar Ciledug,Telur Bebek Mentah,per_butir
 2026-12-09,3500.0,3500.0,3500.0,True,Pasar Ciledug,Telur Bebek Mentah,per_butir
@@ -1300,7 +1300,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,3500.0,3500.0,3500.0,True,Pasar Ciledug,Telur Bebek Mentah,per_butir
 2026-12-18,3500.0,3500.0,3500.0,True,Pasar Ciledug,Telur Bebek Mentah,per_butir
 2026-12-19,3500.0,3500.0,3500.0,False,Pasar Ciledug,Telur Bebek Mentah,per_butir
-2026-12-20,3500.0,3500.0,3500.0,False,Pasar Ciledug,Telur Bebek Mentah,per_butir
+2026-12-20,3500.0,3500.0,3500.0,True,Pasar Ciledug,Telur Bebek Mentah,per_butir
 2026-12-07,12000.0,12000.0,12000.0,True,Pasar Ciledug,Tepung Terigu Segi Tiga Biru,per_kg
 2026-12-08,12000.0,12000.0,12000.0,True,Pasar Ciledug,Tepung Terigu Segi Tiga Biru,per_kg
 2026-12-09,12000.0,12000.0,12000.0,True,Pasar Ciledug,Tepung Terigu Segi Tiga Biru,per_kg
@@ -1314,7 +1314,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,12000.0,12000.0,12000.0,True,Pasar Ciledug,Tepung Terigu Segi Tiga Biru,per_kg
 2026-12-18,12000.0,12000.0,12000.0,True,Pasar Ciledug,Tepung Terigu Segi Tiga Biru,per_kg
 2026-12-19,12000.0,12000.0,12000.0,True,Pasar Ciledug,Tepung Terigu Segi Tiga Biru,per_kg
-2026-12-20,12000.0,12000.0,12000.0,False,Pasar Ciledug,Tepung Terigu Segi Tiga Biru,per_kg
+2026-12-20,12000.0,12000.0,12000.0,True,Pasar Ciledug,Tepung Terigu Segi Tiga Biru,per_kg
 2026-12-07,80000.0,80000.0,80000.0,True,Pasar Ciledug,Teri Medan Kering,per_kg
 2026-12-08,80000.0,80000.0,80000.0,True,Pasar Ciledug,Teri Medan Kering,per_kg
 2026-12-09,80000.0,80000.0,80000.0,True,Pasar Ciledug,Teri Medan Kering,per_kg
@@ -1328,7 +1328,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,80000.0,80000.0,80000.0,True,Pasar Ciledug,Teri Medan Kering,per_kg
 2026-12-18,80000.0,80000.0,80000.0,True,Pasar Ciledug,Teri Medan Kering,per_kg
 2026-12-19,80000.0,80000.0,80000.0,True,Pasar Ciledug,Teri Medan Kering,per_kg
-2026-12-20,80000.0,80000.0,80000.0,False,Pasar Ciledug,Teri Medan Kering,per_kg
+2026-12-20,80000.0,80000.0,80000.0,True,Pasar Ciledug,Teri Medan Kering,per_kg
 2026-12-07,25000.0,25000.0,25000.0,True,Pasar Ciledug,Tomat Buah,per_kg
 2026-12-08,25000.0,25000.0,25000.0,True,Pasar Ciledug,Tomat Buah,per_kg
 2026-12-09,25000.0,25000.0,25000.0,True,Pasar Ciledug,Tomat Buah,per_kg
@@ -1342,7 +1342,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,25000.0,25000.0,25000.0,True,Pasar Ciledug,Tomat Buah,per_kg
 2026-12-18,25000.0,25000.0,25000.0,True,Pasar Ciledug,Tomat Buah,per_kg
 2026-12-19,25000.0,25000.0,25000.0,False,Pasar Ciledug,Tomat Buah,per_kg
-2026-12-20,25000.0,25000.0,25000.0,False,Pasar Ciledug,Tomat Buah,per_kg
+2026-12-20,25000.0,25000.0,25000.0,True,Pasar Ciledug,Tomat Buah,per_kg
 2026-12-07,15000.0,15000.0,15000.0,True,Pasar Ciledug,Tomat Sayur,per_kg
 2026-12-08,15000.0,15000.0,15000.0,True,Pasar Ciledug,Tomat Sayur,per_kg
 2026-12-09,15000.0,15000.0,15000.0,True,Pasar Ciledug,Tomat Sayur,per_kg
@@ -1356,7 +1356,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,15000.0,15000.0,15000.0,True,Pasar Ciledug,Tomat Sayur,per_kg
 2026-12-18,15000.0,15000.0,15000.0,True,Pasar Ciledug,Tomat Sayur,per_kg
 2026-12-19,15000.0,15000.0,15000.0,False,Pasar Ciledug,Tomat Sayur,per_kg
-2026-12-20,15000.0,15000.0,15000.0,False,Pasar Ciledug,Tomat Sayur,per_kg
+2026-12-20,15000.0,15000.0,15000.0,True,Pasar Ciledug,Tomat Sayur,per_kg
 2026-12-07,7000.0,7000.0,7000.0,True,Pasar Ciledug,Ubi Jalar,per_kg
 2026-12-08,7000.0,7000.0,7000.0,True,Pasar Ciledug,Ubi Jalar,per_kg
 2026-12-09,7000.0,7000.0,7000.0,True,Pasar Ciledug,Ubi Jalar,per_kg
@@ -1370,7 +1370,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,7000.0,7000.0,7000.0,True,Pasar Ciledug,Ubi Jalar,per_kg
 2026-12-18,7000.0,7000.0,7000.0,True,Pasar Ciledug,Ubi Jalar,per_kg
 2026-12-19,7000.0,7000.0,7000.0,True,Pasar Ciledug,Ubi Jalar,per_kg
-2026-12-20,7000.0,7000.0,7000.0,False,Pasar Ciledug,Ubi Jalar,per_kg
+2026-12-20,7000.0,7000.0,7000.0,True,Pasar Ciledug,Ubi Jalar,per_kg
 2026-12-07,70000.0,70000.0,70000.0,True,Pasar Ciledug,Udang,per_kg
 2026-12-08,70000.0,70000.0,70000.0,True,Pasar Ciledug,Udang,per_kg
 2026-12-09,70000.0,70000.0,70000.0,True,Pasar Ciledug,Udang,per_kg
@@ -1384,7 +1384,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,70000.0,70000.0,70000.0,True,Pasar Ciledug,Udang,per_kg
 2026-12-18,70000.0,70000.0,70000.0,True,Pasar Ciledug,Udang,per_kg
 2026-12-19,70000.0,70000.0,70000.0,False,Pasar Ciledug,Udang,per_kg
-2026-12-20,70000.0,70000.0,70000.0,False,Pasar Ciledug,Udang,per_kg
+2026-12-20,70000.0,70000.0,70000.0,True,Pasar Ciledug,Udang,per_kg
 2026-12-07,18000.0,15000.0,15000.0,True,Pasar Ciledug,Wortel,per_kg
 2026-12-08,18000.0,15000.0,15000.0,True,Pasar Ciledug,Wortel,per_kg
 2026-12-09,18000.0,15000.0,15000.0,True,Pasar Ciledug,Wortel,per_kg
@@ -1398,7 +1398,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,18000.0,15000.0,15000.0,True,Pasar Ciledug,Wortel,per_kg
 2026-12-18,18000.0,15000.0,15000.0,True,Pasar Ciledug,Wortel,per_kg
 2026-12-19,18000.0,15000.0,15000.0,False,Pasar Ciledug,Wortel,per_kg
-2026-12-20,18000.0,15000.0,15000.0,False,Pasar Ciledug,Wortel,per_kg
+2026-12-20,18000.0,15000.0,15000.0,True,Pasar Ciledug,Wortel,per_kg
 2026-12-07,30000.0,29500.0,30000.0,False,Pasar Cipeujeuh,Bawang Bombay,per_kg
 2026-12-08,30000.0,29500.0,30000.0,True,Pasar Cipeujeuh,Bawang Bombay,per_kg
 2026-12-09,30000.0,29500.0,30000.0,False,Pasar Cipeujeuh,Bawang Bombay,per_kg
@@ -2573,8 +2573,8 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-16,10000.0,10000.0,10000.0,True,Pasar Palimanan,Kol,per_kg
 2026-12-17,10000.0,10000.0,10000.0,True,Pasar Palimanan,Kol,per_kg
 2026-12-18,10000.0,10000.0,10000.0,True,Pasar Palimanan,Kol,per_kg
-2026-12-19,10000.0,10000.0,10000.0,True,Pasar Palimanan,Kol,per_kg
-2026-12-20,10000.0,10000.0,10000.0,True,Pasar Palimanan,Kol,per_kg
+2026-12-19,13500.0,10000.0,10000.0,True,Pasar Palimanan,Kol,per_kg
+2026-12-20,17000.0,10000.0,10000.0,True,Pasar Palimanan,Kol,per_kg
 2026-12-07,7000.0,7000.0,7000.0,True,Pasar Palimanan,Margarine Blue Band,per_bungkus
 2026-12-08,7000.0,7000.0,7000.0,True,Pasar Palimanan,Margarine Blue Band,per_bungkus
 2026-12-09,7000.0,7000.0,7000.0,False,Pasar Palimanan,Margarine Blue Band,per_bungkus
@@ -4225,8 +4225,8 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-16,32200.0,31500.0,31500.0,True,Semua Pasar (Gabungan),Cabe Hijau,per_kg
 2026-12-17,32400.0,31500.0,31500.0,True,Semua Pasar (Gabungan),Cabe Hijau,per_kg
 2026-12-18,32800.0,31500.0,31500.0,True,Semua Pasar (Gabungan),Cabe Hijau,per_kg
-2026-12-19,30400.0,31500.0,31500.0,True,Semua Pasar (Gabungan),Cabe Hijau,per_kg
-2026-12-20,30400.0,31500.0,31500.0,True,Semua Pasar (Gabungan),Cabe Hijau,per_kg
+2026-12-19,30100.0,31500.0,31500.0,True,Semua Pasar (Gabungan),Cabe Hijau,per_kg
+2026-12-20,29800.0,31500.0,31500.0,True,Semua Pasar (Gabungan),Cabe Hijau,per_kg
 2026-12-07,44357.142857142855,39500.0,38000.0,True,Semua Pasar (Gabungan),Cabe Merah Biasa,per_kg
 2026-12-08,45857.142857142855,39500.0,38000.0,True,Semua Pasar (Gabungan),Cabe Merah Biasa,per_kg
 2026-12-09,46928.57142857143,39500.0,38000.0,True,Semua Pasar (Gabungan),Cabe Merah Biasa,per_kg
@@ -4240,7 +4240,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,59428.57142857143,40000.0,38000.0,True,Semua Pasar (Gabungan),Cabe Merah Biasa,per_kg
 2026-12-18,64428.57142857143,40000.0,38000.0,True,Semua Pasar (Gabungan),Cabe Merah Biasa,per_kg
 2026-12-19,75857.14285714286,40000.0,38000.0,True,Semua Pasar (Gabungan),Cabe Merah Biasa,per_kg
-2026-12-20,75571.42857142857,40000.0,38000.0,True,Semua Pasar (Gabungan),Cabe Merah Biasa,per_kg
+2026-12-20,74142.85714285714,40000.0,38000.0,True,Semua Pasar (Gabungan),Cabe Merah Biasa,per_kg
 2026-12-07,70285.71428571429,67500.0,67000.0,True,Semua Pasar (Gabungan),Cabe Merah Keriting,per_kg
 2026-12-08,70000.0,67500.0,67000.0,True,Semua Pasar (Gabungan),Cabe Merah Keriting,per_kg
 2026-12-09,71071.42857142857,67500.0,67000.0,True,Semua Pasar (Gabungan),Cabe Merah Keriting,per_kg
@@ -4254,7 +4254,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,73571.42857142857,68500.0,67000.0,True,Semua Pasar (Gabungan),Cabe Merah Keriting,per_kg
 2026-12-18,75000.0,68000.0,67000.0,True,Semua Pasar (Gabungan),Cabe Merah Keriting,per_kg
 2026-12-19,79285.71428571429,68000.0,67000.0,True,Semua Pasar (Gabungan),Cabe Merah Keriting,per_kg
-2026-12-20,79285.71428571429,68000.0,67000.0,True,Semua Pasar (Gabungan),Cabe Merah Keriting,per_kg
+2026-12-20,81428.57142857143,68000.0,67000.0,True,Semua Pasar (Gabungan),Cabe Merah Keriting,per_kg
 2026-12-07,47142.857142857145,47500.0,47500.0,True,Semua Pasar (Gabungan),Cabe Rawit Hijau,per_kg
 2026-12-08,49000.0,47500.0,47500.0,True,Semua Pasar (Gabungan),Cabe Rawit Hijau,per_kg
 2026-12-09,47142.857142857145,47500.0,47500.0,True,Semua Pasar (Gabungan),Cabe Rawit Hijau,per_kg
@@ -4282,7 +4282,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,88000.0,81500.0,80000.0,True,Semua Pasar (Gabungan),Cabe Rawit Merah,per_kg
 2026-12-18,88000.0,81500.0,80000.0,True,Semua Pasar (Gabungan),Cabe Rawit Merah,per_kg
 2026-12-19,87714.28571428571,81500.0,80000.0,True,Semua Pasar (Gabungan),Cabe Rawit Merah,per_kg
-2026-12-20,87714.28571428571,81500.0,80000.0,True,Semua Pasar (Gabungan),Cabe Rawit Merah,per_kg
+2026-12-20,86285.71428571429,81500.0,80000.0,True,Semua Pasar (Gabungan),Cabe Rawit Merah,per_kg
 2026-12-07,86666.66666666667,86500.0,86500.0,True,Semua Pasar (Gabungan),Cumi Asin,per_kg
 2026-12-08,86666.66666666667,86500.0,86500.0,True,Semua Pasar (Gabungan),Cumi Asin,per_kg
 2026-12-09,86666.66666666667,86500.0,86500.0,True,Semua Pasar (Gabungan),Cumi Asin,per_kg
@@ -4436,7 +4436,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,40000.0,40000.0,40000.0,True,Semua Pasar (Gabungan),Ikan Asin Tiga Wajan,per_kg
 2026-12-18,40000.0,40000.0,40000.0,True,Semua Pasar (Gabungan),Ikan Asin Tiga Wajan,per_kg
 2026-12-19,40000.0,40000.0,40000.0,True,Semua Pasar (Gabungan),Ikan Asin Tiga Wajan,per_kg
-2026-12-20,40000.0,40000.0,40000.0,False,Semua Pasar (Gabungan),Ikan Asin Tiga Wajan,per_kg
+2026-12-20,40000.0,40000.0,40000.0,True,Semua Pasar (Gabungan),Ikan Asin Tiga Wajan,per_kg
 2026-12-07,37400.0,37500.0,37500.0,True,Semua Pasar (Gabungan),Ikan Bandeng,per_kg
 2026-12-08,36400.0,37500.0,37500.0,True,Semua Pasar (Gabungan),Ikan Bandeng,per_kg
 2026-12-09,36400.0,37500.0,37500.0,True,Semua Pasar (Gabungan),Ikan Bandeng,per_kg
@@ -4464,7 +4464,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,44833.333333333336,46500.0,46500.0,True,Semua Pasar (Gabungan),Ikan Kembung,per_kg
 2026-12-18,44833.333333333336,46500.0,46500.0,True,Semua Pasar (Gabungan),Ikan Kembung,per_kg
 2026-12-19,44000.0,46500.0,46500.0,True,Semua Pasar (Gabungan),Ikan Kembung,per_kg
-2026-12-20,44000.0,46500.0,46500.0,True,Semua Pasar (Gabungan),Ikan Kembung,per_kg
+2026-12-20,43166.666666666664,46500.0,46500.0,True,Semua Pasar (Gabungan),Ikan Kembung,per_kg
 2026-12-07,32000.0,32000.0,32000.0,True,Semua Pasar (Gabungan),Ikan Mas,per_kg
 2026-12-08,32000.0,32000.0,32000.0,True,Semua Pasar (Gabungan),Ikan Mas,per_kg
 2026-12-09,32000.0,32000.0,32000.0,True,Semua Pasar (Gabungan),Ikan Mas,per_kg
@@ -4547,8 +4547,8 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-16,14833.333333333334,14500.0,14500.0,True,Semua Pasar (Gabungan),Kacang Kedelai Impor,per_kg
 2026-12-17,14666.666666666666,14500.0,14500.0,True,Semua Pasar (Gabungan),Kacang Kedelai Impor,per_kg
 2026-12-18,14833.333333333334,14500.0,14500.0,True,Semua Pasar (Gabungan),Kacang Kedelai Impor,per_kg
-2026-12-19,14166.666666666666,14500.0,14500.0,True,Semua Pasar (Gabungan),Kacang Kedelai Impor,per_kg
-2026-12-20,14166.666666666666,14500.0,14500.0,True,Semua Pasar (Gabungan),Kacang Kedelai Impor,per_kg
+2026-12-19,13916.666666666666,14500.0,14500.0,True,Semua Pasar (Gabungan),Kacang Kedelai Impor,per_kg
+2026-12-20,13666.666666666666,14500.0,14500.0,True,Semua Pasar (Gabungan),Kacang Kedelai Impor,per_kg
 2026-12-07,13333.333333333334,13500.0,13500.0,True,Semua Pasar (Gabungan),Kacang Kedelai Lokal,per_kg
 2026-12-08,13333.333333333334,13500.0,13500.0,True,Semua Pasar (Gabungan),Kacang Kedelai Lokal,per_kg
 2026-12-09,13333.333333333334,13500.0,13500.0,True,Semua Pasar (Gabungan),Kacang Kedelai Lokal,per_kg
@@ -4561,8 +4561,8 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-16,14000.0,13500.0,13500.0,True,Semua Pasar (Gabungan),Kacang Kedelai Lokal,per_kg
 2026-12-17,14000.0,13500.0,13500.0,True,Semua Pasar (Gabungan),Kacang Kedelai Lokal,per_kg
 2026-12-18,14000.0,13500.0,13500.0,True,Semua Pasar (Gabungan),Kacang Kedelai Lokal,per_kg
-2026-12-19,12666.666666666666,13500.0,13500.0,True,Semua Pasar (Gabungan),Kacang Kedelai Lokal,per_kg
-2026-12-20,12666.666666666666,13500.0,13500.0,True,Semua Pasar (Gabungan),Kacang Kedelai Lokal,per_kg
+2026-12-19,12166.666666666666,13500.0,13500.0,True,Semua Pasar (Gabungan),Kacang Kedelai Lokal,per_kg
+2026-12-20,11666.666666666666,13500.0,13500.0,True,Semua Pasar (Gabungan),Kacang Kedelai Lokal,per_kg
 2026-12-07,45000.0,45000.0,45000.0,False,Semua Pasar (Gabungan),Kacang Tanah Kupas,per_kg
 2026-12-08,45000.0,45000.0,45000.0,False,Semua Pasar (Gabungan),Kacang Tanah Kupas,per_kg
 2026-12-09,45000.0,45000.0,45000.0,False,Semua Pasar (Gabungan),Kacang Tanah Kupas,per_kg
@@ -4617,8 +4617,8 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-16,13400.0,13000.0,13000.0,True,Semua Pasar (Gabungan),Kol,per_kg
 2026-12-17,13400.0,13000.0,13000.0,True,Semua Pasar (Gabungan),Kol,per_kg
 2026-12-18,13400.0,13000.0,13000.0,True,Semua Pasar (Gabungan),Kol,per_kg
-2026-12-19,13400.0,13000.0,13000.0,True,Semua Pasar (Gabungan),Kol,per_kg
-2026-12-20,13400.0,13000.0,13000.0,True,Semua Pasar (Gabungan),Kol,per_kg
+2026-12-19,14100.0,13000.0,13000.0,True,Semua Pasar (Gabungan),Kol,per_kg
+2026-12-20,14800.0,13000.0,13000.0,True,Semua Pasar (Gabungan),Kol,per_kg
 2026-12-07,8666.666666666666,8700.0,8700.0,True,Semua Pasar (Gabungan),Margarine Blue Band,per_bungkus
 2026-12-08,8666.666666666666,8700.0,8700.0,True,Semua Pasar (Gabungan),Margarine Blue Band,per_bungkus
 2026-12-09,8666.666666666666,8700.0,8700.0,True,Semua Pasar (Gabungan),Margarine Blue Band,per_bungkus
@@ -4912,7 +4912,7 @@ Tanggal,Harga_Bersih,yhat,yhat_naive,Is_Reported,Pasar,Komoditas,Unit
 2026-12-17,80000.0,78500.0,78500.0,True,Semua Pasar (Gabungan),Teri Medan Kering,per_kg
 2026-12-18,80000.0,78500.0,78500.0,True,Semua Pasar (Gabungan),Teri Medan Kering,per_kg
 2026-12-19,80000.0,78500.0,78500.0,True,Semua Pasar (Gabungan),Teri Medan Kering,per_kg
-2026-12-20,80000.0,78500.0,78500.0,False,Semua Pasar (Gabungan),Teri Medan Kering,per_kg
+2026-12-20,80000.0,78500.0,78500.0,True,Semua Pasar (Gabungan),Teri Medan Kering,per_kg
 2026-12-07,24500.0,24500.0,24500.0,True,Semua Pasar (Gabungan),Tomat Buah,per_kg
 2026-12-08,24500.0,24500.0,24500.0,True,Semua Pasar (Gabungan),Tomat Buah,per_kg
 2026-12-09,24375.0,24500.0,24500.0,True,Semua Pasar (Gabungan),Tomat Buah,per_kg
