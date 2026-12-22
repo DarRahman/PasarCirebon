@@ -1,201 +1,201 @@
 Pasar,Komoditas,Unit,MAPE_Validasi,MAE_Validasi,sMAPE_Validasi,RMSE_Validasi,Naive_MAPE,Naive_MAE,Skill_Score_MAE,MAPE_All_Days,MAE_All_Days,Akurat_Count,Total_Count,Reported_Count,Eval_Status,Model_Used
-Pasar Babakan,Bawang Bombay,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Babakan,Bawang Merah,per_kg,4.395604395604395,1538.4615384615386,4.733727810650888,2773.5009811261457,4.395604395604395,1538.4615384615386,0.0,5.10204081632653,1785.7142857142858,9,13,13,ok_reported,xgb_direct_diff
-Pasar Babakan,Bawang Putih,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Babakan,Beras Medium,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Babakan,Beras Premium I,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Babakan,Bawang Bombay,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Babakan,Bawang Merah,per_kg,5.10204081632653,1785.7142857142858,5.494505494505495,2988.0715233359842,5.10204081632653,1785.7142857142858,0.0,5.10204081632653,1785.7142857142858,9,14,14,ok_reported,xgb_direct_diff
+Pasar Babakan,Bawang Putih,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Babakan,Beras Medium,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Babakan,Beras Premium I,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
 Pasar Babakan,Buncis,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
-Pasar Babakan,Cabe Hijau,per_kg,6.461538461538462,1615.3846153846155,5.668016194331983,3362.69122990683,6.461538461538462,1615.3846153846155,0.0,8.0,2000.0,10,13,13,ok_reported,xgb_direct_diff
-Pasar Babakan,Cabe Merah Biasa,per_kg,8.740384615384615,6923.076923076923,10.66286604114705,14173.376992961677,8.653846153846153,6923.076923076923,0.0,10.75,8535.714285714286,10,13,13,ok_reported,xgb_direct_diff
-Pasar Babakan,Cabe Merah Keriting,per_kg,4.487179487179486,3961.5384615384614,4.863378278307475,7458.861534082489,3.8461538461538463,3461.5384615384614,-0.14444444444444438,5.396825396825396,4785.714285714285,10,13,13,ok_reported,xgb_direct_diff
+Pasar Babakan,Cabe Hijau,per_kg,8.0,2000.0,7.017543859649122,3741.657386773941,8.0,2000.0,0.0,8.0,2000.0,10,14,14,ok_reported,xgb_direct_diff
+Pasar Babakan,Cabe Merah Biasa,per_kg,10.75,8535.714285714286,13.130570464590022,15770.111875678896,10.714285714285714,8571.42857142857,0.004166666666666541,10.75,8535.714285714286,10,14,14,ok_reported,xgb_direct_diff
+Pasar Babakan,Cabe Merah Keriting,per_kg,5.396825396825396,4785.714285714285,5.862064458602056,8295.868162611347,4.761904761904762,4285.714285714285,-0.1166666666666667,5.396825396825396,4785.714285714285,10,14,14,ok_reported,xgb_direct_diff
 Pasar Babakan,Cabe Rawit Hijau,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Babakan,Cabe Rawit Merah,per_kg,0.5555555555555555,500.0,0.5542540392346333,500.0,0.0,0.0,-1.0,0.5555555555555555,500.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Babakan,Cabe Rawit Merah,per_kg,0.5555555555555555,500.0,0.5542370807534892,500.0,0.0,0.0,-1.0,0.5555555555555555,500.0,14,14,14,ok_reported,xgb_direct_diff
 Pasar Babakan,Cumi Asin,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
-Pasar Babakan,Daging Ayam Broiler,per_kg,3.4615384615384612,1384.6153846153845,3.550295857988165,1664.1005886756873,3.4615384615384612,1384.6153846153845,0.0,3.571428571428571,1428.5714285714287,4,13,13,ok_reported,xgb_direct_diff
+Pasar Babakan,Daging Ayam Broiler,per_kg,3.571428571428571,1428.5714285714287,3.6630036630036624,1690.308509457033,3.571428571428571,1428.5714285714287,0.0,3.571428571428571,1428.5714285714287,4,14,14,ok_reported,xgb_direct_diff
 Pasar Babakan,Daging Sapi Murni,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
 Pasar Babakan,Garam Beryodium,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
 Pasar Babakan,Gula Pasir Lokal,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
 Pasar Babakan,Ikan Asin Tiga Wajan,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
 Pasar Babakan,Ikan Bandeng,per_kg,1.1904761904761905,416.6666666666667,1.1111111111111112,1443.3756729740644,1.1904761904761905,416.6666666666667,0.0,2.517006802721088,892.8571428571429,11,12,12,ok_reported,xgb_direct_diff
-Pasar Babakan,Ikan Kembung,per_kg,2.564102564102564,1153.8461538461538,2.42914979757085,2401.922307076307,2.564102564102564,1153.8461538461538,0.0,3.1746031746031744,1428.5714285714287,10,13,13,ok_reported,xgb_direct_diff
-Pasar Babakan,Indomie Kari Ayam,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Babakan,Ikan Kembung,per_kg,3.1746031746031744,1428.5714285714287,3.007518796992481,2672.612419124244,3.1746031746031744,1428.5714285714287,0.0,3.1746031746031744,1428.5714285714287,10,14,14,ok_reported,xgb_direct_diff
+Pasar Babakan,Indomie Kari Ayam,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
 Pasar Babakan,Kacang Hijau,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
-Pasar Babakan,Kacang Kedelai Impor,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Babakan,Kacang Kedelai Impor,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
 Pasar Babakan,Kacang Tanah Kupas,per_kg,,,,,,,,0.0,0.0,0,0,0,no_reported_test_days,xgb_direct_diff
 Pasar Babakan,Kacang Tanah/Suuk,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
-Pasar Babakan,Kentang,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
+Pasar Babakan,Kentang,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
 Pasar Babakan,Kol,per_kg,5.151515151515151,545.4545454545455,4.428904428904429,1348.3997249264842,5.151515151515151,545.4545454545455,0.0,6.359788359788358,714.2857142857143,9,11,11,ok_reported,xgb_direct_diff
 Pasar Babakan,Minyak Goreng Bimoli,per_liter,,,,,,,,0.0,0.0,0,0,0,no_reported_test_days,xgb_direct_diff
-Pasar Babakan,Minyak Goreng Curah,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Babakan,Minyak Goreng Tropical,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Babakan,Minyak Goreng Curah,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Babakan,Minyak Goreng Tropical,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
 Pasar Babakan,Sawi Hijau,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
 Pasar Babakan,Sawi Petsay,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
 Pasar Babakan,Susu Kental Manis Bendera Putih,per_kaleng,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
-Pasar Babakan,Telur Ayam Broiler,per_kg,2.1220159151193636,615.3846153846154,2.1592442645074224,784.4645405527361,2.1220159151193636,615.3846153846154,0.0,2.216748768472907,642.8571428571429,13,13,13,ok_reported,xgb_direct_diff
+Pasar Babakan,Telur Ayam Broiler,per_kg,2.216748768472907,642.8571428571429,2.2556390977443606,801.7837257372731,2.216748768472907,642.8571428571429,0.0,2.216748768472907,642.8571428571429,14,14,14,ok_reported,xgb_direct_diff
 Pasar Babakan,Telur Ayam Kampung,per_butir,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
-Pasar Babakan,Telur Bebek Asin,per_butir,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Babakan,Telur Bebek Asin,per_butir,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
 Pasar Babakan,Telur Bebek Mentah,per_butir,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
-Pasar Babakan,Tepung Terigu Segi Tiga Biru,per_kg,0.6153846153846154,76.92307692307692,0.6279434850863421,196.11613513818403,0.6153846153846154,76.92307692307692,0.0,0.5714285714285714,71.42857142857143,13,13,13,ok_reported,xgb_direct_diff
+Pasar Babakan,Tepung Terigu Segi Tiga Biru,per_kg,0.5714285714285714,71.42857142857143,0.5830903790087464,188.9822365046136,0.5714285714285714,71.42857142857143,0.0,0.5714285714285714,71.42857142857143,14,14,14,ok_reported,xgb_direct_diff
 Pasar Babakan,Teri Medan Kering,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
 Pasar Babakan,Tomat Sayur,per_kg,6.06060606060606,727.2727272727273,5.594405594405594,1206.0453783110545,6.06060606060606,727.2727272727273,0.0,5.883597883597883,714.2857142857143,7,11,11,ok_reported,xgb_direct_diff
 Pasar Babakan,Ubi Jalar,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
 Pasar Babakan,Udang,per_kg,2.564102564102564,2307.6923076923076,2.7149321266968323,4803.844614152614,2.564102564102564,2307.6923076923076,0.0,3.1746031746031744,2857.1428571428573,10,13,13,ok_reported,xgb_direct_diff
 Pasar Babakan,Wortel,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
-Pasar Ciledug,Bawang Bombay,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
-Pasar Ciledug,Bawang Merah,per_kg,0.8333333333333334,300.0,0.8450704225352111,547.7225575051662,0.8333333333333334,300.0,0.0,0.7936507936507936,285.7142857142857,10,10,10,ok_reported,xgb_direct_diff
-Pasar Ciledug,Bawang Putih,per_kg,3.5294117647058822,1200.0,3.6363636363636362,1549.1933384829667,3.5294117647058822,1200.0,0.0,3.361344537815126,1142.857142857143,4,10,10,ok_reported,xgb_direct_diff
-Pasar Ciledug,Bawang Putih Katingan,per_kg,2.0,800.0,1.951219512195122,1264.9110640673518,2.0,800.0,0.0,2.1428571428571432,857.1428571428571,10,10,10,ok_reported,xgb_direct_diff
-Pasar Ciledug,Beras Medium,per_kg,0.6666666666666666,100.0,0.6896551724137931,316.22776601683796,0.6666666666666666,100.0,0.0,0.47619047619047616,71.42857142857143,10,10,10,ok_reported,xgb_direct_diff
-Pasar Ciledug,Beras Premium I,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
-Pasar Ciledug,Beras Premium Super,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
-Pasar Ciledug,Buncis,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
-Pasar Ciledug,Cabe Hijau,per_kg,5.423844537815126,1700.0,5.159866934806354,2334.5235059857505,5.345238095238095,1700.0,0.0,5.53892172540658,1750.0,6,10,10,ok_reported,xgb_direct_diff
-Pasar Ciledug,Cabe Merah Biasa,per_kg,33.3501221001221,22423.076923076922,41.477976708102226,26063.162922762494,33.21123321123321,22307.69230769231,-0.005172413793103292,34.53939909297052,23678.571428571428,0,13,13,ok_reported,xgb_direct_diff
-Pasar Ciledug,Cabe Merah Keriting,per_kg,2.8205128205128203,2500.0,3.052761192296076,5891.6498929874015,2.564102564102564,2307.6923076923076,-0.08333333333333326,3.8095238095238093,3392.8571428571427,11,13,13,ok_reported,xgb_direct_diff
+Pasar Ciledug,Bawang Bombay,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
+Pasar Ciledug,Bawang Merah,per_kg,1.01010101010101,363.6363636363636,1.0243277848911652,603.0226891555272,1.01010101010101,363.6363636363636,0.0,0.7936507936507936,285.7142857142857,11,11,11,ok_reported,xgb_direct_diff
+Pasar Ciledug,Bawang Putih,per_kg,3.20855614973262,1090.909090909091,3.3057851239669422,1477.0978917519928,3.20855614973262,1090.909090909091,0.0,3.361344537815126,1142.857142857143,5,11,11,ok_reported,xgb_direct_diff
+Pasar Ciledug,Bawang Putih Katingan,per_kg,2.272727272727273,909.0909090909091,2.2172949002217295,1348.3997249264842,2.272727272727273,909.0909090909091,0.0,2.5,1000.0,11,11,11,ok_reported,xgb_direct_diff
+Pasar Ciledug,Beras Medium,per_kg,0.6060606060606061,90.9090909090909,0.6269592476489028,301.5113445777636,0.6060606060606061,90.9090909090909,0.0,0.47619047619047616,71.42857142857143,11,11,11,ok_reported,xgb_direct_diff
+Pasar Ciledug,Beras Premium I,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
+Pasar Ciledug,Beras Premium Super,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
+Pasar Ciledug,Buncis,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
+Pasar Ciledug,Cabe Hijau,per_kg,6.294404125286477,1954.5454545454545,5.959287065468779,2606.809265261758,6.071428571428571,1909.090909090909,-0.023809523809523725,6.052314582549437,1892.857142857143,6,11,11,ok_reported,xgb_direct_diff
+Pasar Ciledug,Cabe Merah Biasa,per_kg,34.53939909297052,23678.571428571428,43.27716884799969,27295.669462912454,34.41043083900227,23571.428571428572,-0.004545454545454408,34.53939909297052,23678.571428571428,0,14,14,ok_reported,xgb_direct_diff
+Pasar Ciledug,Cabe Merah Keriting,per_kg,3.8095238095238093,3392.8571428571427,4.133408120119083,6950.077080764747,3.571428571428571,3214.285714285714,-0.05555555555555558,3.8095238095238093,3392.8571428571427,11,14,14,ok_reported,xgb_direct_diff
 Pasar Ciledug,Cabe Rawit Hijau,per_kg,2.0544871794871797,1041.6666666666667,2.048662500483633,1070.436048222094,1.2820512820512822,666.6666666666666,-0.5625000000000002,2.1126373626373627,1071.4285714285713,12,12,12,ok_reported,xgb_direct_diff
-Pasar Ciledug,Cabe Rawit Merah,per_kg,5.181623931623932,4615.384615384615,5.301365301365302,4803.844614152614,5.181623931623932,4615.384615384615,0.0,5.208333333333334,4642.857142857143,1,13,13,ok_reported,xgb_direct_diff
-Pasar Ciledug,Cumi Asin,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
-Pasar Ciledug,Daging Ayam Broiler,per_kg,3.3333333333333335,1333.3333333333333,3.4188034188034186,1632.993161855452,3.3333333333333335,1333.3333333333333,0.0,3.3974358974358974,1357.142857142857,4,12,12,ok_reported,xgb_direct_diff
-Pasar Ciledug,Daging Kambing,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
-Pasar Ciledug,Daging Sapi Kw 2,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
-Pasar Ciledug,Daging Sapi Murni,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Ciledug,Garam Beryodium,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
-Pasar Ciledug,Gula Batu,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
-Pasar Ciledug,Gula Merah,per_kg,2.9761904761904763,833.3333333333334,3.6231884057971016,2886.751345948129,2.9761904761904763,833.3333333333334,0.0,2.5510204081632653,714.2857142857143,11,12,12,ok_reported,xgb_direct_diff
-Pasar Ciledug,Gula Pasir Lokal,per_kg,0.7326007326007326,153.84615384615384,0.7692307692307693,554.7001962252291,0.7326007326007326,153.84615384615384,0.0,0.6802721088435374,142.85714285714286,12,13,13,ok_reported,xgb_direct_diff
-Pasar Ciledug,Ikan Asin Tiga Wajan,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
-Pasar Ciledug,Ikan Bandeng,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
-Pasar Ciledug,Ikan Kembung,per_kg,1.8518518518518516,833.3333333333334,1.7543859649122806,2041.241452319315,1.8518518518518516,833.3333333333334,0.0,2.380952380952381,1071.4285714285713,10,12,12,ok_reported,xgb_direct_diff
-Pasar Ciledug,Ikan Mas,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
-Pasar Ciledug,Ikan Tongkol,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
-Pasar Ciledug,Indomie Kari Ayam,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
-Pasar Ciledug,Jagung Pipilan,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
-Pasar Ciledug,Kacang Hijau,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
-Pasar Ciledug,Kacang Kedelai Impor,per_kg,10.288461538461538,1600.0,10.814814814814815,1732.0508075688772,10.288461538461538,1600.0,0.0,9.930371352785146,1535.7142857142858,3,10,10,ok_reported,xgb_direct_diff
-Pasar Ciledug,Kacang Kedelai Lokal,per_kg,10.999999999999998,1600.0,11.600000000000001,1732.0508075688772,10.999999999999998,1600.0,0.0,10.62169312169312,1535.7142857142858,3,10,10,ok_reported,xgb_direct_diff
-Pasar Ciledug,Kacang Tanah/Suuk,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
-Pasar Ciledug,Kentang,per_kg,5.454545454545454,1090.909090909091,5.741626794258373,1477.0978917519928,5.454545454545454,1090.909090909091,0.0,5.714285714285714,1142.857142857143,5,11,11,ok_reported,xgb_direct_diff
-Pasar Ciledug,Kol,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
-Pasar Ciledug,Margarine Blue Band,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
-Pasar Ciledug,Margarine Simas,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
-Pasar Ciledug,Minyak Goreng Curah,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Ciledug,Minyak Goreng Tropical,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
-Pasar Ciledug,Sawi Hijau,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
-Pasar Ciledug,Sawi Petsay,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
-Pasar Ciledug,Singkong,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
-Pasar Ciledug,Susu Kental Manis Bendera Cokelat,per_kaleng,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
-Pasar Ciledug,Susu Kental Manis Bendera Putih,per_kaleng,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
-Pasar Ciledug,Susu Kental Manis Indomilk,per_kaleng,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
-Pasar Ciledug,Susu Kental Manis Indomilk Cokelat,per_kaleng,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
-Pasar Ciledug,Telur Ayam Broiler,per_kg,2.298850574712644,666.6666666666666,2.3391812865497075,816.496580927726,2.298850574712644,666.6666666666666,0.0,2.342062051680927,678.5714285714286,12,12,12,ok_reported,xgb_direct_diff
-Pasar Ciledug,Telur Ayam Kampung,per_butir,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
-Pasar Ciledug,Telur Bebek Asin,per_butir,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
-Pasar Ciledug,Telur Bebek Mentah,per_butir,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
-Pasar Ciledug,Tepung Terigu Segi Tiga Biru,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
-Pasar Ciledug,Teri Medan Kering,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
-Pasar Ciledug,Tomat Buah,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
-Pasar Ciledug,Tomat Sayur,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
-Pasar Ciledug,Ubi Jalar,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Ciledug,Udang,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
-Pasar Ciledug,Wortel,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Bawang Bombay,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,4,4,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Bawang Merah,per_kg,7.361111111111112,2333.3333333333335,7.816091954022987,2943.920288775949,7.361111111111112,2333.3333333333335,0.0,5.833333333333333,1857.142857142857,2,6,6,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Bawang Putih,per_kg,10.555555555555555,3333.3333333333335,11.187739463601531,3464.1016151377544,10.555555555555555,3333.3333333333335,0.0,8.425705189332186,2642.8571428571427,0,6,6,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Bawang Putih Katingan,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6,6,6,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Beras Medium,per_kg,3.3333333333333335,500.0,3.4482758620689653,707.1067811865476,3.3333333333333335,500.0,0.0,2.857142857142857,428.57142857142856,6,6,6,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Beras Premium I,per_kg,2.0202020202020203,333.3333333333333,2.051282051282051,408.248290463863,2.0202020202020203,333.3333333333333,0.0,1.5151515151515151,250.0,6,6,6,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Beras Premium II,per_kg,4.166666666666666,666.6666666666666,4.301075268817204,816.496580927726,4.166666666666666,666.6666666666666,0.0,3.125,500.0,6,6,6,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Cabe Hijau,per_kg,11.666666666666666,3400.0,12.5417439703154,3924.2833740697165,11.666666666666666,3400.0,0.0,9.582307526185078,2750.0,2,5,5,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Cabe Merah Biasa,per_kg,41.02024345774346,29166.666666666668,52.07614991150075,30180.01546277492,42.02273702273702,29833.333333333332,0.022346368715083664,34.07648394076205,23571.428571428572,0,6,6,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Cabe Merah Keriting,per_kg,24.26388888888889,20166.666666666668,27.85079735015011,21108.84490760528,26.111111111111114,21666.666666666668,0.0692307692307692,20.605700060749317,17107.14285714286,0,6,6,ok_reported,xgb_direct_diff
+Pasar Ciledug,Cabe Rawit Merah,per_kg,5.208333333333334,4642.857142857143,5.330859616573903,4818.120558297158,5.208333333333334,4642.857142857143,0.0,5.208333333333334,4642.857142857143,1,14,14,ok_reported,xgb_direct_diff
+Pasar Ciledug,Cumi Asin,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
+Pasar Ciledug,Daging Ayam Broiler,per_kg,3.4615384615384612,1384.6153846153845,3.550295857988165,1664.1005886756873,3.4615384615384612,1384.6153846153845,0.0,3.3974358974358974,1357.142857142857,4,13,13,ok_reported,xgb_direct_diff
+Pasar Ciledug,Daging Kambing,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
+Pasar Ciledug,Daging Sapi Kw 2,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
+Pasar Ciledug,Daging Sapi Murni,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Ciledug,Garam Beryodium,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Ciledug,Gula Batu,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Ciledug,Gula Merah,per_kg,2.7472527472527473,769.2307692307693,3.3444816053511706,2773.5009811261457,2.7472527472527473,769.2307692307693,0.0,2.5510204081632653,714.2857142857143,12,13,13,ok_reported,xgb_direct_diff
+Pasar Ciledug,Gula Pasir Lokal,per_kg,0.6802721088435374,142.85714285714286,0.7142857142857143,534.5224838248488,0.6802721088435374,142.85714285714286,0.0,0.6802721088435374,142.85714285714286,13,14,14,ok_reported,xgb_direct_diff
+Pasar Ciledug,Ikan Asin Tiga Wajan,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
+Pasar Ciledug,Ikan Bandeng,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
+Pasar Ciledug,Ikan Kembung,per_kg,2.564102564102564,1153.8461538461538,2.42914979757085,2401.922307076307,2.564102564102564,1153.8461538461538,0.0,2.380952380952381,1071.4285714285713,10,13,13,ok_reported,xgb_direct_diff
+Pasar Ciledug,Ikan Mas,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
+Pasar Ciledug,Ikan Tongkol,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
+Pasar Ciledug,Indomie Kari Ayam,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Ciledug,Jagung Pipilan,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Ciledug,Kacang Hijau,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Ciledug,Kacang Kedelai Impor,per_kg,10.05244755244755,1545.4545454545455,10.505050505050505,1678.7441193290354,10.05244755244755,1545.4545454545455,0.0,9.930371352785146,1535.7142857142858,4,11,11,ok_reported,xgb_direct_diff
+Pasar Ciledug,Kacang Kedelai Lokal,per_kg,10.757575757575756,1545.4545454545455,11.272727272727275,1678.7441193290354,10.757575757575756,1545.4545454545455,0.0,10.62169312169312,1535.7142857142858,4,11,11,ok_reported,xgb_direct_diff
+Pasar Ciledug,Kacang Tanah/Suuk,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Ciledug,Kentang,per_kg,5.833333333333333,1166.6666666666667,6.140350877192982,1527.5252316519468,5.833333333333333,1166.6666666666667,0.0,5.714285714285714,1142.857142857143,5,12,12,ok_reported,xgb_direct_diff
+Pasar Ciledug,Kol,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
+Pasar Ciledug,Margarine Blue Band,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
+Pasar Ciledug,Margarine Simas,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
+Pasar Ciledug,Minyak Goreng Curah,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Ciledug,Minyak Goreng Tropical,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
+Pasar Ciledug,Sawi Hijau,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
+Pasar Ciledug,Sawi Petsay,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
+Pasar Ciledug,Singkong,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Ciledug,Susu Kental Manis Bendera Cokelat,per_kaleng,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
+Pasar Ciledug,Susu Kental Manis Bendera Putih,per_kaleng,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Ciledug,Susu Kental Manis Indomilk,per_kaleng,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Ciledug,Susu Kental Manis Indomilk Cokelat,per_kaleng,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
+Pasar Ciledug,Telur Ayam Broiler,per_kg,2.3872679045092844,692.3076923076923,2.42914979757085,832.0502943378436,2.3872679045092844,692.3076923076923,0.0,2.342062051680927,678.5714285714286,13,13,13,ok_reported,xgb_direct_diff
+Pasar Ciledug,Telur Ayam Kampung,per_butir,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Ciledug,Telur Bebek Asin,per_butir,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
+Pasar Ciledug,Telur Bebek Mentah,per_butir,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
+Pasar Ciledug,Tepung Terigu Segi Tiga Biru,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Ciledug,Teri Medan Kering,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Ciledug,Tomat Buah,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
+Pasar Ciledug,Tomat Sayur,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
+Pasar Ciledug,Ubi Jalar,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Ciledug,Udang,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
+Pasar Ciledug,Wortel,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Bawang Bombay,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5,5,5,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Bawang Merah,per_kg,8.095238095238095,2571.4285714285716,8.604269293924464,3116.7748898959185,8.095238095238095,2571.4285714285716,0.0,5.833333333333333,1857.142857142857,2,7,7,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Bawang Putih,per_kg,10.833333333333332,3428.5714285714284,11.494252873563218,3545.621041711673,10.833333333333332,3428.5714285714284,0.0,8.425705189332186,2642.8571428571427,0,7,7,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Bawang Putih Katingan,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7,7,7,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Beras Medium,per_kg,3.8095238095238093,571.4285714285714,3.9408866995073892,755.9289460184544,3.8095238095238093,571.4285714285714,0.0,2.857142857142857,428.57142857142856,7,7,7,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Beras Premium I,per_kg,2.1645021645021645,357.14285714285717,2.197802197802198,422.5771273642583,2.1645021645021645,357.14285714285717,0.0,1.5151515151515151,250.0,7,7,7,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Beras Premium II,per_kg,4.464285714285714,714.2857142857143,4.6082949308755765,845.1542547285165,4.464285714285714,714.2857142857143,0.0,3.125,500.0,7,7,7,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Cabe Hijau,per_kg,12.499999999999998,3666.6666666666665,13.481756338899197,4123.105625617661,12.499999999999998,3666.6666666666665,0.0,9.582307526185078,2750.0,2,6,6,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Cabe Merah Biasa,per_kg,41.73163724949439,29928.571428571428,53.171022744180604,30834.234221073173,42.686155543298405,30571.428571428572,0.0210280373831776,34.07648394076205,23571.428571428572,0,7,7,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Cabe Merah Keriting,per_kg,25.321428571428573,21357.14285714286,29.246935211019753,22315.11339236899,27.142857142857142,22857.14285714286,0.06562500000000004,20.605700060749317,17107.14285714286,0,7,7,ok_reported,xgb_direct_diff
 Pasar Cipeujeuh,Cabe Rawit Hijau,per_kg,11.25,4500.0,11.920529801324502,4500.0,12.5,5000.0,0.09999999999999998,9.105608215441876,3607.1428571428573,0,6,6,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Cabe Rawit Merah,per_kg,17.453703703703702,15333.333333333334,19.24698774595234,15973.93710600698,18.98148148148148,16666.666666666668,0.08000000000000007,13.900914682257154,12071.42857142857,0,6,6,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Daging Ayam Broiler,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6,6,6,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Daging Kambing,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6,6,6,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Daging Sapi Murni,per_kg,6.25,10000.0,6.451612903225806,10000.0,6.25,10000.0,0.0,5.161583315178425,8214.285714285714,0,6,6,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Cabe Rawit Merah,per_kg,17.896825396825395,15785.714285714286,19.77030617056861,16358.702358596262,19.444444444444446,17142.85714285714,0.07916666666666661,13.900914682257154,12071.42857142857,0,7,7,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Daging Ayam Broiler,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7,7,7,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Daging Kambing,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7,7,7,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Daging Sapi Murni,per_kg,6.25,10000.0,6.451612903225806,10000.0,6.25,10000.0,0.0,5.161583315178425,8214.285714285714,0,7,7,ok_reported,xgb_direct_diff
 Pasar Cipeujeuh,Garam Beryodium,per_bungkus,10.0,300.0,10.526315789473683,300.0,10.0,300.0,0.0,7.464813511611541,221.42857142857142,1,1,1,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Gula Pasir Lokal,per_kg,12.57142857142857,2600.0,13.441295546558704,2645.7513110645905,12.57142857142857,2600.0,0.0,10.67045652044735,2178.5714285714284,0,5,5,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Kentang,per_kg,11.222222222222221,2200.0,12.015444015444015,2408.3189157584593,11.222222222222221,2200.0,0.0,9.302721088435373,1821.4285714285713,2,5,5,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Minyak Goreng Curah,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6,6,6,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Minyak Goreng Tropical,per_liter,8.0,2000.0,8.333333333333332,2000.0,8.0,2000.0,0.0,6.619063126770463,1642.857142857143,0,6,6,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Telur Ayam Broiler,per_kg,5.679012345679011,1666.6666666666667,5.8098223615465,1732.0508075688772,5.679012345679011,1666.6666666666667,0.0,4.516594516594517,1321.4285714285713,2,6,6,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Gula Pasir Lokal,per_kg,12.14285714285714,2500.0,12.955465587044534,2549.5097567963926,12.14285714285714,2500.0,0.0,10.67045652044735,2178.5714285714284,0,6,6,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Kentang,per_kg,11.851851851851853,2333.3333333333335,12.715572715572716,2516.6114784235833,11.851851851851853,2333.3333333333335,0.0,9.302721088435373,1821.4285714285713,2,6,6,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Minyak Goreng Curah,per_liter,0.6211180124223602,142.85714285714286,0.6349206349206349,377.9644730092272,0.6211180124223602,142.85714285714286,0.0,0.3105590062111801,71.42857142857143,7,7,7,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Minyak Goreng Tropical,per_liter,8.0,2000.0,8.333333333333332,2000.0,8.0,2000.0,0.0,6.619063126770463,1642.857142857143,0,7,7,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Telur Ayam Broiler,per_kg,5.820105820105819,1714.2857142857142,5.965069413345276,1772.8105208558366,5.820105820105819,1714.2857142857142,0.0,4.516594516594517,1321.4285714285713,2,7,7,ok_reported,xgb_direct_diff
 Pasar Cipeujeuh,Telur Ayam Kampung,per_butir,,,,,,,,0.0,0.0,0,0,0,no_reported_test_days,xgb_direct_diff
-Pasar Cipeujeuh,Tepung Terigu Segi Tiga Biru,per_kg,2.5641025641025643,333.3333333333333,2.666666666666667,577.3502691896257,2.5641025641025643,333.3333333333333,0.0,2.21978021978022,285.7142857142857,6,6,6,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Tomat Buah,per_kg,16.666666666666664,2000.0,15.384615384615385,2000.0,16.666666666666664,2000.0,0.0,13.50712250712251,1642.857142857143,0,5,5,ok_reported,xgb_direct_diff
-Pasar Cipeujeuh,Tomat Sayur,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5,5,5,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Tepung Terigu Segi Tiga Biru,per_kg,3.296703296703297,428.57142857142856,3.428571428571429,654.6536707079772,3.296703296703297,428.57142857142856,0.0,2.21978021978022,285.7142857142857,7,7,7,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Tomat Buah,per_kg,16.666666666666664,2000.0,15.384615384615385,2000.0,16.666666666666664,2000.0,0.0,13.50712250712251,1642.857142857143,0,6,6,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Tomat Sayur,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6,6,6,ok_reported,xgb_direct_diff
 Pasar Cipeujeuh,Ubi Jalar,per_kg,,,,,,,,0.0,0.0,0,0,0,no_reported_test_days,xgb_direct_diff
-Pasar Cipeujeuh,Wortel,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5,5,5,ok_reported,xgb_direct_diff
-Pasar Jamblang,Bawang Bombay,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9,9,9,ok_reported,xgb_direct_diff
-Pasar Jamblang,Bawang Merah,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,8,8,8,ok_reported,xgb_direct_diff
-Pasar Jamblang,Bawang Putih,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9,9,9,ok_reported,xgb_direct_diff
-Pasar Jamblang,Bawang Putih Katingan,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9,9,9,ok_reported,xgb_direct_diff
-Pasar Jamblang,Beras Medium,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9,9,9,ok_reported,xgb_direct_diff
-Pasar Jamblang,Beras Premium I,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9,9,9,ok_reported,xgb_direct_diff
+Pasar Cipeujeuh,Wortel,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6,6,6,ok_reported,xgb_direct_diff
+Pasar Jamblang,Bawang Bombay,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
+Pasar Jamblang,Bawang Merah,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9,9,9,ok_reported,xgb_direct_diff
+Pasar Jamblang,Bawang Putih,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
+Pasar Jamblang,Bawang Putih Katingan,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
+Pasar Jamblang,Beras Medium,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
+Pasar Jamblang,Beras Premium I,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
 Pasar Jamblang,Beras Premium II,per_kg,,,,,,,,0.0,0.0,0,0,0,no_reported_test_days,xgb_direct_diff
-Pasar Jamblang,Cabe Merah Biasa,per_kg,16.471039762706425,10555.555555555555,18.296083064394484,13505.143053255264,16.376062209395542,10555.555555555555,0.0,18.473092806636345,12714.285714285714,1,9,9,ok_reported,xgb_direct_diff
-Pasar Jamblang,Cabe Merah Keriting,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9,9,9,ok_reported,xgb_direct_diff
-Pasar Jamblang,Cabe Rawit Hijau,per_kg,22.539682539682538,10888.888888888889,20.083184789067143,11175.369742826808,22.539682539682538,10888.888888888889,0.0,23.361216041709415,11250.0,0,9,9,ok_reported,xgb_direct_diff
-Pasar Jamblang,Cabe Rawit Merah,per_kg,4.019607843137255,3611.1111111111113,4.1189396028105705,3975.6201472921875,4.320987654320987,3888.8888888888887,0.07142857142857129,4.369747899159664,3928.5714285714284,2,9,9,ok_reported,xgb_direct_diff
-Pasar Jamblang,Daging Ayam Broiler,per_kg,8.453566348303191,3142.8571428571427,8.830762351889112,3162.2776601683795,8.453566348303191,3142.8571428571427,0.0,8.088615900734467,3000.0,0,7,7,ok_reported,xgb_direct_diff
-Pasar Jamblang,Daging Sapi Murni,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7,7,7,ok_reported,xgb_direct_diff
-Pasar Jamblang,Garam Beryodium,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9,9,9,ok_reported,xgb_direct_diff
-Pasar Jamblang,Gula Pasir Lokal,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,8,8,8,ok_reported,xgb_direct_diff
-Pasar Jamblang,Ikan Kembung,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7,7,7,ok_reported,xgb_direct_diff
-Pasar Jamblang,Jagung Pipilan,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9,9,9,ok_reported,xgb_direct_diff
-Pasar Jamblang,Kacang Kedelai Impor,per_kg,5.9259259259259265,888.8888888888889,6.130268199233716,942.8090415820634,5.9259259259259265,888.8888888888889,0.0,6.19047619047619,928.5714285714286,9,9,9,ok_reported,xgb_direct_diff
-Pasar Jamblang,Kentang,per_kg,10.277777777777777,2000.0,10.965250965250965,2236.06797749979,10.277777777777777,2000.0,0.0,10.952380952380949,2142.8571428571427,4,8,8,ok_reported,xgb_direct_diff
+Pasar Jamblang,Cabe Merah Biasa,per_kg,18.511435786435783,12450.0,20.9875475548899,15848.501506451643,18.48845598845599,12500.0,0.0040000000000000036,18.473092806636345,12714.285714285714,1,10,10,ok_reported,xgb_direct_diff
+Pasar Jamblang,Cabe Merah Keriting,per_kg,2.222222222222222,2000.0,2.5,6324.555320336759,2.222222222222222,2000.0,0.0,1.5873015873015872,1428.5714285714287,9,10,10,ok_reported,xgb_direct_diff
+Pasar Jamblang,Cabe Rawit Hijau,per_kg,24.69047619047619,11650.0,21.684622407721406,12108.881038312335,24.57142857142857,11600.0,-0.004310344827586299,25.007474545110774,11821.42857142857,0,10,10,ok_reported,xgb_direct_diff
+Pasar Jamblang,Cabe Rawit Merah,per_kg,4.117647058823529,3700.0,4.219866155350026,4031.128874149275,4.444444444444444,4000.0,0.07499999999999996,4.369747899159664,3928.5714285714284,2,10,10,ok_reported,xgb_direct_diff
+Pasar Jamblang,Daging Ayam Broiler,per_kg,8.410384068278805,3125.0,8.783255086071987,3142.4512724941337,8.410384068278805,3125.0,0.0,8.088615900734467,3000.0,0,8,8,ok_reported,xgb_direct_diff
+Pasar Jamblang,Daging Sapi Murni,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,8,8,8,ok_reported,xgb_direct_diff
+Pasar Jamblang,Garam Beryodium,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
+Pasar Jamblang,Gula Pasir Lokal,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9,9,9,ok_reported,xgb_direct_diff
+Pasar Jamblang,Ikan Kembung,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,8,8,8,ok_reported,xgb_direct_diff
+Pasar Jamblang,Jagung Pipilan,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
+Pasar Jamblang,Kacang Kedelai Impor,per_kg,6.0,900.0,6.206896551724138,948.6832980505138,6.0,900.0,0.0,6.19047619047619,928.5714285714286,10,10,10,ok_reported,xgb_direct_diff
+Pasar Jamblang,Kentang,per_kg,10.802469135802468,2111.1111111111113,11.548691548691549,2333.333333333333,10.802469135802468,2111.1111111111113,0.0,10.952380952380949,2142.8571428571427,4,9,9,ok_reported,xgb_direct_diff
 Pasar Jamblang,Minyak Goreng Curah,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9,9,9,ok_reported,xgb_direct_diff
 Pasar Jamblang,Minyak Goreng Tropical,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9,9,9,ok_reported,xgb_direct_diff
-Pasar Jamblang,Telur Ayam Broiler,per_kg,2.630003741114852,722.2222222222222,2.676820122302988,833.3333333333334,2.630003741114852,722.2222222222222,0.0,2.8619528619528625,785.7142857142857,9,9,9,ok_reported,xgb_direct_diff
+Pasar Jamblang,Telur Ayam Broiler,per_kg,2.3670033670033668,650.0,2.409138110072689,790.5694150420949,2.3670033670033668,650.0,0.0,2.6022126022126026,714.2857142857143,10,10,10,ok_reported,xgb_direct_diff
 Pasar Jamblang,Wortel,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,1,1,ok_reported,xgb_direct_diff
-Pasar Palimanan,Bawang Bombay,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Bawang Merah,per_kg,0.8894230769230769,269.2307692307692,0.8716077469678393,604.4705248269888,1.0256410256410255,307.6923076923077,0.125,0.9375,285.7142857142857,13,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Bawang Putih,per_kg,6.581196581196582,2461.5384615384614,6.890406890406892,2935.1975428213714,6.581196581196582,2461.5384615384614,0.0,6.507936507936509,2428.5714285714284,1,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Bawang Putih Katingan,per_kg,1.2500000000000002,500.0,1.2578616352201257,500.0,0.0,0.0,-1.0,1.2500000000000002,500.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Beras Bulog,per_kg,1.183431952662722,153.84615384615384,1.2307692307692308,392.23227027636807,1.183431952662722,153.84615384615384,0.0,1.098901098901099,142.85714285714286,13,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Beras Medium,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
-Pasar Palimanan,Beras Premium I,per_kg,2.2751240694789083,346.15384615384613,2.1826570865032404,665.0621717611763,2.2751240694789083,346.15384615384613,0.0,2.5734447004608296,392.85714285714283,13,13,13,ok_reported,xgb_direct_diff
+Pasar Palimanan,Bawang Bombay,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Bawang Merah,per_kg,0.9375,285.7142857142857,0.9218359900134434,597.6143046671968,0.9523809523809523,285.7142857142857,0.0,0.9375,285.7142857142857,14,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Bawang Putih,per_kg,7.182539682539682,2714.285714285714,7.5565361279647,3251.3733362117264,7.182539682539682,2714.285714285714,0.0,7.182539682539682,2714.285714285714,1,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Bawang Putih Katingan,per_kg,1.2500000000000002,500.0,1.2578616352201257,500.0,0.0,0.0,-1.0,1.2500000000000002,500.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Beras Bulog,per_kg,1.3846153846153846,178.57142857142858,1.434402332361516,400.89186286863657,1.3846153846153846,178.57142857142858,0.0,1.3846153846153846,178.57142857142858,14,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Beras Medium,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Palimanan,Beras Premium I,per_kg,2.5734447004608296,392.85714285714283,2.4731815803244372,694.3650748294136,2.5734447004608296,392.85714285714283,0.0,2.5734447004608296,392.85714285714283,14,14,14,ok_reported,xgb_direct_diff
 Pasar Palimanan,Beras Premium Super,per_kg,2.941176470588235,500.0,2.898550724637681,500.0,2.941176470588235,500.0,0.0,2.5210084033613445,428.57142857142856,4,4,4,ok_reported,xgb_direct_diff
 Pasar Palimanan,Buncis,per_kg,7.07070707070707,1090.909090909091,6.151742993848257,2215.646837627989,7.07070707070707,1090.909090909091,0.0,6.349206349206349,1000.0,8,11,11,ok_reported,xgb_direct_diff
-Pasar Palimanan,Cabe Hijau,per_kg,2.564102564102564,769.2307692307693,2.366863905325444,1961.1613513818402,2.564102564102564,769.2307692307693,0.0,2.380952380952381,714.2857142857143,11,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Cabe Merah Biasa,per_kg,11.428571428571429,7923.076923076923,15.02074858439461,16335.42634418073,11.428571428571429,7923.076923076923,0.0,14.081632653061224,9785.714285714286,10,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Cabe Merah Keriting,per_kg,9.81580454285169,7230.7692307692305,10.790127904882004,10220.642761663205,9.81580454285169,7230.7692307692305,0.0,10.855747075505139,8107.142857142857,4,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Cabe Rawit Hijau,per_kg,1.7094017094017093,769.2307692307693,1.6194331983805668,1961.1613513818402,1.7094017094017093,769.2307692307693,0.0,1.5873015873015872,714.2857142857143,11,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Cabe Rawit Merah,per_kg,1.7596782302664655,1538.4615384615386,1.8373783079665431,3396.8311024337872,1.7596782302664655,1538.4615384615386,0.0,2.427637721755369,2142.8571428571427,10,13,13,ok_reported,xgb_direct_diff
+Pasar Palimanan,Cabe Hijau,per_kg,3.571428571428571,1071.4285714285713,3.296703296703297,2314.5502494313787,3.571428571428571,1071.4285714285713,0.0,3.571428571428571,1071.4285714285713,11,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Cabe Merah Biasa,per_kg,14.081632653061224,9785.714285714286,18.530048213811167,18175.72949999925,14.081632653061224,9785.714285714286,0.0,14.081632653061224,9785.714285714286,10,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Cabe Merah Keriting,per_kg,10.855747075505139,8107.142857142857,12.002119277207413,11142.742673404708,10.900389932647998,8142.857142857143,0.004385964912280715,10.855747075505139,8107.142857142857,4,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Cabe Rawit Hijau,per_kg,1.5873015873015872,714.2857142857143,1.5037593984962405,1889.8223650461362,1.5873015873015872,714.2857142857143,0.0,1.5873015873015872,714.2857142857143,12,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Cabe Rawit Merah,per_kg,2.427637721755369,2142.8571428571427,2.546473134708429,4225.771273642583,2.427637721755369,2142.8571428571427,0.0,2.427637721755369,2142.8571428571427,10,14,14,ok_reported,xgb_direct_diff
 Pasar Palimanan,Cumi Asin,per_kg,0.9999999999999999,1000.0,0.9950248756218903,1000.0,0.0,0.0,-1.0,0.9999999999999999,1000.0,11,11,11,ok_reported,xgb_direct_diff
-Pasar Palimanan,Daging Ayam Broiler,per_kg,10.793972109761581,4153.846153846154,11.458931458931461,4332.347027793453,10.793972109761581,4153.846153846154,0.0,11.09440267335004,4285.714285714285,0,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Daging Ayam Kampung,per_kg,3.0769230769230766,2307.6923076923076,3.183023872679046,3396.8311024337872,3.0769230769230766,2307.6923076923076,0.0,3.3333333333333335,2500.0,7,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Daging Sapi Kw 2,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
-Pasar Palimanan,Daging Sapi Murni,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
-Pasar Palimanan,Garam Beryodium,per_bungkus,7.239819004524886,123.07692307692308,5.86080586080586,313.7858162210945,7.239819004524886,123.07692307692308,0.0,6.722689075630252,114.28571428571429,11,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Gula Batu,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Gula Merah,per_kg,14.871794871794869,2769.230769230769,12.404986318029797,4506.405697192865,14.871794871794869,2769.230769230769,0.0,16.98412698412698,3142.8571428571427,8,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Gula Pasir Lokal,per_kg,1.8298368298368297,363.6363636363636,1.8708564163109616,564.0760748177662,1.8298368298368297,363.6363636363636,0.0,1.7948717948717947,357.14285714285717,11,11,11,ok_reported,xgb_direct_diff
-Pasar Palimanan,Ikan Bandeng,per_kg,7.654151404151404,3076.923076923077,7.518698437899538,3568.0203517874206,6.4713064713064705,2692.3076923076924,-0.14285714285714302,7.375283446712018,2964.285714285714,6,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Ikan Kembung,per_kg,1.1111111111111112,555.5555555555555,1.1695906432748537,1666.6666666666667,1.1111111111111112,555.5555555555555,0.0,0.7142857142857143,357.14285714285717,8,9,9,ok_reported,xgb_direct_diff
+Pasar Palimanan,Daging Ayam Broiler,per_kg,11.09440267335004,4285.714285714285,11.79873751302323,4472.13595499958,11.09440267335004,4285.714285714285,0.0,11.09440267335004,4285.714285714285,0,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Daging Ayam Kampung,per_kg,3.3333333333333335,2500.0,3.448275862068966,3535.5339059327375,3.3333333333333335,2500.0,0.0,3.3333333333333335,2500.0,7,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Daging Sapi Kw 2,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Palimanan,Daging Sapi Murni,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Palimanan,Garam Beryodium,per_bungkus,6.722689075630252,114.28571428571429,5.442176870748299,302.3715784073818,6.722689075630252,114.28571428571429,0.0,6.722689075630252,114.28571428571429,12,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Gula Batu,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Gula Merah,per_kg,16.98412698412698,3142.8571428571427,14.116318464144554,4840.306956027834,16.98412698412698,3142.8571428571427,0.0,16.98412698412698,3142.8571428571427,8,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Gula Pasir Lokal,per_kg,2.0940170940170937,416.6666666666667,2.142302142302142,612.3724356957945,2.0940170940170937,416.6666666666667,0.0,1.7948717948717947,357.14285714285717,12,12,12,ok_reported,xgb_direct_diff
+Pasar Palimanan,Ikan Bandeng,per_kg,7.375283446712018,2964.285714285714,7.244575806270428,3461.523198989551,6.00907029478458,2500.0,-0.18571428571428572,7.375283446712018,2964.285714285714,7,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Ikan Kembung,per_kg,1.0,500.0,1.0526315789473684,1581.1388300841897,1.0,500.0,0.0,0.7142857142857143,357.14285714285717,9,10,10,ok_reported,xgb_direct_diff
 Pasar Palimanan,Ikan Tongkol,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
-Pasar Palimanan,Indomie Kari Ayam,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
+Pasar Palimanan,Indomie Kari Ayam,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
 Pasar Palimanan,Jagung Pipilan,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5,5,5,ok_reported,xgb_direct_diff
 Pasar Palimanan,Kacang Hijau,per_kg,1.2440389798880365,346.15384615384613,1.286121286121286,796.6275068156915,1.2440389798880365,346.15384615384613,0.0,1.1551790527531767,321.42857142857144,11,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Kacang Kedelai Impor,per_kg,5.128205128205128,615.3846153846154,4.395604395604395,1568.9290811054723,5.128205128205128,615.3846153846154,0.0,4.761904761904762,571.4285714285714,11,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Kacang Kedelai Lokal,per_kg,7.701149425287358,807.6923076923077,6.581542613931278,1669.8687189301854,7.701149425287358,807.6923076923077,0.0,8.341543513957308,892.8571428571429,10,13,13,ok_reported,xgb_direct_diff
+Pasar Palimanan,Kacang Kedelai Impor,per_kg,5.782312925170068,714.2857142857143,5.034013605442176,1603.5674514745463,5.782312925170068,714.2857142857143,0.0,5.782312925170068,714.2857142857143,11,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Kacang Kedelai Lokal,per_kg,8.341543513957308,892.8571428571429,7.210333526123,1695.582495781317,8.341543513957308,892.8571428571429,0.0,8.341543513957308,892.8571428571429,10,14,14,ok_reported,xgb_direct_diff
 Pasar Palimanan,Kacang Tanah/Suuk,per_kg,1.1369509043927648,500.0,1.143006433493354,707.1067811865476,0.7407407407407408,333.3333333333333,-0.5,1.140642303433001,500.0,12,12,12,ok_reported,xgb_direct_diff
-Pasar Palimanan,Kentang,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Kol,per_kg,8.046338193397016,1269.2307692307693,9.830225542173169,2735.0994919324653,8.046338193397016,1269.2307692307693,0.0,10.150171179582944,1607.142857142857,10,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Margarine Blue Band,per_bungkus,4.246031746031745,266.6666666666667,3.9810152852218796,458.257569495584,2.7777777777777777,166.66666666666666,-0.6000000000000003,3.8435374149659856,242.85714285714286,10,12,12,ok_reported,xgb_direct_diff
+Pasar Palimanan,Kentang,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Kol,per_kg,9.852552131963895,1535.7142857142858,11.985209432017943,2955.0199419196574,9.852552131963895,1535.7142857142858,0.0,9.852552131963895,1535.7142857142858,10,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Margarine Blue Band,per_bungkus,4.029304029304029,253.84615384615384,3.783894087613432,441.15233719814364,2.564102564102564,153.84615384615384,-0.6500000000000001,3.8435374149659856,242.85714285714286,11,13,13,ok_reported,xgb_direct_diff
 Pasar Palimanan,Margarine Simas,per_bungkus,4.615384615384616,300.0,4.511278195488721,300.0,4.615384615384616,300.0,0.0,3.499932902917978,228.57142857142858,5,5,5,ok_reported,xgb_direct_diff
 Pasar Palimanan,Minyak Goreng Bimoli,per_liter,,,,,,,,0.0,0.0,0,0,0,no_reported_test_days,xgb_direct_diff
 Pasar Palimanan,Minyak Goreng Curah,per_liter,1.1602870813397126,227.27272727272728,1.1627038094241777,337.09993123162104,1.1602870813397126,227.27272727272728,0.0,1.0902255639097742,214.28571428571428,11,11,11,ok_reported,xgb_direct_diff
-Pasar Palimanan,Minyak Goreng Kemasan Sederhana,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
-Pasar Palimanan,Minyak Goreng Tropical,per_liter,1.0718599033816425,250.0,1.0677230711186572,353.5533905932738,1.0718599033816425,250.0,0.0,1.2228260869565215,285.7142857142857,12,12,12,ok_reported,xgb_direct_diff
-Pasar Palimanan,Sawi Hijau,per_kg,4.175824175824176,461.53846153846155,3.9806347498655192,960.7689228305228,4.175824175824176,461.53846153846155,0.0,3.877551020408164,428.57142857142856,10,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Sawi Petsay,per_kg,10.714285714285714,1692.3076923076924,12.172442941673708,2541.95563720897,10.714285714285714,1692.3076923076924,0.0,11.73469387755102,1857.142857142857,7,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Singkong,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7,7,7,ok_reported,xgb_direct_diff
+Pasar Palimanan,Minyak Goreng Kemasan Sederhana,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
+Pasar Palimanan,Minyak Goreng Tropical,per_liter,1.1566332218506132,269.2307692307692,1.1510164990640375,366.8996928526714,1.1566332218506132,269.2307692307692,0.0,1.2228260869565215,285.7142857142857,13,13,13,ok_reported,xgb_direct_diff
+Pasar Palimanan,Sawi Hijau,per_kg,3.877551020408164,428.57142857142856,3.696303696303697,925.8200997725514,3.877551020408164,428.57142857142856,0.0,3.877551020408164,428.57142857142856,11,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Sawi Petsay,per_kg,9.948979591836734,1571.4285714285713,11.302982731554158,2449.489742783178,9.948979591836734,1571.4285714285713,0.0,9.948979591836734,1571.4285714285713,8,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Singkong,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,8,8,8,ok_reported,xgb_direct_diff
 Pasar Palimanan,Susu Kental Manis Bendera Cokelat,per_kaleng,3.571428571428571,500.0,3.7037037037037033,707.1067811865476,3.571428571428571,500.0,0.0,2.0408163265306123,285.7142857142857,4,4,4,ok_reported,xgb_direct_diff
-Pasar Palimanan,Susu Kental Manis Bendera Putih,per_kaleng,1.7857142857142856,250.0,1.8518518518518516,500.0,1.7857142857142856,250.0,0.0,2.0408163265306123,285.7142857142857,12,12,12,ok_reported,xgb_direct_diff
-Pasar Palimanan,Susu Kental Manis Indomilk,per_kaleng,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,10,10,10,ok_reported,xgb_direct_diff
+Pasar Palimanan,Susu Kental Manis Bendera Putih,per_kaleng,2.1978021978021975,307.6923076923077,2.279202279202279,554.7001962252291,2.1978021978021975,307.6923076923077,0.0,2.0408163265306123,285.7142857142857,13,13,13,ok_reported,xgb_direct_diff
+Pasar Palimanan,Susu Kental Manis Indomilk,per_kaleng,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11,11,11,ok_reported,xgb_direct_diff
 Pasar Palimanan,Susu Kental Manis Indomilk Cokelat,per_kaleng,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,4,4,ok_reported,xgb_direct_diff
-Pasar Palimanan,Telur Ayam Broiler,per_kg,4.695757962545621,1346.1538461538462,4.836244836244836,1500.0,4.695757962545621,1346.1538461538462,0.0,4.8529575169450725,1392.857142857143,9,13,13,ok_reported,xgb_direct_diff
+Pasar Palimanan,Telur Ayam Broiler,per_kg,4.360346679506648,1250.0,4.490798776513062,1445.4361674891472,4.360346679506648,1250.0,0.0,4.360346679506648,1250.0,10,14,14,ok_reported,xgb_direct_diff
 Pasar Palimanan,Telur Ayam Kampung,per_butir,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7,7,7,ok_reported,xgb_direct_diff
 Pasar Palimanan,Telur Bebek Asin,per_butir,5.714285714285714,220.0,5.746399719002458,223.60679774997897,5.714285714285714,220.0,0.0,4.54709811852669,171.42857142857142,5,5,5,ok_reported,xgb_direct_diff
 Pasar Palimanan,Telur Bebek Mentah,per_butir,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7,7,7,ok_reported,xgb_direct_diff
@@ -203,10 +203,10 @@ Pasar Palimanan,Tepung Terigu Segi Tiga Biru,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
 Pasar Palimanan,Teri Medan Basah,per_kg,12.5,12142.857142857143,14.088215931533904,16583.123951777,12.5,12142.857142857143,0.0,8.035714285714286,7857.142857142857,2,7,7,ok_reported,xgb_direct_diff
 Pasar Palimanan,Teri Medan Kering,per_kg,5.714285714285714,4428.571428571428,5.922970692036213,4971.346468944375,1.7857142857142856,1428.5714285714287,-2.0999999999999996,6.482142857142857,5107.142857142857,5,7,7,ok_reported,xgb_direct_diff
 Pasar Palimanan,Tomat Buah,per_kg,6.25,1500.0,6.0606060606060606,1500.0,0.0,0.0,-1.0,5.654761904761903,1357.142857142857,4,4,4,ok_reported,xgb_direct_diff
-Pasar Palimanan,Tomat Sayur,per_kg,5.128205128205128,692.3076923076923,5.019383799224649,1000.0,5.128205128205128,692.3076923076923,0.0,4.761904761904762,642.8571428571429,11,13,13,ok_reported,xgb_direct_diff
-Pasar Palimanan,Ubi Jalar,per_kg,6.666666666666667,333.3333333333333,6.0606060606060606,577.3502691896257,6.666666666666667,333.3333333333333,0.0,6.363636363636363,321.42857142857144,6,6,6,ok_reported,xgb_direct_diff
-Pasar Palimanan,Udang,per_kg,1.2820512820512822,833.3333333333334,1.2345679012345678,2041.241452319315,1.2820512820512822,833.3333333333334,0.0,2.197802197802198,1428.5714285714287,10,12,12,ok_reported,xgb_direct_diff
-Pasar Palimanan,Wortel,per_kg,3.9316239316239314,769.2307692307693,4.323780794369029,1664.1005886756873,3.9316239316239314,769.2307692307693,0.0,3.6507936507936503,714.2857142857143,10,13,13,ok_reported,xgb_direct_diff
+Pasar Palimanan,Tomat Sayur,per_kg,4.761904761904762,642.8571428571429,4.660856384994316,963.6241116594315,4.761904761904762,642.8571428571429,0.0,4.761904761904762,642.8571428571429,12,14,14,ok_reported,xgb_direct_diff
+Pasar Palimanan,Ubi Jalar,per_kg,5.714285714285714,285.7142857142857,5.194805194805195,534.5224838248488,5.714285714285714,285.7142857142857,0.0,4.1558441558441555,214.28571428571428,7,7,7,ok_reported,xgb_direct_diff
+Pasar Palimanan,Udang,per_kg,1.183431952662722,769.2307692307693,1.1396011396011394,1961.1613513818402,1.183431952662722,769.2307692307693,0.0,1.3634513634513634,892.8571428571429,11,13,13,ok_reported,xgb_direct_diff
+Pasar Palimanan,Wortel,per_kg,3.6507936507936503,714.2857142857143,4.014939309056956,1603.5674514745463,3.6507936507936503,714.2857142857143,0.0,3.6507936507936503,714.2857142857143,11,14,14,ok_reported,xgb_direct_diff
 Pasar Pasalaran,Bawang Bombay,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,3,3,ok_reported,xgb_direct_diff
 Pasar Pasalaran,Bawang Merah,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,4,4,ok_reported,xgb_direct_diff
 Pasar Pasalaran,Bawang Putih,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4,4,4,ok_reported,xgb_direct_diff
@@ -245,111 +245,111 @@ Pasar Pasalaran,Tepung Terigu Segi Tiga Biru,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,
 Pasar Pasalaran,Tomat Sayur,per_kg,7.142857142857142,1000.0,6.896551724137931,1000.0,7.142857142857142,1000.0,0.0,7.1428571428571415,1000.0,3,3,3,ok_reported,xgb_direct_diff
 Pasar Pasalaran,Ubi Jalar,per_kg,,,,,,,,0.0,0.0,0,0,0,no_reported_test_days,xgb_direct_diff
 Pasar Pasalaran,Udang,per_kg,,,,,,,,0.0,0.0,0,0,0,no_reported_test_days,xgb_direct_diff
-Pasar Pasalaran,Wortel,per_kg,13.636363636363635,3000.0,14.634146341463413,3000.0,6.8181818181818175,1500.0,-1.0,14.285714285714285,3142.8571428571427,0,2,2,ok_reported,xgb_direct_diff
-Pasar Sumber,Bawang Bombay,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Bawang Merah,per_kg,3.550013797691816,1230.7692307692307,3.4665382664705433,1605.2797503622467,2.8870819582893885,1000.0,-0.23076923076923062,3.6723812331950323,1285.7142857142858,7,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Bawang Putih,per_kg,2.8846153846153846,923.0769230769231,2.797202797202797,1358.732440973515,2.8846153846153846,923.0769230769231,0.0,3.125,1000.0,7,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Bawang Putih Katingan,per_kg,2.1978021978021975,923.0769230769231,2.25140712945591,1358.732440973515,2.1978021978021975,923.0769230769231,0.0,2.0408163265306123,857.1428571428571,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Beras Medium,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
-Pasar Sumber,Beras Premium I,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Buncis,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Cabe Hijau,per_kg,9.071877232674447,2884.6153846153848,8.701816557689476,3097.765944378924,7.732793522267206,2461.5384615384614,-0.171875,9.376266954150081,2964.285714285714,1,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Cabe Merah Biasa,per_kg,18.522862985102563,12615.384615384615,19.978473559480108,14053.469322555196,19.828990665849474,13769.23076923077,0.08379888268156432,19.122878266386447,13214.285714285714,1,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Cabe Merah Keriting,per_kg,1.4311270125223614,1230.7692307692307,1.5779092702169626,4437.601569801833,1.4311270125223614,1230.7692307692307,0.0,2.6578073089700998,2285.714285714286,12,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Cabe Rawit Hijau,per_kg,16.739332213461662,8346.153846153846,15.36619817633474,8585.542409279595,11.586151929256397,5769.2307692307695,-0.44666666666666655,16.97223705535726,8464.285714285714,0,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Cabe Rawit Merah,per_kg,2.5443410926044137,2115.3846153846152,2.4986854187372214,2522.971386160496,1.4877446244434334,1230.7692307692307,-0.71875,2.7981425128190813,2321.4285714285716,12,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Daging Ayam Broiler,per_kg,4.8582995951417,1846.1538461538462,4.98960498960499,1921.5378456610456,4.8582995951417,1846.1538461538462,0.0,4.887218045112781,1857.142857142857,1,13,13,ok_reported,xgb_direct_diff
+Pasar Pasalaran,Wortel,per_kg,13.636363636363635,3000.0,14.634146341463413,3000.0,6.8181818181818175,1500.0,-1.0,14.123376623376622,3107.1428571428573,0,2,2,ok_reported,xgb_direct_diff
+Pasar Sumber,Bawang Bombay,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Bawang Merah,per_kg,3.6723812331950323,1285.7142857142858,3.6050287763944624,1636.6341767699428,3.056801668035635,1071.4285714285713,-0.20000000000000018,3.6723812331950323,1285.7142857142858,7,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Bawang Putih,per_kg,3.125,1000.0,3.0303030303030303,1414.213562373095,3.125,1000.0,0.0,3.125,1000.0,7,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Bawang Putih Katingan,per_kg,2.0408163265306123,857.1428571428571,2.090592334494773,1309.3073414159544,2.0408163265306123,857.1428571428571,0.0,2.0408163265306123,857.1428571428571,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Beras Medium,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Sumber,Beras Premium I,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Buncis,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Cabe Hijau,per_kg,9.376266954150081,2964.285714285714,8.973115374997372,3170.736732775433,8.132832080200501,2571.4285714285716,-0.15277777777777768,9.376266954150081,2964.285714285714,1,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Cabe Merah Biasa,per_kg,19.253372771880954,13357.142857142857,20.94977132921484,14872.073541660942,20.644777046860227,14571.42857142857,0.08333333333333326,19.253372771880954,13357.142857142857,1,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Cabe Merah Keriting,per_kg,2.6578073089700998,2285.714285714286,2.93040293040293,6047.4315681476355,2.6578073089700998,2285.714285714286,0.0,2.6578073089700998,2285.714285714286,12,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Cabe Rawit Hijau,per_kg,16.97223705535726,8464.285714285714,15.56731389101213,8694.209895918417,11.615712505738083,5785.714285714285,-0.462962962962963,16.97223705535726,8464.285714285714,0,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Cabe Rawit Merah,per_kg,2.7981425128190813,2321.4285714285716,2.7428621576355345,2774.243783705493,1.642801193080749,1357.142857142857,-0.7105263157894739,2.7981425128190813,2321.4285714285716,12,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Daging Ayam Broiler,per_kg,4.887218045112781,1857.142857142857,5.01930501930502,1927.248223318863,4.887218045112781,1857.142857142857,0.0,4.887218045112781,1857.142857142857,1,14,14,ok_reported,xgb_direct_diff
 Pasar Sumber,Daging Ayam Kampung,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Daging Kambing,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
-Pasar Sumber,Daging Sapi Kw 2,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Daging Sapi Murni,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Garam Beryodium,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Gula Batu,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Gula Merah,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Gula Pasir Lokal,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Ikan Bandeng,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Ikan Kembung,per_kg,0.1636661211129296,76.92307692307692,0.16542597187758482,277.35009811261455,0.1636661211129296,76.92307692307692,0.0,0.1519756838905775,71.42857142857143,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Ikan Mas,per_kg,0.5128205128205128,153.84615384615384,0.49627791563275436,554.7001962252291,0.5128205128205128,153.84615384615384,0.0,0.47619047619047616,142.85714285714286,12,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Ikan Tongkol,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Indomie Kari Ayam,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Kacang Kedelai Impor,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Kentang,per_kg,4.251012145748987,846.1538461538462,4.464383411751833,1270.977818604485,4.251012145748987,846.1538461538462,0.0,4.661654135338345,928.5714285714286,8,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Kol,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Margarine Blue Band,per_bungkus,3.9667649423746982,292.3076923076923,3.46094583382719,781.5172619777702,3.9667649423746982,292.3076923076923,0.0,3.683424589347934,271.42857142857144,11,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Margarine Simas,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,ok_reported,xgb_direct_diff
-Pasar Sumber,Minyak Goreng Curah,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Minyak Goreng Kemasan Sederhana,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Minyak Goreng Tropical,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Sawi Hijau,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Sawi Petsay,per_kg,1.0256410256410255,153.84615384615384,0.9925558312655087,392.23227027636807,1.0256410256410255,153.84615384615384,0.0,1.4285714285714286,214.28571428571428,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Susu Kental Manis Bendera Cokelat,per_kaleng,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Susu Kental Manis Bendera Putih,per_kaleng,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Telur Ayam Broiler,per_kg,2.7472527472527464,769.2307692307693,2.7972027972027975,877.0580193070292,2.7472527472527464,769.2307692307693,0.0,2.806122448979591,785.7142857142857,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Tepung Terigu Segi Tiga Biru,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Tomat Buah,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Tomat Sayur,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Pasar Sumber,Wortel,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Bawang Bombay,per_kg,0.20161290322580938,71.42857142857247,0.20140986908358804,71.42857142857247,0.20161290322580938,71.42857142857247,0.0,0.20161290322580938,71.42857142857247,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Bawang Merah,per_kg,1.6245620934150877,549.4505494505507,1.6443768944901456,715.3837713740581,1.6245620934150877,549.4505494505507,0.0,1.8612556299524585,632.6530612244912,12,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Bawang Putih,per_kg,3.181199100368908,1038.4615384615379,3.234859102711723,1061.1225950357698,1.8824883797923475,615.3846153846148,-0.6875000000000007,3.0483695862771074,994.8979591836729,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Bawang Putih Katingan,per_kg,0.7247400615436052,294.8717948717934,0.7219509859812688,336.5231986770939,0.7247400615436052,294.8717948717934,0.0,0.7021274332409274,285.71428571428413,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Beras Bulog,per_kg,1.183431952662722,153.84615384615384,1.2307692307692308,392.23227027636807,1.183431952662722,153.84615384615384,0.0,1.098901098901099,142.85714285714286,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Beras Medium,per_kg,1.4669774669774698,208.79120879120916,1.4790623927679796,220.60285604268975,1.4669774669774698,208.79120879120916,0.0,1.505050505050508,214.28571428571468,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Beras Premium I,per_kg,1.4653902126783787,230.76923076923063,1.4537497607634258,241.00782636770657,1.4653902126783787,230.76923076923063,0.0,1.4905896130714817,234.6938775510203,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Beras Premium II,per_kg,2.083333333333333,333.3333333333333,2.1164021164021163,408.248290463863,2.083333333333333,333.3333333333333,0.0,1.5625,250.0,6,6,6,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Beras Premium Super,per_kg,0.5468525142880639,90.9090909090909,0.5447812203507412,184.6372364689991,2.750709263599358,454.54545454545456,0.8,0.8625702655553402,142.85714285714286,11,11,11,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Buncis,per_kg,1.222879684418146,230.76923076923077,1.1872977981593742,509.5246653650681,1.222879684418146,230.76923076923077,0.0,1.3186813186813184,250.0,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Cabe Hijau,per_kg,3.728772412084211,1146.1538461538462,3.638086716103629,1360.1470508735442,3.1072087073929886,953.8461538461538,-0.2016129032258065,3.8383713751308273,1178.5714285714287,8,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Cabe Merah Biasa,per_kg,16.748485640870403,11225.274725274725,19.426086019541312,15062.676485934935,19.496788261177848,12879.12087912088,0.1284129692832765,18.149567835353686,12382.653061224488,4,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Cabe Merah Keriting,per_kg,4.055009147456809,3208.7912087912086,4.254612468977062,5050.451897029337,5.819729397488161,4532.9670329670325,0.2921212121212121,4.807540185924667,3852.04081632653,10,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Cabe Rawit Hijau,per_kg,9.23680045339957,4351.648351648351,8.82564297233842,4368.162968995647,3.934043149836481,1851.648351648351,-1.3501483679525226,9.190195945970855,4331.632653061224,0,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Cabe Rawit Merah,per_kg,1.2043671542147436,1043.9560439560423,1.2066893874656235,1295.1424765395075,3.582213896807634,3126.3736263736278,0.6660808435852379,1.307821865983052,1137.7551020408148,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Cumi Asin,per_kg,0.1923076923076979,166.66666666667152,0.19249278152069854,166.6666666666715,0.1923076923076979,166.66666666667152,0.0,0.1923076923076979,166.66666666667152,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Daging Ayam Broiler,per_kg,4.241594008865783,1626.3736263736266,4.339019582240669,1675.148485651225,4.539635450818665,1741.7582417582419,0.0662460567823343,4.254911885406999,1632.65306122449,8,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Daging Ayam Kampung,per_kg,1.120343071562588,782.0512820512847,1.1308944159170875,1026.3619261346382,1.120343071562588,782.0512820512847,0.0,1.1933797909407704,833.3333333333358,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Daging Kambing,per_kg,0.09999999999999419,166.66666666665697,0.10005002501250042,166.66666666665697,0.09999999999999419,166.66666666665697,0.0,0.09999999999999419,166.66666666665697,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Daging Sapi Kw 2,per_kg,0.14705882352941607,166.66666666667152,0.14695077149155458,166.6666666666715,0.14705882352941607,166.66666666667152,0.0,0.14705882352941607,166.66666666667152,13,13,13,ok_reported,xgb_direct_diff
+Pasar Sumber,Daging Kambing,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Sumber,Daging Sapi Kw 2,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Daging Sapi Murni,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Garam Beryodium,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Gula Batu,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Gula Merah,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Gula Pasir Lokal,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Ikan Bandeng,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Ikan Kembung,per_kg,0.1519756838905775,71.42857142857143,0.15360983102918588,267.2612419124244,0.1519756838905775,71.42857142857143,0.0,0.1519756838905775,71.42857142857143,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Ikan Mas,per_kg,0.47619047619047616,142.85714285714286,0.4608294930875576,534.5224838248488,0.47619047619047616,142.85714285714286,0.0,0.47619047619047616,142.85714285714286,13,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Ikan Tongkol,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Indomie Kari Ayam,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Kacang Kedelai Impor,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Kentang,per_kg,4.661654135338345,928.5714285714286,4.897378581589107,1336.306209562122,4.661654135338345,928.5714285714286,0.0,4.661654135338345,928.5714285714286,8,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Kol,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Margarine Blue Band,per_bungkus,3.683424589347934,271.42857142857144,3.213735417125248,753.0888773198401,3.683424589347934,271.42857142857144,0.0,3.683424589347934,271.42857142857144,12,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Margarine Simas,per_bungkus,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
+Pasar Sumber,Minyak Goreng Curah,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Minyak Goreng Kemasan Sederhana,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Minyak Goreng Tropical,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Sawi Hijau,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Sawi Petsay,per_kg,1.4285714285714286,214.28571428571428,1.3824884792626728,462.9100498862757,1.4285714285714286,214.28571428571428,0.0,1.4285714285714286,214.28571428571428,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Susu Kental Manis Bendera Cokelat,per_kaleng,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Susu Kental Manis Bendera Putih,per_kaleng,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Telur Ayam Broiler,per_kg,2.806122448979591,785.7142857142857,2.8571428571428577,886.4052604279183,2.806122448979591,785.7142857142857,0.0,2.806122448979591,785.7142857142857,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Tepung Terigu Segi Tiga Biru,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Tomat Buah,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Tomat Sayur,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Pasar Sumber,Wortel,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Bawang Bombay,per_kg,0.20161290322580938,71.42857142857247,0.20140986908358804,71.42857142857247,0.20161290322580938,71.42857142857247,0.0,0.20161290322580938,71.42857142857247,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Bawang Merah,per_kg,1.8612556299524585,632.6530612244912,1.8885850548294578,827.7265220682972,1.8612556299524585,632.6530612244912,0.0,1.8612556299524585,632.6530612244912,12,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Bawang Putih,per_kg,3.170420809649917,1035.714285714285,3.2235779580125343,1056.8739315966823,1.9644751405431105,642.8571428571423,-0.6111111111111116,3.170420809649917,1035.714285714285,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Bawang Putih Katingan,per_kg,0.7611563358072454,309.52380952380815,0.7580254773419406,350.7361872061002,0.7611563358072454,309.52380952380815,0.0,0.7611563358072454,309.52380952380815,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Beras Bulog,per_kg,1.3846153846153846,178.57142857142858,1.434402332361516,400.89186286863657,1.3846153846153846,178.57142857142858,0.0,1.3846153846153846,178.57142857142858,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Beras Medium,per_kg,1.505050505050508,214.28571428571468,1.5177152232989826,225.87697572631322,1.505050505050508,214.28571428571468,0.0,1.505050505050508,214.28571428571468,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Beras Premium I,per_kg,1.4905896130714817,234.6938775510203,1.4786106208375958,244.472419402264,1.4905896130714817,234.6938775510203,0.0,1.4905896130714817,234.6938775510203,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Beras Premium II,per_kg,2.232142857142857,357.14285714285717,2.2675736961451247,422.5771273642583,2.232142857142857,357.14285714285717,0.0,1.5625,250.0,7,7,7,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Beras Premium Super,per_kg,0.7538067239559777,125.0,0.7481390042269854,228.2177322938192,2.7740087441579973,458.3333333333333,0.7272727272727273,0.8625702655553402,142.85714285714286,12,12,12,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Buncis,per_kg,1.3186813186813184,250.0,1.2833226389780084,508.8502445991074,1.3186813186813184,250.0,0.0,1.3186813186813184,250.0,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Cabe Hijau,per_kg,4.201347781664403,1278.5714285714287,4.080799491651263,1536.4616121837494,3.624181484451124,1100.0,-0.16233766233766245,4.201347781664403,1278.5714285714287,8,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Cabe Merah Biasa,per_kg,18.166720494015777,12403.061224489795,21.238772386010893,16295.434353156024,20.90739502958428,14081.632653061224,0.11920289855072475,18.166720494015777,12403.061224489795,4,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Cabe Merah Keriting,per_kg,5.008882845787923,4056.122448979591,5.312792786779456,6317.4350351025,6.771314025626088,5392.857142857142,0.24787133396404926,5.008882845787923,4056.122448979591,10,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Cabe Rawit Hijau,per_kg,9.381702713782845,4413.265306122449,8.957005529516168,4433.958211659254,4.071911319909889,1913.2653061224487,-1.306666666666667,9.381702713782845,4413.265306122449,0,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Cabe Rawit Merah,per_kg,1.307821865983052,1137.7551020408148,1.312525219696403,1398.0150443181712,3.7569799689465464,3285.7142857142867,0.6537267080745348,1.307821865983052,1137.7551020408148,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Cumi Asin,per_kg,0.1923076923076979,166.66666666667152,0.19249278152069854,166.6666666666715,0.1923076923076979,166.66666666667152,0.0,0.1923076923076979,166.66666666667152,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Daging Ayam Broiler,per_kg,4.254911885406999,1632.65306122449,4.3525397468515115,1677.9742750228577,4.6239155754439,1775.510204081633,0.08045977011494254,4.254911885406999,1632.65306122449,9,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Daging Ayam Kampung,per_kg,1.1933797909407704,833.3333333333358,1.2048351706336853,1067.187372905475,1.1933797909407704,833.3333333333358,0.0,1.1933797909407704,833.3333333333358,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Daging Kambing,per_kg,0.09999999999999419,166.66666666665697,0.10005002501250042,166.66666666665697,0.09999999999999419,166.66666666665697,0.0,0.09999999999999419,166.66666666665697,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Daging Sapi Kw 2,per_kg,0.14705882352941607,166.66666666667152,0.14695077149155458,166.6666666666715,0.14705882352941607,166.66666666667152,0.0,0.14705882352941607,166.66666666667152,14,14,14,ok_reported,xgb_direct_diff
 Semua Pasar (Gabungan),Daging Sapi Murni,per_kg,0.6163425966807338,959.1836734693851,0.6185782890612868,1038.963937843819,0.6163425966807338,959.1836734693851,0.0,0.6163425966807338,959.1836734693851,14,14,14,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Garam Beryodium,per_bungkus,1.2263582884389814,29.670329670329604,1.2061722647436484,48.68764377335317,1.2263582884389814,29.670329670329604,0.0,1.138761267836197,27.551020408163204,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Gula Batu,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Gula Merah,per_kg,6.272155264090749,1217.9487179487185,6.0832920376416775,1707.8251276599328,6.272155264090749,1217.9487179487185,0.0,6.816207665862044,1309.5238095238099,7,13,13,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Garam Beryodium,per_bungkus,1.138761267836197,27.551020408163204,1.120017102976245,46.91658747988831,1.138761267836197,27.551020408163204,0.0,1.138761267836197,27.551020408163204,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Gula Batu,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Gula Merah,per_kg,6.816207665862044,1309.5238095238099,6.57641496259677,1776.1649430055486,6.816207665862044,1309.5238095238099,0.0,6.816207665862044,1309.5238095238099,7,14,14,ok_reported,xgb_direct_diff
 Semua Pasar (Gabungan),Gula Pasir Lokal,per_kg,1.971411898675193,382.65306122448965,1.992450902771692,396.32054052935604,1.971411898675193,382.65306122448965,0.0,1.971411898675193,382.65306122448965,14,14,14,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Ikan Asin Tiga Wajan,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Ikan Bandeng,per_kg,1.8619175708685223,676.9230769230769,1.857828088941056,835.7401141871428,1.8619175708685223,676.9230769230769,0.0,1.950876646718511,707.1428571428571,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Ikan Kembung,per_kg,1.1692898059001195,512.8205128205116,1.1541399767778415,803.3051383497717,1.1692898059001195,512.8205128205116,0.0,1.3891336945575576,607.1428571428561,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Ikan Mas,per_kg,0.24813895781637718,76.92307692307692,0.2442002442002442,277.35009811261455,0.24813895781637718,76.92307692307692,0.0,0.2304147465437788,71.42857142857143,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Ikan Tongkol,per_kg,0.8000000000000004,250.0,0.802228220266909,250.0,0.8000000000000004,250.0,0.0,0.8000000000000004,250.0,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Indomie Kari Ayam,per_bungkus,1.3513513513513513,40.0,1.342281879194631,40.0,1.3513513513513513,40.0,0.0,1.3513513513513513,40.0,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Jagung Pipilan,per_kg,1.098901098901099,125.0,1.092896174863388,125.0,1.098901098901099,125.0,0.0,1.0989010989010988,125.0,12,12,12,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Kacang Hijau,per_kg,0.8636423851313333,240.3846153846154,0.8610626874087313,242.68133584853774,0.8636423851313333,240.3846153846154,0.0,0.8663037076863025,241.07142857142858,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Kacang Kedelai Impor,per_kg,2.351220012769427,339.7435897435901,2.3464212538198574,390.18404598803124,2.351220012769427,339.7435897435901,0.0,2.2663322045483545,327.3809523809527,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Kacang Kedelai Lokal,per_kg,5.435381554438766,705.1282051282051,5.3187559309350085,830.7652738114059,5.435381554438766,705.1282051282051,0.0,5.722815690511672,738.095238095238,12,13,13,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Ikan Asin Tiga Wajan,per_kg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Ikan Bandeng,per_kg,1.950876646718511,707.1428571428571,1.9436836029537108,857.3214099741124,1.950876646718511,707.1428571428571,0.0,1.950876646718511,707.1428571428571,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Ikan Kembung,per_kg,1.3891336945575576,607.1428571428561,1.368757847731734,916.1253813129049,1.3891336945575576,607.1428571428561,0.0,1.3891336945575576,607.1428571428561,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Ikan Mas,per_kg,0.2304147465437788,71.42857142857143,0.22675736961451248,267.2612419124244,0.2304147465437788,71.42857142857143,0.0,0.2304147465437788,71.42857142857143,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Ikan Tongkol,per_kg,0.8000000000000004,250.0,0.8018414008909859,250.0,0.8000000000000004,250.0,0.0,0.8000000000000004,250.0,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Indomie Kari Ayam,per_bungkus,1.3513513513513513,40.0,1.3422818791946312,40.0,1.3513513513513513,40.0,0.0,1.3513513513513513,40.0,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Jagung Pipilan,per_kg,1.0989010989010988,125.0,1.092896174863388,125.0,1.0989010989010988,125.0,0.0,1.0989010989010988,125.0,13,13,13,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Kacang Hijau,per_kg,0.8663037076863025,241.07142857142858,0.8636197087757566,243.21140128350422,0.8663037076863025,241.07142857142858,0.0,0.8663037076863025,241.07142857142858,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Kacang Kedelai Impor,per_kg,2.438377766959366,351.19047619047655,2.429446302105908,399.031565764152,2.438377766959366,351.19047619047655,0.0,2.438377766959366,351.19047619047655,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Kacang Kedelai Lokal,per_kg,5.722815690511672,738.095238095238,5.5840060833336596,859.1246929842246,5.722815690511672,738.095238095238,0.0,5.722815690511672,738.095238095238,13,14,14,ok_reported,xgb_direct_diff
 Semua Pasar (Gabungan),Kacang Tanah Kupas,per_kg,,,,,,,,0.0,0.0,0,0,0,no_reported_test_days,xgb_direct_diff
-Semua Pasar (Gabungan),Kacang Tanah/Suuk,per_kg,0.19230769230769232,76.92307692307692,0.19351717464925014,196.11613513818403,0.19230769230769232,76.92307692307692,0.0,0.17857142857142858,71.42857142857143,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Kentang,per_kg,3.1018347427342925,587.9120879120878,3.181647050187992,754.629874864278,5.4950202335441976,1032.9670329670325,0.4308510638297871,3.306714350662653,627.551020408163,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Kol,per_kg,2.25052560105078,307.6923076923077,2.2631826109256794,450.6405697192864,2.25052560105078,307.6923076923077,0.0,2.4418864484606337,335.7142857142857,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Margarine Blue Band,per_bungkus,2.230260341777272,182.05128205128236,2.158549533832486,309.8110811170348,2.230260341777272,182.05128205128236,0.0,2.098428559122852,171.42857142857176,12,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Margarine Simas,per_bungkus,0.6743344771587556,46.153846153846224,0.671602209179209,52.29763603684923,0.6743344771587556,46.153846153846224,0.0,0.6958541399400991,47.619047619047706,13,13,13,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Kacang Tanah/Suuk,per_kg,0.17857142857142858,71.42857142857143,0.17969451931716085,188.9822365046136,0.17857142857142858,71.42857142857143,0.0,0.17857142857142858,71.42857142857143,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Kentang,per_kg,3.306714350662653,627.551020408163,3.393946986163574,788.7233660193891,5.715525184879526,1076.5306122448976,0.41706161137440767,3.306714350662653,627.551020408163,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Kol,per_kg,2.344875813220622,321.42857142857144,2.3612669698855338,454.34411125112143,2.344875813220622,321.42857142857144,0.0,2.344875813220622,321.42857142857144,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Margarine Blue Band,per_bungkus,2.098428559122852,171.42857142857176,2.0317872213665247,298.6743196298422,2.098428559122852,171.42857142857176,0.0,2.098428559122852,171.42857142857176,13,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Margarine Simas,per_bungkus,0.6958541399400991,47.619047619047706,0.6929787504098206,53.45224838248504,0.6958541399400991,47.619047619047706,0.0,0.6958541399400991,47.619047619047706,14,14,14,ok_reported,xgb_direct_diff
 Semua Pasar (Gabungan),Minyak Goreng Bimoli,per_liter,,,,,,,,1.204819277108434,250.0,0,0,0,no_reported_test_days,xgb_direct_diff
-Semua Pasar (Gabungan),Minyak Goreng Curah,per_liter,1.4340223327798949,296.7032967032971,1.4233657252189047,303.0457633656637,1.4340223327798949,296.7032967032971,0.0,1.405229868656441,290.81632653061257,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Minyak Goreng Kemasan Sederhana,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Minyak Goreng Tropical,per_liter,2.2901245535758155,516.4835164835165,2.3185173960645145,534.5224838248487,2.2901245535758155,516.4835164835165,0.0,2.3073760547218467,520.4081632653061,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Sawi Hijau,per_kg,7.469159193297123,830.7692307692307,7.185229179138558,852.1466107154603,7.469159193297123,830.7692307692307,0.0,7.445851903979982,828.5714285714286,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Sawi Petsay,per_kg,3.0531124648771706,423.0769230769231,3.1501875956630427,612.3724356957945,3.0531124648771706,423.0769230769231,0.0,3.2246433927106195,446.42857142857144,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Singkong,per_kg,1.0526315789473735,66.66666666666697,1.0471204188481724,66.66666666666696,0.5263157894736794,33.33333333333303,-1.000000000000027,1.0526315789473735,66.66666666666697,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Susu Kental Manis Bendera Cokelat,per_kaleng,1.899719713484892,243.58974358974314,1.9238260765335136,281.17579742899085,1.899719713484892,243.58974358974314,0.0,2.038750722961246,261.9047619047615,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Susu Kental Manis Bendera Putih,per_kaleng,0.36341611144760755,46.15384615384615,0.3663003663003663,96.07689228305227,0.36341611144760755,46.15384615384615,0.0,0.44994375703037115,57.142857142857146,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Susu Kental Manis Indomilk,per_kaleng,2.2222222222222223,250.0,2.247191011235955,250.0,2.2222222222222223,250.0,0.0,2.222222222222222,250.0,12,12,12,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat,per_kaleng,2.2222222222222223,250.0,2.247191011235955,250.0,2.2222222222222223,250.0,0.0,2.222222222222222,250.0,12,12,12,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Telur Ayam Broiler,per_kg,2.4561890182207726,697.8021978021976,2.496050475493202,811.7562409137856,2.4561890182207726,697.8021978021976,0.0,2.5657487267518495,729.5918367346936,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Telur Ayam Kampung,per_butir,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Telur Bebek Asin,per_butir,1.3803945681740046,56.41025641025653,1.378009947675786,64.05126152203495,1.3803945681740046,56.41025641025653,0.0,1.3960806704472906,57.142857142857274,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Telur Bebek Mentah,per_butir,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru,per_kg,0.4222230296864209,51.282051282051235,0.4247703138050348,86.47908694379497,0.4222230296864209,51.282051282051235,0.0,0.48991159997300693,59.52380952380944,13,13,13,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Minyak Goreng Curah,per_liter,1.355970518176163,280.6122448979596,1.3460335664572238,292.6455183612247,1.355970518176163,280.6122448979596,0.0,1.355970518176163,280.6122448979596,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Minyak Goreng Kemasan Sederhana,per_liter,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Minyak Goreng Tropical,per_liter,2.3073760547218467,520.4081632653061,2.3360591937815185,537.242717595436,2.3073760547218467,520.4081632653061,0.0,2.3073760547218467,520.4081632653061,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Sawi Hijau,per_kg,7.445851903979982,828.5714285714286,7.164609360924228,848.5281374238571,7.445851903979982,828.5714285714286,0.0,7.445851903979982,828.5714285714286,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Sawi Petsay,per_kg,2.975089025509193,410.7142857142857,3.063870451173935,593.8674695827103,2.975089025509193,410.7142857142857,0.0,2.975089025509193,410.7142857142857,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Singkong,per_kg,1.0526315789473735,66.66666666666697,1.0471204188481724,66.66666666666696,0.5263157894736794,33.33333333333303,-1.000000000000027,1.0526315789473735,66.66666666666697,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Susu Kental Manis Bendera Cokelat,per_kaleng,2.038750722961246,261.9047619047615,2.0665219730276183,302.10898905832164,2.038750722961246,261.9047619047615,0.0,2.038750722961246,261.9047619047615,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Susu Kental Manis Bendera Putih,per_kaleng,0.44994375703037115,57.142857142857146,0.45351473922902497,106.90449676496976,0.44994375703037115,57.142857142857146,0.0,0.44994375703037115,57.142857142857146,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Susu Kental Manis Indomilk,per_kaleng,2.222222222222222,250.0,2.247191011235955,250.0,2.222222222222222,250.0,0.0,2.222222222222222,250.0,13,13,13,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Susu Kental Manis Indomilk Cokelat,per_kaleng,2.222222222222222,250.0,2.247191011235955,250.0,2.222222222222222,250.0,0.0,2.222222222222222,250.0,13,13,13,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Telur Ayam Broiler,per_kg,2.461578771892164,698.9795918367345,2.5009113389652993,805.1854538926729,2.461578771892164,698.9795918367345,0.0,2.461578771892164,698.9795918367345,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Telur Ayam Kampung,per_butir,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Telur Bebek Asin,per_butir,1.3960806704472906,57.142857142857274,1.394788038970834,64.24160744396222,1.3960806704472906,57.142857142857274,0.0,1.3960806704472906,57.142857142857274,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Telur Bebek Mentah,per_butir,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Tepung Terigu Segi Tiga Biru,per_kg,0.48991159997300693,59.52380952380944,0.49295174459235963,94.49111825230658,0.48991159997300693,59.52380952380944,0.0,0.48991159997300693,59.52380952380944,14,14,14,ok_reported,xgb_direct_diff
 Semua Pasar (Gabungan),Teri Medan Basah,per_kg,12.5,12142.857142857143,14.088215931533904,16583.123951777,12.5,12142.857142857143,0.0,8.035714285714286,7857.142857142857,2,7,7,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Teri Medan Kering,per_kg,1.3502454991816661,1076.9230769230746,1.363426924715237,1290.994448735805,1.107815057283145,884.6153846153868,-0.2173913043478204,1.3877279635258328,1107.142857142855,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Tomat Buah,per_kg,1.679387985962668,403.84615384615387,1.663718245704876,427.42520713255516,1.679387985962668,403.84615384615387,0.0,1.7082412250605725,410.7142857142857,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Tomat Sayur,per_kg,2.820618177986164,448.7179487179485,2.768989868284662,513.7011669140811,2.820618177986164,448.7179487179485,0.0,2.7664208559945167,440.4761904761903,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Ubi Jalar,per_kg,3.7792321813392933,253.84615384615384,3.7010444145433974,267.4667484725186,3.7792321813392933,253.84615384615384,0.0,3.9421874584297765,264.2857142857143,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Udang,per_kg,0.4048582995951417,288.46153846153845,0.4084411164057182,600.4805767690767,0.4048582995951417,288.46153846153845,0.0,0.5012531328320802,357.14285714285717,13,13,13,ok_reported,xgb_direct_diff
-Semua Pasar (Gabungan),Wortel,per_kg,2.3283084587232805,467.032967032968,2.361106857793648,512.4049860234844,2.3283084587232805,467.032967032968,0.0,2.2904693653201273,459.18367346938874,13,13,13,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Teri Medan Kering,per_kg,1.3877279635258328,1107.142857142855,1.4012353214852393,1307.032261779843,1.1626139817629204,928.5714285714306,-0.1923076923076874,1.3877279635258328,1107.142857142855,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Tomat Buah,per_kg,1.7082412250605725,410.7142857142857,1.6921566331618916,433.0127018922193,1.7082412250605725,410.7142857142857,0.0,1.7082412250605725,410.7142857142857,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Tomat Sayur,per_kg,2.7664208559945167,440.4761904761903,2.7169774724450866,502.9673851018476,2.7664208559945167,440.4761904761903,0.0,2.7664208559945167,440.4761904761903,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Ubi Jalar,per_kg,3.6063000505493923,242.85714285714286,3.536381229737214,253.54627641855495,3.6063000505493923,242.85714285714286,0.0,3.6063000505493923,242.85714285714286,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Udang,per_kg,0.68326738886196,491.07142857142856,0.6922690532029657,959.561841973423,0.68326738886196,491.07142857142856,0.0,0.68326738886196,491.07142857142856,14,14,14,ok_reported,xgb_direct_diff
+Semua Pasar (Gabungan),Wortel,per_kg,2.2904693653201273,459.18367346938874,2.3220907988560935,502.90700123884153,2.2904693653201273,459.18367346938874,0.0,2.2904693653201273,459.18367346938874,14,14,14,ok_reported,xgb_direct_diff
