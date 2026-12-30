@@ -1564,9 +1564,9 @@ Cutoff,Tanggal,Pasar,Komoditas,Harga_Bersih,yhat,yhat_naive,Is_Reported
 2026-11-27,2026-12-06,Semua Pasar (Gabungan),Ikan Kembung,46333.333333333336,49000.0,49000.0,True
 2026-11-27,2026-12-07,Semua Pasar (Gabungan),Ikan Kembung,46333.333333333336,49000.0,49000.0,True
 2026-11-27,2026-12-08,Semua Pasar (Gabungan),Ikan Kembung,44833.333333333336,49000.0,49000.0,True
-2026-11-27,2026-12-09,Semua Pasar (Gabungan),Ikan Kembung,44833.333333333336,49000.0,49000.0,True
-2026-11-27,2026-12-10,Semua Pasar (Gabungan),Ikan Kembung,44833.333333333336,49000.0,49000.0,True
-2026-11-27,2026-12-11,Semua Pasar (Gabungan),Ikan Kembung,44833.333333333336,49000.0,49000.0,True
+2026-11-27,2026-12-09,Semua Pasar (Gabungan),Ikan Kembung,44916.666666666664,49000.0,49000.0,True
+2026-11-27,2026-12-10,Semua Pasar (Gabungan),Ikan Kembung,45000.0,49000.0,49000.0,True
+2026-11-27,2026-12-11,Semua Pasar (Gabungan),Ikan Kembung,45083.333333333336,49000.0,49000.0,True
 2026-07-15,2026-07-16,Semua Pasar (Gabungan),Ikan Mas,32000.0,32000.0,32000.0,True
 2026-07-15,2026-07-17,Semua Pasar (Gabungan),Ikan Mas,32000.0,32000.0,32000.0,True
 2026-07-15,2026-07-18,Semua Pasar (Gabungan),Ikan Mas,32000.0,32000.0,32000.0,True
